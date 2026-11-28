@@ -79,6 +79,8 @@
   "OWASP/cve-lite-cli#1875",
   "OWASP/cve-lite-cli#1877",
   "OWASP/cve-lite-cli#1878",
+  "OWASP/cve-lite-cli#1879",
+  "OWASP/cve-lite-cli#1880",
   "OWASP/legacy2mcp#49",
   "OWASP/mastg#4047",
   "OWASP/quantum-security-project#66",
@@ -199,9 +201,9 @@
   "zulip/zulip-terminal#1699"
  ],
  "free": [
-  "OWASP/cve-lite-cli#1878",
-  "OWASP/quantum-security-project#66"
+  "OWASP/cve-lite-cli#1879",
+  "OWASP/cve-lite-cli#1880"
  ],
- "last_scan": "2026-11-28T22:01:09.262601+00:00",
- "updated": "2026-11-28T22:01:09.262601+00:00"
+ "last_scan": "2026-11-28T22:15:36.641649+00:00",
+ "updated": "2026-11-28T22:15:36.641649+00:00"
 }
