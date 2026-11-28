@@ -63,6 +63,7 @@
   "OWASP/OWASP-Agentic-AI-Goat#23",
   "OWASP/OpenCRE#1254",
   "OWASP/OpenCRE#1255",
+  "OWASP/OpenCRE#1261",
   "OWASP/cve-lite-cli#1846",
   "OWASP/cve-lite-cli#1847",
   "OWASP/cve-lite-cli#1856",
@@ -184,7 +185,9 @@
   "zulip/zulip-terminal#1698",
   "zulip/zulip-terminal#1699"
  ],
- "free": [],
- "last_scan": "2026-11-28T17:45:43.417482+00:00",
- "updated": "2026-11-28T17:45:43.417482+00:00"
+ "free": [
+  "OWASP/OpenCRE#1261"
+ ],
+ "last_scan": "2026-11-28T18:01:10.099695+00:00",
+ "updated": "2026-11-28T18:01:10.099695+00:00"
 }
