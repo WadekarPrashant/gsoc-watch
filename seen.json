@@ -75,6 +75,7 @@
   "OWASP/legacy2mcp#49",
   "OWASP/mastg#4047",
   "OWASP/www-project-agentic-skills-top-10#103",
+  "OWASP/www-project-agentic-skills-top-10#104",
   "OWASP/www-project-api-security-testing-framework#204",
   "OWASP/www-project-api-security-testing-framework#206",
   "OWASP/www-project-api-security-testing-framework#208",
@@ -179,8 +180,8 @@
   "zulip/zulip-terminal#1699"
  ],
  "free": [
-  "OWASP/www-project-agentic-skills-top-10#103"
+  "OWASP/www-project-agentic-skills-top-10#104"
  ],
- "last_scan": "2026-11-28T16:30:55.312757+00:00",
- "updated": "2026-11-28T16:30:55.312757+00:00"
+ "last_scan": "2026-11-28T16:45:35.289241+00:00",
+ "updated": "2026-11-28T16:45:35.289241+00:00"
 }
