@@ -141,6 +141,7 @@
   "godotengine/godot#125903",
   "godotengine/godot#125906",
   "godotengine/godot#125907",
+  "godotengine/godot#125909",
   "godotengine/godot-docs#12538",
   "google/dtoolkit#166",
   "google/dtoolkit#168",
@@ -201,9 +202,8 @@
   "zulip/zulip-terminal#1699"
  ],
  "free": [
-  "OWASP/cve-lite-cli#1879",
-  "OWASP/cve-lite-cli#1880"
+  "godotengine/godot#125909"
  ],
- "last_scan": "2026-11-28T22:15:36.641649+00:00",
- "updated": "2026-11-28T22:15:36.641649+00:00"
+ "last_scan": "2026-11-28T22:30:54.712134+00:00",
+ "updated": "2026-11-28T22:30:54.712134+00:00"
 }
