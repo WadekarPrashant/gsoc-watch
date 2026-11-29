@@ -227,6 +227,7 @@
   "oppia/oppia#28330",
   "oppia/oppia#28333",
   "oppia/oppia-android#6585",
+  "orcasound/pods-ai#645",
   "stdlib-js/stdlib#16911",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
@@ -240,7 +241,9 @@
   "zulip/zulip-terminal#1698",
   "zulip/zulip-terminal#1699"
  ],
- "free": [],
- "last_scan": "2026-11-29T15:01:10.639561+00:00",
- "updated": "2026-11-29T15:01:10.639561+00:00"
+ "free": [
+  "orcasound/pods-ai#645"
+ ],
+ "last_scan": "2026-11-29T15:15:37.558868+00:00",
+ "updated": "2026-11-29T15:15:37.558868+00:00"
 }
