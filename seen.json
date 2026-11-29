@@ -75,6 +75,7 @@
   "OWASP/Nest#5919",
   "OWASP/Nest#5922",
   "OWASP/Nest#5929",
+  "OWASP/Nest#5930",
   "OWASP/Nettacker#1945",
   "OWASP/Nettacker#1950",
   "OWASP/Nettacker#1951",
@@ -110,6 +111,7 @@
   "OWASP/cve-lite-cli#1895",
   "OWASP/cve-lite-cli#1896",
   "OWASP/cve-lite-cli#1897",
+  "OWASP/cve-lite-cli#1898",
   "OWASP/legacy2mcp#49",
   "OWASP/mastg#4047",
   "OWASP/openshield#419",
@@ -263,9 +265,7 @@
   "zulip/zulip-terminal#1698",
   "zulip/zulip-terminal#1699"
  ],
- "free": [
-  "OWASP/cve-lite-cli#1896"
- ],
- "last_scan": "2026-11-29T16:45:35.744776+00:00",
- "updated": "2026-11-29T16:45:35.744776+00:00"
+ "free": [],
+ "last_scan": "2026-11-29T17:01:10.483820+00:00",
+ "updated": "2026-11-29T17:01:10.483820+00:00"
 }
