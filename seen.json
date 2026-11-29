@@ -228,6 +228,7 @@
   "learningequality/studio#6485",
   "llvm/llvm-project#246658",
   "llvm/llvm-project#246669",
+  "mautic/mautic#18440",
   "meshery/meshery#24534",
   "meshery/meshery#24572",
   "meshery/meshery#24645",
@@ -282,6 +283,6 @@
   "zulip/zulip-terminal#1699"
  ],
  "free": [],
- "last_scan": "2026-11-29T21:15:35.434243+00:00",
- "updated": "2026-11-29T21:15:35.434243+00:00"
+ "last_scan": "2026-11-29T21:30:55.992299+00:00",
+ "updated": "2026-11-29T21:30:55.992299+00:00"
 }
