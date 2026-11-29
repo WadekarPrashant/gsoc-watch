@@ -120,6 +120,7 @@
   "OWASP/mastg#4047",
   "OWASP/openshield#419",
   "OWASP/openshield#420",
+  "OWASP/owasp-ctf-in-a-box#861",
   "OWASP/quantum-security-project#66",
   "OWASP/secure-agent-playbook#35",
   "OWASP/www-project-agentic-skills-top-10#103",
@@ -283,6 +284,6 @@
   "zulip/zulip-terminal#1699"
  ],
  "free": [],
- "last_scan": "2026-11-29T21:30:55.992299+00:00",
- "updated": "2026-11-29T21:30:55.992299+00:00"
+ "last_scan": "2026-11-29T21:45:35.628272+00:00",
+ "updated": "2026-11-29T21:45:35.628272+00:00"
 }
