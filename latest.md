@@ -1,7 +1,10 @@
 # GSoC watcher
 
-Last run: 2026-11-28 23:45 UTC  
+Last run: 2026-11-29 00:01 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-11-28T23:30:56Z: **3** new, **0** passed the noise/interest filter, **0** genuinely free.
+Scanned issues opened since 2026-11-28T23:45:38Z: **2** new, **1** passed the noise/interest filter, **1** genuinely free.
 
+## Free to claim
+
+- [kubeflow/spark-operator#3344](https://github.com/kubeflow/spark-operator/issues/3344) **[beginner]** Build arm64 images on native GitHub arm64 runners instead of QEMU
