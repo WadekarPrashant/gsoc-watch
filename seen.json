@@ -190,6 +190,7 @@
   "learningequality/kolibri#16096",
   "learningequality/kolibri#16097",
   "learningequality/studio#6482",
+  "learningequality/studio#6485",
   "llvm/llvm-project#246658",
   "llvm/llvm-project#246669",
   "meshery/meshery#24534",
@@ -237,9 +238,7 @@
   "zulip/zulip-terminal#1698",
   "zulip/zulip-terminal#1699"
  ],
- "free": [
-  "openfoodfacts/openfoodfacts-python#573"
- ],
- "last_scan": "2026-11-29T13:45:37.871074+00:00",
- "updated": "2026-11-29T13:45:37.871074+00:00"
+ "free": [],
+ "last_scan": "2026-11-29T14:01:07.836346+00:00",
+ "updated": "2026-11-29T14:01:07.836346+00:00"
 }
