@@ -1,10 +1,7 @@
 # GSoC watcher
 
-Last run: 2026-11-29 09:15 UTC  
+Last run: 2026-11-29 09:30 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-11-29T09:01:09Z: **9** new, **1** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-11-29T09:15:37Z: **8** new, **0** passed the noise/interest filter, **0** genuinely free.
 
-## Free to claim
-
-- [openfoodfacts/openfoodfacts-server#15628](https://github.com/openfoodfacts/openfoodfacts-server/issues/15628) Add JECFA and FSANZ evaluations in the additives taxonomy
