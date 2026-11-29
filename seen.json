@@ -48,6 +48,7 @@
   "OWASP/Agentic-Evidence#26",
   "OWASP/Agentic-Evidence#27",
   "OWASP/CheatSheetSeries#3052",
+  "OWASP/CheatSheetSeries#3054",
   "OWASP/DecodeBox#39",
   "OWASP/DecodeBox#40",
   "OWASP/Nest#5909",
@@ -152,6 +153,7 @@
   "godotengine/godot#125913",
   "godotengine/godot#125914",
   "godotengine/godot#125916",
+  "godotengine/godot#125917",
   "godotengine/godot-csharp-vscode#72",
   "godotengine/godot-docs#12538",
   "google/dtoolkit#166",
@@ -205,6 +207,7 @@
   "oppia/oppia#28325",
   "oppia/oppia#28327",
   "oppia/oppia#28330",
+  "oppia/oppia#28333",
   "oppia/oppia-android#6585",
   "stdlib-js/stdlib#16911",
   "sugarlabs/musicblocks-v4#1093",
@@ -220,9 +223,9 @@
   "zulip/zulip-terminal#1699"
  ],
  "free": [
-  "CCExtractor/ccsync#482",
-  "openfoodfacts/openfoodfacts-server#15626"
+  "OWASP/CheatSheetSeries#3054",
+  "godotengine/godot#125917"
  ],
- "last_scan": "2026-11-29T07:45:35.420542+00:00",
- "updated": "2026-11-29T07:45:35.420542+00:00"
+ "last_scan": "2026-11-29T08:01:07.902053+00:00",
+ "updated": "2026-11-29T08:01:07.902053+00:00"
 }
