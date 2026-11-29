@@ -49,6 +49,7 @@
   "OWASP/Agentic-Evidence#27",
   "OWASP/CheatSheetSeries#3052",
   "OWASP/CheatSheetSeries#3054",
+  "OWASP/CheatSheetSeries#3055",
   "OWASP/DecodeBox#39",
   "OWASP/DecodeBox#40",
   "OWASP/Nest#5909",
@@ -223,9 +224,8 @@
   "zulip/zulip-terminal#1699"
  ],
  "free": [
-  "OWASP/CheatSheetSeries#3054",
-  "godotengine/godot#125917"
+  "OWASP/CheatSheetSeries#3055"
  ],
- "last_scan": "2026-11-29T08:01:07.902053+00:00",
- "updated": "2026-11-29T08:01:07.902053+00:00"
+ "last_scan": "2026-11-29T08:15:35.942119+00:00",
+ "updated": "2026-11-29T08:15:35.942119+00:00"
 }
