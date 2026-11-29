@@ -225,9 +225,7 @@
   "zulip/zulip-terminal#1698",
   "zulip/zulip-terminal#1699"
  ],
- "free": [
-  "openfoodfacts/openfoodfacts-server#15629"
- ],
- "last_scan": "2026-11-29T09:45:35.492992+00:00",
- "updated": "2026-11-29T09:45:35.492992+00:00"
+ "free": [],
+ "last_scan": "2026-11-29T10:01:04.728976+00:00",
+ "updated": "2026-11-29T10:01:04.728976+00:00"
 }
