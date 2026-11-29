@@ -210,10 +210,7 @@
   "zulip/zulip-terminal#1698",
   "zulip/zulip-terminal#1699"
  ],
- "free": [
-  "AOSSIE-Org/Ogh#30",
-  "openfoodfacts/openfoodfacts-server#15625"
- ],
- "last_scan": "2026-11-29T04:30:56.079980+00:00",
- "updated": "2026-11-29T04:30:56.079980+00:00"
+ "free": [],
+ "last_scan": "2026-11-29T04:45:40.085684+00:00",
+ "updated": "2026-11-29T04:45:40.085684+00:00"
 }
