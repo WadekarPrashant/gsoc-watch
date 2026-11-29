@@ -202,6 +202,7 @@
   "oppia/oppia#28311",
   "oppia/oppia#28325",
   "oppia/oppia#28327",
+  "oppia/oppia#28330",
   "oppia/oppia-android#6585",
   "stdlib-js/stdlib#16911",
   "sugarlabs/musicblocks-v4#1093",
@@ -215,7 +216,9 @@
   "zulip/zulip-terminal#1698",
   "zulip/zulip-terminal#1699"
  ],
- "free": [],
- "last_scan": "2026-11-29T06:30:55.349196+00:00",
- "updated": "2026-11-29T06:30:55.349196+00:00"
+ "free": [
+  "oppia/oppia#28330"
+ ],
+ "last_scan": "2026-11-29T06:45:41.088781+00:00",
+ "updated": "2026-11-29T06:45:41.088781+00:00"
 }
