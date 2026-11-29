@@ -218,6 +218,7 @@
   "openfoodfacts/openfoodfacts-web#1131",
   "openfoodfacts/openfoodfacts-web#1134",
   "openfoodfacts/openfoodfacts-web#1136",
+  "openfoodfacts/openfoodfacts-web#1138",
   "openfoodfacts/smooth-app#8060",
   "oppia/oppia#28308",
   "oppia/oppia#28309",
@@ -242,8 +243,8 @@
   "zulip/zulip-terminal#1699"
  ],
  "free": [
-  "orcasound/pods-ai#645"
+  "openfoodfacts/openfoodfacts-web#1138"
  ],
- "last_scan": "2026-11-29T15:15:37.558868+00:00",
- "updated": "2026-11-29T15:15:37.558868+00:00"
+ "last_scan": "2026-11-29T15:30:58.314777+00:00",
+ "updated": "2026-11-29T15:30:58.314777+00:00"
 }
