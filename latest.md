@@ -1,14 +1,13 @@
 # GSoC watcher
 
-Last run: 2026-11-29 16:01 UTC  
+Last run: 2026-11-29 16:15 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-11-29T15:45:37Z: **15** new, **7** passed the noise/interest filter, **5** genuinely free.
+Scanned issues opened since 2026-11-29T16:01:10Z: **24** new, **5** passed the noise/interest filter, **4** genuinely free.
 
 ## Free to claim
 
-- [OWASP/CheatSheetSeries#3059](https://github.com/OWASP/CheatSheetSeries/issues/3059) New CS proposal: PDF Redaction Forensics and Trojan Source Unicode Prevention
-- [OWASP/Agentic-Evidence#32](https://github.com/OWASP/Agentic-Evidence/issues/32) Decide who can accept ADRs (OD-6)
-- [OWASP/Agentic-Evidence#33](https://github.com/OWASP/Agentic-Evidence/issues/33) The recorder assigns the channel; a channel supplied by the emitter is ignored or rejected
-- [OWASP/Nest#5929](https://github.com/OWASP/Nest/issues/5929) [Bug] Any mentee can change deadlines of all other assignees on a shared issue **urgent**
-- [OWASP/Agentic-Evidence#34](https://github.com/OWASP/Agentic-Evidence/issues/34) Research: how our trust levels and claim statuses compare with other agent-evidence vocabularies
+- [OWASP/Agentic-Evidence#35](https://github.com/OWASP/Agentic-Evidence/issues/35) Schema versioning policy: what schema_version means, and how a version is accepted
+- [OWASP/Agentic-Evidence#36](https://github.com/OWASP/Agentic-Evidence/issues/36) Pydantic models mirroring the v0.1 JSON Schemas, with a parity test (EN-2)
+- [OWASP/Agentic-Evidence#37](https://github.com/OWASP/Agentic-Evidence/issues/37) bundle-manifest.schema.json v0.1: the evidence bundle manifest (ARCHITECTURE §8)
+- [OWASP/Agentic-Evidence#38](https://github.com/OWASP/Agentic-Evidence/issues/38) gap.schema.json v0.1: the Gap record (ARCHITECTURE §3.3)
