@@ -173,6 +173,7 @@
   "learningequality/kolibri#16094",
   "learningequality/kolibri#16095",
   "learningequality/kolibri#16096",
+  "learningequality/kolibri#16097",
   "learningequality/studio#6482",
   "llvm/llvm-project#246658",
   "llvm/llvm-project#246669",
@@ -213,9 +214,7 @@
   "zulip/zulip-terminal#1698",
   "zulip/zulip-terminal#1699"
  ],
- "free": [
-  "OWASP/OpenCRE#1263"
- ],
- "last_scan": "2026-11-29T05:30:55.564788+00:00",
- "updated": "2026-11-29T05:30:55.564788+00:00"
+ "free": [],
+ "last_scan": "2026-11-29T05:45:38.873812+00:00",
+ "updated": "2026-11-29T05:45:38.873812+00:00"
 }
