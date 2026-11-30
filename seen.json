@@ -320,6 +320,7 @@
   "godotengine/godot-csharp-vscode#72",
   "godotengine/godot-docs#12538",
   "godotengine/godot-docs#12546",
+  "godotengine/godot-git-plugin#339",
   "google/dtoolkit#166",
   "google/dtoolkit#168",
   "google/esmeralda#280",
@@ -412,8 +413,8 @@
   "zulip/zulip-terminal#1699"
  ],
  "free": [
-  "meshery/meshery#24717"
+  "godotengine/godot-git-plugin#339"
  ],
- "last_scan": "2026-11-30T11:15:43.141799+00:00",
- "updated": "2026-11-30T11:15:43.141799+00:00"
+ "last_scan": "2026-11-30T11:30:58.407822+00:00",
+ "updated": "2026-11-30T11:30:58.407822+00:00"
 }
