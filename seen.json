@@ -337,6 +337,7 @@
   "openfoodfacts/openfoodfacts-explorer#2292",
   "openfoodfacts/openfoodfacts-explorer#2294",
   "openfoodfacts/openfoodfacts-python#573",
+  "openfoodfacts/openfoodfacts-python#575",
   "openfoodfacts/openfoodfacts-server#15595",
   "openfoodfacts/openfoodfacts-server#15624",
   "openfoodfacts/openfoodfacts-server#15625",
@@ -378,6 +379,6 @@
   "zulip/zulip-terminal#1699"
  ],
  "free": [],
- "last_scan": "2026-11-30T05:30:56.304961+00:00",
- "updated": "2026-11-30T05:30:56.304961+00:00"
+ "last_scan": "2026-11-30T05:45:34.828609+00:00",
+ "updated": "2026-11-30T05:45:34.828609+00:00"
 }
