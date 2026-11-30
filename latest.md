@@ -1,10 +1,10 @@
 # GSoC watcher
 
-Last run: 2026-11-30 11:01 UTC  
+Last run: 2026-11-30 11:15 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-11-30T10:45:37Z: **15** new, **1** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-11-30T11:01:17Z: **8** new, **1** passed the noise/interest filter, **1** genuinely free.
 
 ## Free to claim
 
-- [OWASP/Agentic-Threat-Auditor#6](https://github.com/OWASP/Agentic-Threat-Auditor/issues/6) feat(adapters): add Model Context Protocol (MCP) stdio auditor adapter
+- [meshery/meshery#24717](https://github.com/meshery/meshery/issues/24717) **[beginner]** [Docs] Fix invalid HTML markup, duplicate attributes, and incorrect Slack alt text in README.md
