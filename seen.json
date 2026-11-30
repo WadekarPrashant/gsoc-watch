@@ -92,6 +92,11 @@
   "OWASP/OWASP-Agentic-AI-Goat#21",
   "OWASP/OWASP-Agentic-AI-Goat#22",
   "OWASP/OWASP-Agentic-AI-Goat#23",
+  "OWASP/OWASP-Hunting#142",
+  "OWASP/OWASP-Hunting#143",
+  "OWASP/OWASP-Hunting#144",
+  "OWASP/OWASP-Hunting#145",
+  "OWASP/OWASP-Hunting#146",
   "OWASP/OpenCRE#1254",
   "OWASP/OpenCRE#1255",
   "OWASP/OpenCRE#1261",
@@ -404,7 +409,13 @@
   "zulip/zulip-terminal#1698",
   "zulip/zulip-terminal#1699"
  ],
- "free": [],
- "last_scan": "2026-11-30T10:31:01.863453+00:00",
- "updated": "2026-11-30T10:31:01.863453+00:00"
+ "free": [
+  "OWASP/OWASP-Hunting#142",
+  "OWASP/OWASP-Hunting#143",
+  "OWASP/OWASP-Hunting#144",
+  "OWASP/OWASP-Hunting#145",
+  "OWASP/OWASP-Hunting#146"
+ ],
+ "last_scan": "2026-11-30T10:45:37.801472+00:00",
+ "updated": "2026-11-30T10:45:37.801472+00:00"
 }
