@@ -1,11 +1,10 @@
 # GSoC watcher
 
-Last run: 2026-11-30 08:01 UTC  
+Last run: 2026-11-30 08:15 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-11-30T07:45:39Z: **7** new, **2** passed the noise/interest filter, **2** genuinely free.
+Scanned issues opened since 2026-11-30T08:01:12Z: **11** new, **1** passed the noise/interest filter, **1** genuinely free.
 
 ## Free to claim
 
-- [openfoodfacts/openfoodfacts-server#15661](https://github.com/openfoodfacts/openfoodfacts-server/issues/15661) Russian: fat content "м. д. ж." split at its dots, sugar statement parsed as ingredients
-- [openfoodfacts/openfoodfacts-explorer#2303](https://github.com/openfoodfacts/openfoodfacts-explorer/issues/2303) Compare mode: no Green-Score "Best" badge when a product is A+, F or not-applicable
+- [AOSSIE-Org/Rein#533](https://github.com/AOSSIE-Org/Rein/issues/533) [Bug]: `useWebRtcStream` leaks `RTCPeerConnection/EventSource` and leaves `isRetryingRef` stuck `true` after `MAX_RETRIES`
