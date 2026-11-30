@@ -1,10 +1,10 @@
 # GSoC watcher
 
-Last run: 2026-11-30 15:31 UTC  
+Last run: 2026-11-30 15:45 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-11-30T15:15:47Z: **25** new, **1** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-11-30T15:31:01Z: **17** new, **1** passed the noise/interest filter, **1** genuinely free.
 
 ## Free to claim
 
-- [OWASP/cve-lite-cli#1922](https://github.com/OWASP/cve-lite-cli/issues/1922) [Bug] --check-licenses labels npm workspace direct dependencies as transitive
+- [godotengine/godot#125955](https://github.com/godotengine/godot/issues/125955) Android: pasting long text from Gboard's keyboard causes missing characters and the warning "Input event pool is at capacity"
