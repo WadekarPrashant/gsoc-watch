@@ -1,11 +1,11 @@
 # GSoC watcher
 
-Last run: 2026-11-30 16:31 UTC  
+Last run: 2026-11-30 16:45 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-11-30T16:15:50Z: **28** new, **9** passed the noise/interest filter, **2** genuinely free.
+Scanned issues opened since 2026-11-30T16:31:03Z: **20** new, **4** passed the noise/interest filter, **2** genuinely free.
 
 ## Free to claim
 
-- [openfoodfacts/openfoodfacts-explorer#2311](https://github.com/openfoodfacts/openfoodfacts-explorer/issues/2311) Edit page crashes (Error 500) when a nutrition field is cleared: TypeError: value.toFixed is not a function
-- [AOSSIE-Org/Rein#540](https://github.com/AOSSIE-Org/Rein/issues/540) [Bug]: macOS touch driver keeps a stale contact when an "up" event is lost
+- [orcasound/pods-ai#648](https://github.com/orcasound/pods-ai/issues/648) **[beginner]** Add a github workflow to check links in markdown files
+- [openfoodfacts/search-a-licious#629](https://github.com/openfoodfacts/search-a-licious/issues/629) Since 2.0, `brands` in search hits is often returned as raw taxonomy ids ("xx:ferrero") instead of brand names

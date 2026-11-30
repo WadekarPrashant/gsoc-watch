@@ -148,6 +148,7 @@
   "OWASP/cve-lite-cli#1918",
   "OWASP/cve-lite-cli#1921",
   "OWASP/cve-lite-cli#1922",
+  "OWASP/cve-lite-cli#1924",
   "OWASP/legacy2mcp#100",
   "OWASP/legacy2mcp#101",
   "OWASP/legacy2mcp#102",
@@ -382,6 +383,7 @@
   "meshery/meshery#24717",
   "meshery/meshery#24725",
   "meshery/meshery#24730",
+  "meshery/meshery#24733",
   "meshery/meshery.io#3317",
   "meshery/meshery.io#3321",
   "meshery/meshery.io#3322",
@@ -418,6 +420,7 @@
   "openfoodfacts/openfoodfacts-web#1140",
   "openfoodfacts/openfoodfacts-web#1144",
   "openfoodfacts/search-a-licious#628",
+  "openfoodfacts/search-a-licious#629",
   "openfoodfacts/smooth-app#8060",
   "oppia/oppia#28308",
   "oppia/oppia#28309",
@@ -432,6 +435,7 @@
   "oppia/oppia#28351",
   "oppia/oppia-android#6585",
   "orcasound/pods-ai#645",
+  "orcasound/pods-ai#648",
   "stdlib-js/stdlib#16911",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
@@ -446,9 +450,9 @@
   "zulip/zulip-terminal#1699"
  ],
  "free": [
-  "AOSSIE-Org/Rein#540",
-  "openfoodfacts/openfoodfacts-explorer#2311"
+  "openfoodfacts/search-a-licious#629",
+  "orcasound/pods-ai#648"
  ],
- "last_scan": "2026-11-30T16:31:03.870786+00:00",
- "updated": "2026-11-30T16:31:03.870786+00:00"
+ "last_scan": "2026-11-30T16:45:39.745462+00:00",
+ "updated": "2026-11-30T16:45:39.745462+00:00"
 }
