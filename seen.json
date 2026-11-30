@@ -21,6 +21,7 @@
   "AOSSIE-Org/Gitcord-GithubDiscordBot#266",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#268",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#271",
+  "AOSSIE-Org/Gitcord-GithubDiscordBot#275",
   "AOSSIE-Org/Ogh#30",
   "AOSSIE-Org/Ogh#31",
   "AOSSIE-Org/OpenVerifiableLLM#389",
@@ -73,6 +74,7 @@
   "OWASP/CheatSheetSeries#3061",
   "OWASP/CheatSheetSeries#3062",
   "OWASP/CheatSheetSeries#3063",
+  "OWASP/CheatSheetSeries#3065",
   "OWASP/DecodeBox#39",
   "OWASP/DecodeBox#40",
   "OWASP/Nest#5909",
@@ -414,8 +416,9 @@
   "zulip/zulip-terminal#1699"
  ],
  "free": [
-  "RocketChat/EmbeddedChat#1478"
+  "AOSSIE-Org/Gitcord-GithubDiscordBot#275",
+  "OWASP/CheatSheetSeries#3065"
  ],
- "last_scan": "2026-11-30T11:45:41.657351+00:00",
- "updated": "2026-11-30T11:45:41.657351+00:00"
+ "last_scan": "2026-11-30T12:01:20.786347+00:00",
+ "updated": "2026-11-30T12:01:20.786347+00:00"
 }
