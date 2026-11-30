@@ -1,10 +1,10 @@
 # GSoC watcher
 
-Last run: 2026-11-30 15:45 UTC  
+Last run: 2026-11-30 16:01 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-11-30T15:31:01Z: **17** new, **1** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-11-30T15:45:49Z: **24** new, **1** passed the noise/interest filter, **1** genuinely free.
 
 ## Free to claim
 
-- [godotengine/godot#125955](https://github.com/godotengine/godot/issues/125955) Android: pasting long text from Gboard's keyboard causes missing characters and the warning "Input event pool is at capacity"
+- [AOSSIE-Org/Gitcord-GithubDiscordBot#276](https://github.com/AOSSIE-Org/Gitcord-GithubDiscordBot/issues/276) [BUG]: /link and Start linking interactions time out
