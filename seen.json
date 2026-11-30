@@ -393,6 +393,7 @@
   "openfoodfacts/openfoodfacts-server#15629",
   "openfoodfacts/openfoodfacts-server#15648",
   "openfoodfacts/openfoodfacts-server#15661",
+  "openfoodfacts/openfoodfacts-server#15669",
   "openfoodfacts/openfoodfacts-web#1129",
   "openfoodfacts/openfoodfacts-web#1131",
   "openfoodfacts/openfoodfacts-web#1134",
@@ -429,7 +430,9 @@
   "zulip/zulip-terminal#1698",
   "zulip/zulip-terminal#1699"
  ],
- "free": [],
- "last_scan": "2026-11-30T14:31:01.169318+00:00",
- "updated": "2026-11-30T14:31:01.169318+00:00"
+ "free": [
+  "openfoodfacts/openfoodfacts-server#15669"
+ ],
+ "last_scan": "2026-11-30T14:45:38.982360+00:00",
+ "updated": "2026-11-30T14:45:38.982360+00:00"
 }
