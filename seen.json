@@ -479,6 +479,14 @@
   "orcasound/pods-ai#645",
   "orcasound/pods-ai#648",
   "stdlib-js/stdlib#16911",
+  "stdlib-js/stdlib#17025",
+  "stdlib-js/stdlib#17026",
+  "stdlib-js/stdlib#17027",
+  "stdlib-js/stdlib#17028",
+  "stdlib-js/stdlib#17029",
+  "stdlib-js/stdlib#17030",
+  "stdlib-js/stdlib#17031",
+  "stdlib-js/stdlib#17032",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -492,9 +500,7 @@
   "zulip/zulip-terminal#1698",
   "zulip/zulip-terminal#1699"
  ],
- "free": [
-  "godotengine/godot#125977"
- ],
- "last_scan": "2026-12-01T02:15:37.775904+00:00",
- "updated": "2026-12-01T02:15:37.775904+00:00"
+ "free": [],
+ "last_scan": "2026-12-01T02:30:57.707458+00:00",
+ "updated": "2026-12-01T02:30:57.707458+00:00"
 }
