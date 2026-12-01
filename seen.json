@@ -401,6 +401,7 @@
   "godotengine/godot#125990",
   "godotengine/godot#125996",
   "godotengine/godot#125998",
+  "godotengine/godot#125999",
   "godotengine/godot-csharp-vscode#72",
   "godotengine/godot-docs#12538",
   "godotengine/godot-docs#12546",
@@ -417,6 +418,7 @@
   "konflux-ci/build-definitions#3943",
   "konflux-ci/build-definitions#3951",
   "konflux-ci/konflux-operator-tasks#464",
+  "konflux-ci/konflux-operator-tasks#471",
   "konflux-ci/operator-foundry#142",
   "kubeflow/spark-operator#3344",
   "learningequality/kolibri#16073",
@@ -553,7 +555,9 @@
   "zulip/zulip-terminal#1699",
   "zulip/zulip-terminal#1702"
  ],
- "free": [],
- "last_scan": "2026-12-01T18:31:00.352675+00:00",
- "updated": "2026-12-01T18:31:00.352675+00:00"
+ "free": [
+  "godotengine/godot#125999"
+ ],
+ "last_scan": "2026-12-01T18:45:48.639007+00:00",
+ "updated": "2026-12-01T18:45:48.639007+00:00"
 }
