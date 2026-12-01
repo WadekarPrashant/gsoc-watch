@@ -531,6 +531,7 @@
   "oppia/oppia-android#6591",
   "oppia/oppia-android#6592",
   "oppia/oppia-android#6593",
+  "oppia/oppia-android#6597",
   "orcasound/pods-ai#645",
   "orcasound/pods-ai#648",
   "plone/aurora#508",
@@ -562,7 +563,9 @@
   "zulip/zulip-terminal#1699",
   "zulip/zulip-terminal#1702"
  ],
- "free": [],
- "last_scan": "2026-12-01T22:01:11.513763+00:00",
- "updated": "2026-12-01T22:01:11.513763+00:00"
+ "free": [
+  "oppia/oppia-android#6597"
+ ],
+ "last_scan": "2026-12-01T22:15:47.758467+00:00",
+ "updated": "2026-12-01T22:15:47.758467+00:00"
 }
