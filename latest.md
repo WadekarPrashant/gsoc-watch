@@ -1,10 +1,7 @@
 # GSoC watcher
 
-Last run: 2026-12-01 03:45 UTC  
+Last run: 2026-12-01 04:01 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-01T03:30:56Z: **10** new, **1** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-12-01T03:45:37Z: **13** new, **0** passed the noise/interest filter, **0** genuinely free.
 
-## Free to claim
-
-- [openfoodfacts/openfoodfacts-explorer#2312](https://github.com/openfoodfacts/openfoodfacts-explorer/issues/2312) Nutrition edit: changed values are not sent on Save (old value kept), but the app shows "Product saved successfully"
