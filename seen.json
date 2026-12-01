@@ -495,6 +495,7 @@
   "openfoodfacts/search-a-licious#628",
   "openfoodfacts/search-a-licious#629",
   "openfoodfacts/smooth-app#8060",
+  "openfoodfacts/taxonomy-editor#800",
   "oppia/oppia#28308",
   "oppia/oppia#28309",
   "oppia/oppia#28311",
@@ -543,7 +544,9 @@
   "zulip/zulip-terminal#1699",
   "zulip/zulip-terminal#1702"
  ],
- "free": [],
- "last_scan": "2026-12-01T15:45:39.577373+00:00",
- "updated": "2026-12-01T15:45:39.577373+00:00"
+ "free": [
+  "openfoodfacts/taxonomy-editor#800"
+ ],
+ "last_scan": "2026-12-01T16:01:14.635028+00:00",
+ "updated": "2026-12-01T16:01:14.635028+00:00"
 }
