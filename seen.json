@@ -545,9 +545,7 @@
   "zulip/zulip-terminal#1699",
   "zulip/zulip-terminal#1702"
  ],
- "free": [
-  "konflux-ci/build-definitions#3951"
- ],
- "last_scan": "2026-12-01T16:30:58.698574+00:00",
- "updated": "2026-12-01T16:30:58.698574+00:00"
+ "free": [],
+ "last_scan": "2026-12-01T16:45:40.505432+00:00",
+ "updated": "2026-12-01T16:45:40.505432+00:00"
 }
