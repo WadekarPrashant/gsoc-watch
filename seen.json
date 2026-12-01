@@ -48,6 +48,7 @@
   "AOSSIE-Org/PictoPy#1800",
   "AOSSIE-Org/PictoPy#1802",
   "AOSSIE-Org/PictoPy#1803",
+  "AOSSIE-Org/PictoPy#1805",
   "AOSSIE-Org/PullRequestDashboard#72",
   "AOSSIE-Org/PullRequestDashboard#73",
   "AOSSIE-Org/Rein#529",
@@ -558,7 +559,9 @@
   "zulip/zulip-terminal#1699",
   "zulip/zulip-terminal#1702"
  ],
- "free": [],
- "last_scan": "2026-12-01T20:01:16.718833+00:00",
- "updated": "2026-12-01T20:01:16.718833+00:00"
+ "free": [
+  "AOSSIE-Org/PictoPy#1805"
+ ],
+ "last_scan": "2026-12-01T20:15:39.662557+00:00",
+ "updated": "2026-12-01T20:15:39.662557+00:00"
 }
