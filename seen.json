@@ -250,6 +250,7 @@
   "OWASP/owasp-ctf-in-a-box#865",
   "OWASP/owasp-ctf-in-a-box#868",
   "OWASP/quantum-security-project#66",
+  "OWASP/quantum-security-project#69",
   "OWASP/secure-agent-playbook#35",
   "OWASP/www-project-agentic-skills-top-10#103",
   "OWASP/www-project-agentic-skills-top-10#104",
@@ -488,7 +489,9 @@
   "zulip/zulip-terminal#1698",
   "zulip/zulip-terminal#1699"
  ],
- "free": [],
- "last_scan": "2026-12-01T01:01:10.455254+00:00",
- "updated": "2026-12-01T01:01:10.455254+00:00"
+ "free": [
+  "OWASP/quantum-security-project#69"
+ ],
+ "last_scan": "2026-12-01T01:15:37.548330+00:00",
+ "updated": "2026-12-01T01:15:37.548330+00:00"
 }
