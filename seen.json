@@ -400,6 +400,7 @@
   "learningequality/kolibri#16100",
   "learningequality/kolibri#16102",
   "learningequality/kolibri#16103",
+  "learningequality/kolibri#16128",
   "learningequality/studio#6482",
   "learningequality/studio#6485",
   "llvm/llvm-project#246658",
@@ -489,7 +490,9 @@
   "zulip/zulip-terminal#1698",
   "zulip/zulip-terminal#1699"
  ],
- "free": [],
- "last_scan": "2026-12-01T01:30:59.832929+00:00",
- "updated": "2026-12-01T01:30:59.832929+00:00"
+ "free": [
+  "learningequality/kolibri#16128"
+ ],
+ "last_scan": "2026-12-01T01:45:37.019616+00:00",
+ "updated": "2026-12-01T01:45:37.019616+00:00"
 }
