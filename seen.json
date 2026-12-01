@@ -542,10 +542,7 @@
   "zulip/zulip-terminal#1699",
   "zulip/zulip-terminal#1702"
  ],
- "free": [
-  "CCExtractor/ccextractor#2520",
-  "godotengine/godot#125990"
- ],
- "last_scan": "2026-12-01T14:45:41.788216+00:00",
- "updated": "2026-12-01T14:45:41.788216+00:00"
+ "free": [],
+ "last_scan": "2026-12-01T15:01:23.993578+00:00",
+ "updated": "2026-12-01T15:01:23.993578+00:00"
 }
