@@ -528,15 +528,15 @@
   "zulip/zulip#40850",
   "zulip/zulip#40851",
   "zulip/zulip#40852",
+  "zulip/zulip#40853",
   "zulip/zulip-terminal#1694",
   "zulip/zulip-terminal#1698",
   "zulip/zulip-terminal#1699",
   "zulip/zulip-terminal#1702"
  ],
  "free": [
-  "OWASP/DecodeBox#53",
-  "OWASP/DecodeBox#54"
+  "zulip/zulip#40853"
  ],
- "last_scan": "2026-12-01T12:01:13.649307+00:00",
- "updated": "2026-12-01T12:01:13.649307+00:00"
+ "last_scan": "2026-12-01T12:15:38.674318+00:00",
+ "updated": "2026-12-01T12:15:38.674318+00:00"
 }
