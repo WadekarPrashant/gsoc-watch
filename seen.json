@@ -167,6 +167,7 @@
   "OWASP/cve-lite-cli#1925",
   "OWASP/cve-lite-cli#1932",
   "OWASP/cve-lite-cli#1933",
+  "OWASP/cve-lite-cli#1935",
   "OWASP/legacy2mcp#100",
   "OWASP/legacy2mcp#101",
   "OWASP/legacy2mcp#102",
@@ -382,6 +383,7 @@
   "godotengine/godot#125980",
   "godotengine/godot#125981",
   "godotengine/godot#125983",
+  "godotengine/godot#125985",
   "godotengine/godot-csharp-vscode#72",
   "godotengine/godot-docs#12538",
   "godotengine/godot-docs#12546",
@@ -522,8 +524,8 @@
   "zulip/zulip-terminal#1699"
  ],
  "free": [
-  "zulip/zulip#40850"
+  "godotengine/godot#125985"
  ],
- "last_scan": "2026-12-01T08:45:43.770243+00:00",
- "updated": "2026-12-01T08:45:43.770243+00:00"
+ "last_scan": "2026-12-01T09:01:14.537544+00:00",
+ "updated": "2026-12-01T09:01:14.537544+00:00"
 }

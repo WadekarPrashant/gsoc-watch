@@ -1,10 +1,10 @@
 # GSoC watcher
 
-Last run: 2026-12-01 08:45 UTC  
+Last run: 2026-12-01 09:01 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-01T08:30:58Z: **67** new, **1** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-12-01T08:45:43Z: **20** new, **2** passed the noise/interest filter, **1** genuinely free.
 
 ## Free to claim
 
-- [zulip/zulip#40850](https://github.com/zulip/zulip/issues/40850) Message edit to add @-mention doesn't mention soft-deactivated subscribers.
+- [godotengine/godot#125985](https://github.com/godotengine/godot/issues/125985) 2D transform/move/scale/rotate shortcuts don't work when running the game in a floating window with toolbar
