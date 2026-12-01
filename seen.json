@@ -266,6 +266,7 @@
   "OWASP/www-project-api-security-testing-framework#208",
   "OWASP/www-project-api-security-testing-framework#211",
   "OneBusAway/wayfinder#770",
+  "OneBusAway/wayfinder#793",
   "RocketChat/EmbeddedChat#1465",
   "RocketChat/EmbeddedChat#1466",
   "RocketChat/EmbeddedChat#1471",
@@ -513,6 +514,6 @@
   "zulip/zulip-terminal#1699"
  ],
  "free": [],
- "last_scan": "2026-12-01T07:15:38.227443+00:00",
- "updated": "2026-12-01T07:15:38.227443+00:00"
+ "last_scan": "2026-12-01T07:30:56.318499+00:00",
+ "updated": "2026-12-01T07:30:56.318499+00:00"
 }
