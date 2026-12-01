@@ -537,11 +537,7 @@
   "zulip/zulip-terminal#1699",
   "zulip/zulip-terminal#1702"
  ],
- "free": [
-  "godotengine/godot#125988",
-  "godotengine/godot-docs#12549",
-  "rust-lang/rustc-dev-guide#3107"
- ],
- "last_scan": "2026-12-01T12:31:00.226996+00:00",
- "updated": "2026-12-01T12:31:00.226996+00:00"
+ "free": [],
+ "last_scan": "2026-12-01T12:45:39.500466+00:00",
+ "updated": "2026-12-01T12:45:39.500466+00:00"
 }
