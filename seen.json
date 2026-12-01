@@ -365,6 +365,7 @@
   "godotengine/godot#125971",
   "godotengine/godot#125972",
   "godotengine/godot#125975",
+  "godotengine/godot#125977",
   "godotengine/godot-csharp-vscode#72",
   "godotengine/godot-docs#12538",
   "godotengine/godot-docs#12546",
@@ -401,6 +402,7 @@
   "learningequality/kolibri#16102",
   "learningequality/kolibri#16103",
   "learningequality/kolibri#16128",
+  "learningequality/ricecooker#898",
   "learningequality/studio#6482",
   "learningequality/studio#6485",
   "llvm/llvm-project#246658",
@@ -490,7 +492,9 @@
   "zulip/zulip-terminal#1698",
   "zulip/zulip-terminal#1699"
  ],
- "free": [],
- "last_scan": "2026-12-01T02:01:12.070725+00:00",
- "updated": "2026-12-01T02:01:12.070725+00:00"
+ "free": [
+  "godotengine/godot#125977"
+ ],
+ "last_scan": "2026-12-01T02:15:37.775904+00:00",
+ "updated": "2026-12-01T02:15:37.775904+00:00"
 }
