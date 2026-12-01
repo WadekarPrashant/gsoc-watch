@@ -366,6 +366,7 @@
   "godotengine/godot#125972",
   "godotengine/godot#125975",
   "godotengine/godot#125977",
+  "godotengine/godot#125978",
   "godotengine/godot-csharp-vscode#72",
   "godotengine/godot-docs#12538",
   "godotengine/godot-docs#12546",
@@ -422,6 +423,7 @@
   "meshery/meshery.io#3333",
   "meshery/meshery.io#3334",
   "meshery/meshery.io#3338",
+  "meshery/meshery.io#3346",
   "openfoodfacts/nutripatrol#225",
   "openfoodfacts/openfoodfacts-explorer#2282",
   "openfoodfacts/openfoodfacts-explorer#2286",
@@ -501,7 +503,9 @@
   "zulip/zulip-terminal#1698",
   "zulip/zulip-terminal#1699"
  ],
- "free": [],
- "last_scan": "2026-12-01T04:15:36.457581+00:00",
- "updated": "2026-12-01T04:15:36.457581+00:00"
+ "free": [
+  "godotengine/godot#125978"
+ ],
+ "last_scan": "2026-12-01T04:30:55.011935+00:00",
+ "updated": "2026-12-01T04:30:55.011935+00:00"
 }
