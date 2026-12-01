@@ -94,6 +94,7 @@
   "OWASP/DecodeBox#40",
   "OWASP/DecodeBox#53",
   "OWASP/DecodeBox#54",
+  "OWASP/DecodeBox#61",
   "OWASP/Nest#5909",
   "OWASP/Nest#5911",
   "OWASP/Nest#5912",
@@ -539,6 +540,6 @@
   "zulip/zulip-terminal#1702"
  ],
  "free": [],
- "last_scan": "2026-12-01T14:01:14.600761+00:00",
- "updated": "2026-12-01T14:01:14.600761+00:00"
+ "last_scan": "2026-12-01T14:15:43.866218+00:00",
+ "updated": "2026-12-01T14:15:43.866218+00:00"
 }
