@@ -489,9 +489,7 @@
   "zulip/zulip-terminal#1698",
   "zulip/zulip-terminal#1699"
  ],
- "free": [
-  "OWASP/quantum-security-project#69"
- ],
- "last_scan": "2026-12-01T01:15:37.548330+00:00",
- "updated": "2026-12-01T01:15:37.548330+00:00"
+ "free": [],
+ "last_scan": "2026-12-01T01:30:59.832929+00:00",
+ "updated": "2026-12-01T01:30:59.832929+00:00"
 }
