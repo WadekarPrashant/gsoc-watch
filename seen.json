@@ -588,9 +588,7 @@
   "zulip/zulip-terminal#1699",
   "zulip/zulip-terminal#1702"
  ],
- "free": [
-  "godotengine/godot#126011"
- ],
- "last_scan": "2026-12-02T09:30:59.107073+00:00",
- "updated": "2026-12-02T09:30:59.107073+00:00"
+ "free": [],
+ "last_scan": "2026-12-02T09:45:44.910432+00:00",
+ "updated": "2026-12-02T09:45:44.910432+00:00"
 }
