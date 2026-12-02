@@ -127,6 +127,7 @@
   "OWASP/Nettacker#1950",
   "OWASP/Nettacker#1951",
   "OWASP/Nettacker#1953",
+  "OWASP/Nettacker#1960",
   "OWASP/OWASP-Agentic-AI-Goat#21",
   "OWASP/OWASP-Agentic-AI-Goat#22",
   "OWASP/OWASP-Agentic-AI-Goat#23",
@@ -570,6 +571,6 @@
   "zulip/zulip-terminal#1702"
  ],
  "free": [],
- "last_scan": "2026-12-02T04:45:45.784754+00:00",
- "updated": "2026-12-02T04:45:45.784754+00:00"
+ "last_scan": "2026-12-02T05:01:13.207346+00:00",
+ "updated": "2026-12-02T05:01:13.207346+00:00"
 }
