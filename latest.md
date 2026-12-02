@@ -1,10 +1,10 @@
 # GSoC watcher
 
-Last run: 2026-12-02 12:01 UTC  
+Last run: 2026-12-02 12:15 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-02T11:45:45Z: **27** new, **1** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-12-02T12:01:18Z: **16** new, **2** passed the noise/interest filter, **1** genuinely free.
 
 ## Free to claim
 
-- [openfoodfacts/openfoodfacts-server#15723](https://github.com/openfoodfacts/openfoodfacts-server/issues/15723) Potential additional additives evaluation properties from various bodies
+- [OWASP/Agentic-Threat-Auditor#8](https://github.com/OWASP/Agentic-Threat-Auditor/issues/8) AuditEngine drops errored vectors so total vectors no longer equal passed plus failed

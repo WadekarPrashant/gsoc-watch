@@ -87,6 +87,7 @@
   "OWASP/Agentic-Evidence#37",
   "OWASP/Agentic-Evidence#38",
   "OWASP/Agentic-Threat-Auditor#6",
+  "OWASP/Agentic-Threat-Auditor#8",
   "OWASP/CheatSheetSeries#3052",
   "OWASP/CheatSheetSeries#3054",
   "OWASP/CheatSheetSeries#3055",
@@ -469,6 +470,7 @@
   "learningequality/kolibri#16145",
   "learningequality/kolibri#16146",
   "learningequality/kolibri#16149",
+  "learningequality/kolibri#16151",
   "learningequality/kolibri-design-system#1441",
   "learningequality/kolibri-design-system#1442",
   "learningequality/ricecooker#898",
@@ -595,8 +597,8 @@
   "zulip/zulip-terminal#1702"
  ],
  "free": [
-  "openfoodfacts/openfoodfacts-server#15723"
+  "OWASP/Agentic-Threat-Auditor#8"
  ],
- "last_scan": "2026-12-02T12:01:18.522507+00:00",
- "updated": "2026-12-02T12:01:18.522507+00:00"
+ "last_scan": "2026-12-02T12:15:40.651953+00:00",
+ "updated": "2026-12-02T12:15:40.651953+00:00"
 }
