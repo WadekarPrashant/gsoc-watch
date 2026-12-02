@@ -122,6 +122,7 @@
   "OWASP/Nest#5958",
   "OWASP/Nest#5959",
   "OWASP/Nest#5961",
+  "OWASP/Nest#5964",
   "OWASP/Nettacker#1945",
   "OWASP/Nettacker#1950",
   "OWASP/Nettacker#1951",
@@ -568,9 +569,7 @@
   "zulip/zulip-terminal#1699",
   "zulip/zulip-terminal#1702"
  ],
- "free": [
-  "oppia/design-team#229"
- ],
- "last_scan": "2026-12-02T02:45:37.945872+00:00",
- "updated": "2026-12-02T02:45:37.945872+00:00"
+ "free": [],
+ "last_scan": "2026-12-02T03:01:23.087962+00:00",
+ "updated": "2026-12-02T03:01:23.087962+00:00"
 }
