@@ -408,6 +408,7 @@
   "godotengine/godot#125999",
   "godotengine/godot#126000",
   "godotengine/godot#126005",
+  "godotengine/godot#126006",
   "godotengine/godot-csharp-vscode#72",
   "godotengine/godot-docs#12538",
   "godotengine/godot-docs#12546",
@@ -566,7 +567,9 @@
   "zulip/zulip-terminal#1699",
   "zulip/zulip-terminal#1702"
  ],
- "free": [],
- "last_scan": "2026-12-02T02:01:11.808160+00:00",
- "updated": "2026-12-02T02:01:11.808160+00:00"
+ "free": [
+  "godotengine/godot#126006"
+ ],
+ "last_scan": "2026-12-02T02:15:37.856841+00:00",
+ "updated": "2026-12-02T02:15:37.856841+00:00"
 }
