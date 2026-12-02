@@ -1,10 +1,10 @@
 # GSoC watcher
 
-Last run: 2026-12-02 12:15 UTC  
+Last run: 2026-12-02 12:31 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-02T12:01:18Z: **16** new, **2** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-12-02T12:15:40Z: **18** new, **1** passed the noise/interest filter, **1** genuinely free.
 
 ## Free to claim
 
-- [OWASP/Agentic-Threat-Auditor#8](https://github.com/OWASP/Agentic-Threat-Auditor/issues/8) AuditEngine drops errored vectors so total vectors no longer equal passed plus failed
+- [openfoodfacts/openfoodfacts-python#579](https://github.com/openfoodfacts/openfoodfacts-python/issues/579) get_image_from_url leaks OSError for a truncated PNG, including error_raise=False
