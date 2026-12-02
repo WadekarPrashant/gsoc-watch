@@ -236,6 +236,8 @@
   "OWASP/legacy2mcp#141",
   "OWASP/legacy2mcp#153",
   "OWASP/legacy2mcp#174",
+  "OWASP/legacy2mcp#175",
+  "OWASP/legacy2mcp#176",
   "OWASP/legacy2mcp#49",
   "OWASP/legacy2mcp#61",
   "OWASP/legacy2mcp#62",
@@ -607,9 +609,7 @@
   "zulip/zulip-terminal#1699",
   "zulip/zulip-terminal#1702"
  ],
- "free": [
-  "OWASP/legacy2mcp#174"
- ],
- "last_scan": "2026-12-02T15:01:15.605204+00:00",
- "updated": "2026-12-02T15:01:15.605204+00:00"
+ "free": [],
+ "last_scan": "2026-12-02T15:15:39.730330+00:00",
+ "updated": "2026-12-02T15:15:39.730330+00:00"
 }
