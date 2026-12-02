@@ -420,6 +420,7 @@
   "godotengine/godot#126005",
   "godotengine/godot#126006",
   "godotengine/godot#126010",
+  "godotengine/godot#126011",
   "godotengine/godot-csharp-vscode#72",
   "godotengine/godot-docs#12538",
   "godotengine/godot-docs#12546",
@@ -549,6 +550,7 @@
   "oppia/oppia#28351",
   "oppia/oppia#28356",
   "oppia/oppia#28359",
+  "oppia/oppia#28390",
   "oppia/oppia-android#6585",
   "oppia/oppia-android#6590",
   "oppia/oppia-android#6591",
@@ -586,7 +588,9 @@
   "zulip/zulip-terminal#1699",
   "zulip/zulip-terminal#1702"
  ],
- "free": [],
- "last_scan": "2026-12-02T09:15:38.496328+00:00",
- "updated": "2026-12-02T09:15:38.496328+00:00"
+ "free": [
+  "godotengine/godot#126011"
+ ],
+ "last_scan": "2026-12-02T09:30:59.107073+00:00",
+ "updated": "2026-12-02T09:30:59.107073+00:00"
 }
