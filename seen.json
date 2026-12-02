@@ -443,6 +443,7 @@
   "godotengine/godot-docs#12538",
   "godotengine/godot-docs#12546",
   "godotengine/godot-docs#12549",
+  "godotengine/godot-docs#12555",
   "godotengine/godot-git-plugin#339",
   "google/dtoolkit#166",
   "google/dtoolkit#168",
@@ -614,7 +615,9 @@
   "zulip/zulip-terminal#1699",
   "zulip/zulip-terminal#1702"
  ],
- "free": [],
- "last_scan": "2026-12-02T21:45:39.540307+00:00",
- "updated": "2026-12-02T21:45:39.540307+00:00"
+ "free": [
+  "godotengine/godot-docs#12555"
+ ],
+ "last_scan": "2026-12-02T22:01:12.049270+00:00",
+ "updated": "2026-12-02T22:01:12.049270+00:00"
 }
