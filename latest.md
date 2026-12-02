@@ -1,11 +1,10 @@
 # GSoC watcher
 
-Last run: 2026-12-02 14:01 UTC  
+Last run: 2026-12-02 14:15 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-02T13:45:38Z: **33** new, **2** passed the noise/interest filter, **2** genuinely free.
+Scanned issues opened since 2026-12-02T14:01:14Z: **20** new, **1** passed the noise/interest filter, **1** genuinely free.
 
 ## Free to claim
 
-- [OWASP/Nest#5969](https://github.com/OWASP/Nest/issues/5969) Add repository and tag filters to the Contribute page
-- [godotengine/godot#126015](https://github.com/godotengine/godot/issues/126015) VoxelGI leaks light since Godot v4.5-beta1
+- [godotengine/godot#126017](https://github.com/godotengine/godot/issues/126017) Rendering artifacts when using StyleBoxTexture with tiling
