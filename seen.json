@@ -458,6 +458,7 @@
   "learningequality/kolibri#16141",
   "learningequality/kolibri#16145",
   "learningequality/kolibri#16146",
+  "learningequality/kolibri-design-system#1441",
   "learningequality/ricecooker#898",
   "learningequality/studio#6482",
   "learningequality/studio#6485",
@@ -573,6 +574,6 @@
   "zulip/zulip-terminal#1702"
  ],
  "free": [],
- "last_scan": "2026-12-02T06:15:39.501797+00:00",
- "updated": "2026-12-02T06:15:39.501797+00:00"
+ "last_scan": "2026-12-02T06:30:59.383813+00:00",
+ "updated": "2026-12-02T06:30:59.383813+00:00"
 }
