@@ -143,6 +143,7 @@
   "OWASP/Nest#5964",
   "OWASP/Nest#5967",
   "OWASP/Nest#5969",
+  "OWASP/Nest#5978",
   "OWASP/Nettacker#1945",
   "OWASP/Nettacker#1950",
   "OWASP/Nettacker#1951",
@@ -667,6 +668,6 @@
   "zulip/zulip-terminal#1702"
  ],
  "free": [],
- "last_scan": "2026-12-03T13:45:39.549672+00:00",
- "updated": "2026-12-03T13:45:39.549672+00:00"
+ "last_scan": "2026-12-03T14:01:15.672697+00:00",
+ "updated": "2026-12-03T14:01:15.672697+00:00"
 }
