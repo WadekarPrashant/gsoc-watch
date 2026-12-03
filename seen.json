@@ -648,9 +648,7 @@
   "zulip/zulip-terminal#1699",
   "zulip/zulip-terminal#1702"
  ],
- "free": [
-  "RocketChat/Rocket.Chat#44122"
- ],
- "last_scan": "2026-12-03T10:31:10.469483+00:00",
- "updated": "2026-12-03T10:31:10.469483+00:00"
+ "free": [],
+ "last_scan": "2026-12-03T10:45:38.690172+00:00",
+ "updated": "2026-12-03T10:45:38.690172+00:00"
 }
