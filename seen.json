@@ -589,6 +589,7 @@
   "oppia/oppia#28359",
   "oppia/oppia#28390",
   "oppia/oppia#28394",
+  "oppia/oppia#28397",
   "oppia/oppia-android#6585",
   "oppia/oppia-android#6590",
   "oppia/oppia-android#6591",
@@ -627,6 +628,6 @@
   "zulip/zulip-terminal#1702"
  ],
  "free": [],
- "last_scan": "2026-12-03T04:01:08.116486+00:00",
- "updated": "2026-12-03T04:01:08.116486+00:00"
+ "last_scan": "2026-12-03T04:15:39.422740+00:00",
+ "updated": "2026-12-03T04:15:39.422740+00:00"
 }
