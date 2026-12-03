@@ -157,6 +157,7 @@
   "OWASP/OpenCRE#1261",
   "OWASP/OpenCRE#1263",
   "OWASP/OpenCRE#1266",
+  "OWASP/OpenCRE#1267",
   "OWASP/cve-lite-cli#1846",
   "OWASP/cve-lite-cli#1847",
   "OWASP/cve-lite-cli#1856",
@@ -645,7 +646,9 @@
   "zulip/zulip-terminal#1699",
   "zulip/zulip-terminal#1702"
  ],
- "free": [],
- "last_scan": "2026-12-03T09:15:40.370472+00:00",
- "updated": "2026-12-03T09:15:40.370472+00:00"
+ "free": [
+  "OWASP/OpenCRE#1267"
+ ],
+ "last_scan": "2026-12-03T09:31:00.003648+00:00",
+ "updated": "2026-12-03T09:31:00.003648+00:00"
 }
