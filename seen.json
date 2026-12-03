@@ -71,6 +71,11 @@
   "AOSSIE-Org/Rein#540",
   "AOSSIE-Org/Rein#543",
   "AOSSIE-Org/Rein#547",
+  "AOSSIE-Org/Rein#550",
+  "AOSSIE-Org/Rein#551",
+  "AOSSIE-Org/Rein#552",
+  "AOSSIE-Org/Rein#553",
+  "AOSSIE-Org/Rein#554",
   "AOSSIE-Org/Resonate-Backend#195",
   "AOSSIE-Org/Resonate-Backend#196",
   "AOSSIE-Org/SkillBot#74",
@@ -696,11 +701,12 @@
   "zulip/zulip-terminal#1702"
  ],
  "free": [
-  "RocketChat/Rocket.Chat.Houston#9",
-  "godotengine/godot#126070",
-  "godotengine/godot#126071",
-  "learningequality/studio#6504"
+  "AOSSIE-Org/Rein#550",
+  "AOSSIE-Org/Rein#551",
+  "AOSSIE-Org/Rein#552",
+  "AOSSIE-Org/Rein#553",
+  "AOSSIE-Org/Rein#554"
  ],
- "last_scan": "2026-12-03T18:41:16.996366+00:00",
- "updated": "2026-12-03T18:41:16.996366+00:00"
+ "last_scan": "2026-12-03T18:45:41.484011+00:00",
+ "updated": "2026-12-03T18:45:41.484011+00:00"
 }

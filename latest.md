@@ -1,13 +1,14 @@
 # GSoC watcher
 
-Last run: 2026-12-03 18:41 UTC  
+Last run: 2026-12-03 18:45 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-03T18:31:02Z: **11** new, **6** passed the noise/interest filter, **4** genuinely free.
+Scanned issues opened since 2026-12-03T18:41:16Z: **11** new, **5** passed the noise/interest filter, **5** genuinely free.
 
 ## Free to claim
 
-- [learningequality/studio#6504](https://github.com/learningequality/studio/issues/6504) **[beginner]** kolibri_public test_contentnode_list flakes on unordered file lists
-- [RocketChat/Rocket.Chat.Houston#9](https://github.com/RocketChat/Rocket.Chat.Houston/issues/9) houston's text reads as a support-only tool
-- [godotengine/godot#126070](https://github.com/godotengine/godot/issues/126070) [iOS] Virtual keyboard show/hide animation stutters due to CADisplayLink/drawView contention and duplicate virtual_keyboard_show calls
-- [godotengine/godot#126071](https://github.com/godotengine/godot/issues/126071) [iOS] DisplayServer.virtual_keyboard_get_height() updates ~400 ms late (only observes UIKeyboardDidShow/DidHide instead of WillShow/WillHide)
+- [AOSSIE-Org/Rein#550](https://github.com/AOSSIE-Org/Rein/issues/550) [Bug]: POST /api/config accepts any uploadDir, so file sharing can be pointed at /
+- [AOSSIE-Org/Rein#551](https://github.com/AOSSIE-Org/Rein/issues/551) [Bug]: Every uploaded file is attributed to "host", even when uploaded from a remote client
+- [AOSSIE-Org/Rein#552](https://github.com/AOSSIE-Org/Rein/issues/552) [Bug]: Token check drops out before the constant-time compare when the lengths differ
+- [AOSSIE-Org/Rein#553](https://github.com/AOSSIE-Org/Rein/issues/553) [Bug]: CONTRIBUTING.md asks for Node v18+ but a runtime dependency needs >=22
+- [AOSSIE-Org/Rein#554](https://github.com/AOSSIE-Org/Rein/issues/554) [Bug]: Two typos in CONTRIBUTING.md ("Opem to All", "work(preferable)")
