@@ -26,6 +26,7 @@
   "AOSSIE-Org/Gitcord-GithubDiscordBot#271",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#275",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#276",
+  "AOSSIE-Org/MCP-Template#40",
   "AOSSIE-Org/Ogh#30",
   "AOSSIE-Org/Ogh#31",
   "AOSSIE-Org/OpenVerifiableLLM#389",
@@ -51,6 +52,7 @@
   "AOSSIE-Org/PictoPy#1802",
   "AOSSIE-Org/PictoPy#1803",
   "AOSSIE-Org/PictoPy#1805",
+  "AOSSIE-Org/PictoPy#1809",
   "AOSSIE-Org/PullRequestDashboard#72",
   "AOSSIE-Org/PullRequestDashboard#73",
   "AOSSIE-Org/Rein#529",
@@ -315,6 +317,7 @@
   "OWASP/www-project-mcp-top-10#79",
   "OneBusAway/wayfinder#770",
   "OneBusAway/wayfinder#793",
+  "RocketChat/Apps.QuickReplies#86",
   "RocketChat/EmbeddedChat#1465",
   "RocketChat/EmbeddedChat#1466",
   "RocketChat/EmbeddedChat#1471",
@@ -461,6 +464,7 @@
   "godotengine/godot#126043",
   "godotengine/godot#126046",
   "godotengine/godot#126048",
+  "godotengine/godot#126050",
   "godotengine/godot-csharp-vscode#72",
   "godotengine/godot-docs#12538",
   "godotengine/godot-docs#12546",
@@ -648,7 +652,9 @@
   "zulip/zulip-terminal#1699",
   "zulip/zulip-terminal#1702"
  ],
- "free": [],
- "last_scan": "2026-12-03T10:45:38.690172+00:00",
- "updated": "2026-12-03T10:45:38.690172+00:00"
+ "free": [
+  "godotengine/godot#126050"
+ ],
+ "last_scan": "2026-12-03T11:01:23.977949+00:00",
+ "updated": "2026-12-03T11:01:23.977949+00:00"
 }
