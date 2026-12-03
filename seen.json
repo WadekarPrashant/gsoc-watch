@@ -376,6 +376,8 @@
   "OWASP/www-project-hactu8#69",
   "OWASP/www-project-hactu8#70",
   "OWASP/www-project-hactu8#71",
+  "OWASP/www-project-hactu8#72",
+  "OWASP/www-project-hactu8#73",
   "OWASP/www-project-mcp-top-10#79",
   "OneBusAway/wayfinder#770",
   "OneBusAway/wayfinder#793",
@@ -765,15 +767,9 @@
   "zulip/zulip-terminal#1702"
  ],
  "free": [
-  "OWASP/www-project-hactu8#65",
-  "OWASP/www-project-hactu8#66",
-  "OWASP/www-project-hactu8#67",
-  "OWASP/www-project-hactu8#68",
-  "OWASP/www-project-hactu8#69",
-  "OWASP/www-project-hactu8#70",
-  "OWASP/www-project-hactu8#71",
-  "Submitty/Submitty#13749"
+  "OWASP/www-project-hactu8#72",
+  "OWASP/www-project-hactu8#73"
  ],
- "last_scan": "2026-12-03T22:45:38.515161+00:00",
- "updated": "2026-12-03T22:45:38.515161+00:00"
+ "last_scan": "2026-12-03T23:01:14.712596+00:00",
+ "updated": "2026-12-03T23:01:14.712596+00:00"
 }
