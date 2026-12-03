@@ -41,6 +41,7 @@
   "AOSSIE-Org/OpenVerifiableLLM#409",
   "AOSSIE-Org/OpenVerifiableLLM#411",
   "AOSSIE-Org/OpenVerifiableLLM#414",
+  "AOSSIE-Org/OpenVerifiableLLM#419",
   "AOSSIE-Org/PictoPy#1786",
   "AOSSIE-Org/PictoPy#1787",
   "AOSSIE-Org/PictoPy#1788",
@@ -630,6 +631,7 @@
   "oppia/oppia#28397",
   "oppia/oppia#28401",
   "oppia/oppia#28412",
+  "oppia/oppia#28413",
   "oppia/oppia-android#6585",
   "oppia/oppia-android#6590",
   "oppia/oppia-android#6591",
@@ -667,7 +669,10 @@
   "zulip/zulip-terminal#1699",
   "zulip/zulip-terminal#1702"
  ],
- "free": [],
- "last_scan": "2026-12-03T14:15:39.676870+00:00",
- "updated": "2026-12-03T14:15:39.676870+00:00"
+ "free": [
+  "AOSSIE-Org/OpenVerifiableLLM#419",
+  "oppia/oppia#28413"
+ ],
+ "last_scan": "2026-12-03T14:31:02.779849+00:00",
+ "updated": "2026-12-03T14:31:02.779849+00:00"
 }
