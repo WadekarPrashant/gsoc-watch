@@ -351,6 +351,7 @@
   "apache/magpie#2565",
   "apache/magpie#2566",
   "apache/magpie#2567",
+  "apache/magpie#2631",
   "apache/maven-archetype#1086",
   "apache/maven-assembly-plugin#1425",
   "apache/maven-changelog-plugin#269",
@@ -628,7 +629,9 @@
   "zulip/zulip-terminal#1699",
   "zulip/zulip-terminal#1702"
  ],
- "free": [],
- "last_scan": "2026-12-03T05:01:13.180088+00:00",
- "updated": "2026-12-03T05:01:13.180088+00:00"
+ "free": [
+  "apache/magpie#2631"
+ ],
+ "last_scan": "2026-12-03T05:15:39.465640+00:00",
+ "updated": "2026-12-03T05:15:39.465640+00:00"
 }
