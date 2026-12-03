@@ -625,10 +625,7 @@
   "zulip/zulip-terminal#1699",
   "zulip/zulip-terminal#1702"
  ],
- "free": [
-  "mautic/mautic#18472",
-  "meshery/meshery#24886"
- ],
- "last_scan": "2026-12-03T01:31:03.388038+00:00",
- "updated": "2026-12-03T01:31:03.388038+00:00"
+ "free": [],
+ "last_scan": "2026-12-03T01:45:40.402517+00:00",
+ "updated": "2026-12-03T01:45:40.402517+00:00"
 }
