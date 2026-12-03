@@ -1,10 +1,11 @@
 # GSoC watcher
 
-Last run: 2026-12-03 01:15 UTC  
+Last run: 2026-12-03 01:31 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-03T01:01:21Z: **7** new, **1** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-12-03T01:15:37Z: **7** new, **2** passed the noise/interest filter, **2** genuinely free.
 
 ## Free to claim
 
-- [godotengine/godot#126043](https://github.com/godotengine/godot/issues/126043) Rapport 1
+- [meshery/meshery#24886](https://github.com/meshery/meshery/issues/24886) **[beginner]** [Docs] Integration tests table in compatibility matrix page is unreable in light mode
+- [mautic/mautic#18472](https://github.com/mautic/mautic/issues/18472) **[beginner]** Uncaught TypeError when creating/editing "Visits a specific URL" point action
