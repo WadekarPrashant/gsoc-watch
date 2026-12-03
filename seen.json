@@ -169,6 +169,8 @@
   "OWASP/Nest#5980",
   "OWASP/Nest#5983",
   "OWASP/Nest#5985",
+  "OWASP/Nest#5987",
+  "OWASP/Nest#5988",
   "OWASP/Nettacker#1945",
   "OWASP/Nettacker#1950",
   "OWASP/Nettacker#1951",
@@ -735,11 +737,7 @@
   "zulip/zulip-terminal#1699",
   "zulip/zulip-terminal#1702"
  ],
- "free": [
-  "godotengine/godot#126074",
-  "matrix-org/matrix-spec#2490",
-  "stjude-rust-labs/sprocket#1474"
- ],
- "last_scan": "2026-12-03T21:15:50.302915+00:00",
- "updated": "2026-12-03T21:15:50.302915+00:00"
+ "free": [],
+ "last_scan": "2026-12-03T21:31:07.077626+00:00",
+ "updated": "2026-12-03T21:31:07.077626+00:00"
 }
