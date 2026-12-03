@@ -2,6 +2,7 @@
  "seen": [
   "AOSSIE-Org/BabyNest#315",
   "AOSSIE-Org/BabyNest#316",
+  "AOSSIE-Org/BringYourOwnKey#5",
   "AOSSIE-Org/DebateAI#817",
   "AOSSIE-Org/DebateAI#820",
   "AOSSIE-Org/DebateAI#823",
@@ -96,6 +97,7 @@
   "OWASP/ASVS#3467",
   "OWASP/ASVS#3468",
   "OWASP/ASVS#3469",
+  "OWASP/ASVS#3470",
   "OWASP/Agentic-Evidence#24",
   "OWASP/Agentic-Evidence#25",
   "OWASP/Agentic-Evidence#26",
@@ -335,6 +337,7 @@
   "OWASP/owasp-ctf-in-a-box#870",
   "OWASP/owasp-ctf-in-a-box#871",
   "OWASP/owasp-ctf-in-a-box#877",
+  "OWASP/owasp-ctf-in-a-box#879",
   "OWASP/quantum-security-project#66",
   "OWASP/quantum-security-project#69",
   "OWASP/secure-agent-playbook#35",
@@ -727,11 +730,9 @@
   "zulip/zulip-terminal#1702"
  ],
  "free": [
-  "AOSSIE-Org/Ogh#36",
-  "AOSSIE-Org/Ogh#37",
-  "AOSSIE-Org/Rein#556",
-  "OWASP/ASVS#3469"
+  "AOSSIE-Org/BringYourOwnKey#5",
+  "OWASP/ASVS#3470"
  ],
- "last_scan": "2026-12-03T20:30:57.243964+00:00",
- "updated": "2026-12-03T20:30:57.243964+00:00"
+ "last_scan": "2026-12-03T20:45:39.026813+00:00",
+ "updated": "2026-12-03T20:45:39.026813+00:00"
 }
