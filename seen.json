@@ -87,6 +87,7 @@
   "OWASP/Agentic-Evidence#36",
   "OWASP/Agentic-Evidence#37",
   "OWASP/Agentic-Evidence#38",
+  "OWASP/Agentic-Evidence#45",
   "OWASP/Agentic-Threat-Auditor#6",
   "OWASP/Agentic-Threat-Auditor#8",
   "OWASP/CheatSheetSeries#3052",
@@ -307,6 +308,7 @@
   "OWASP/www-project-api-security-testing-framework#206",
   "OWASP/www-project-api-security-testing-framework#208",
   "OWASP/www-project-api-security-testing-framework#211",
+  "OWASP/www-project-mcp-top-10#79",
   "OneBusAway/wayfinder#770",
   "OneBusAway/wayfinder#793",
   "RocketChat/EmbeddedChat#1465",
@@ -450,6 +452,7 @@
   "godotengine/godot#126040",
   "godotengine/godot#126042",
   "godotengine/godot#126043",
+  "godotengine/godot#126046",
   "godotengine/godot-csharp-vscode#72",
   "godotengine/godot-docs#12538",
   "godotengine/godot-docs#12546",
@@ -630,7 +633,11 @@
   "zulip/zulip-terminal#1699",
   "zulip/zulip-terminal#1702"
  ],
- "free": [],
- "last_scan": "2026-12-03T05:45:37.401641+00:00",
- "updated": "2026-12-03T05:45:37.401641+00:00"
+ "free": [
+  "OWASP/Agentic-Evidence#45",
+  "OWASP/www-project-mcp-top-10#79",
+  "godotengine/godot#126046"
+ ],
+ "last_scan": "2026-12-03T06:01:11.526510+00:00",
+ "updated": "2026-12-03T06:01:11.526510+00:00"
 }
