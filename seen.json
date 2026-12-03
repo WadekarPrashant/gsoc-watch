@@ -146,6 +146,7 @@
   "OWASP/Nest#5967",
   "OWASP/Nest#5969",
   "OWASP/Nest#5978",
+  "OWASP/Nest#5980",
   "OWASP/Nettacker#1945",
   "OWASP/Nettacker#1950",
   "OWASP/Nettacker#1951",
@@ -326,6 +327,7 @@
   "OneBusAway/wayfinder#770",
   "OneBusAway/wayfinder#793",
   "RocketChat/Apps.QuickReplies#86",
+  "RocketChat/Apps.QuickReplies#88",
   "RocketChat/EmbeddedChat#1465",
   "RocketChat/EmbeddedChat#1466",
   "RocketChat/EmbeddedChat#1471",
@@ -564,6 +566,7 @@
   "meshery/meshery.io#3346",
   "meshery/meshery.io#3353",
   "meshery/meshery.io#3361",
+  "mozilla/ai-dev#7782",
   "openfoodfacts/nutripatrol#225",
   "openfoodfacts/openfoodfacts-auth#480",
   "openfoodfacts/openfoodfacts-explorer#2282",
@@ -638,6 +641,7 @@
   "oppia/oppia#28412",
   "oppia/oppia#28413",
   "oppia/oppia#28414",
+  "oppia/oppia#28415",
   "oppia/oppia-android#6585",
   "oppia/oppia-android#6590",
   "oppia/oppia-android#6591",
@@ -676,9 +680,10 @@
   "zulip/zulip-terminal#1702"
  ],
  "free": [
-  "AOSSIE-Org/OrgExplorer#481",
-  "oppia/oppia#28414"
+  "OWASP/Nest#5980",
+  "mozilla/ai-dev#7782",
+  "oppia/oppia#28415"
  ],
- "last_scan": "2026-12-03T15:15:40.941004+00:00",
- "updated": "2026-12-03T15:15:40.941004+00:00"
+ "last_scan": "2026-12-03T15:31:00.439736+00:00",
+ "updated": "2026-12-03T15:31:00.439736+00:00"
 }

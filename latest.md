@@ -1,11 +1,12 @@
 # GSoC watcher
 
-Last run: 2026-12-03 15:15 UTC  
+Last run: 2026-12-03 15:31 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-03T15:01:18Z: **15** new, **2** passed the noise/interest filter, **2** genuinely free.
+Scanned issues opened since 2026-12-03T15:15:40Z: **17** new, **4** passed the noise/interest filter, **3** genuinely free.
 
 ## Free to claim
 
-- [AOSSIE-Org/OrgExplorer#481](https://github.com/AOSSIE-Org/OrgExplorer/issues/481) Fix flaky activity classification test and missing ResizeObserver in JSDOM
-- [oppia/oppia#28414](https://github.com/oppia/oppia/issues/28414) [BUG]: Outdated-only voiceover card leaks and plays previous card's audio in both old and new lesson players
+- [mozilla/ai-dev#7782](https://github.com/mozilla/ai-dev/issues/7782) **[beginner]** Enable flake8-annotations (ANN) linting rules
+- [oppia/oppia#28415](https://github.com/oppia/oppia/issues/28415) [BUG]: Opening lesson with initialContentLanguageCode URL parameter breaks voiceover and card language state in old and new lesson players
+- [OWASP/Nest#5980](https://github.com/OWASP/Nest/issues/5980) Project health metrics page shows the wrong projects on page 1 after paginating
