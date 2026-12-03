@@ -104,6 +104,7 @@
   "OWASP/CheatSheetSeries#3091",
   "OWASP/CheatSheetSeries#3093",
   "OWASP/CheatSheetSeries#3095",
+  "OWASP/CheatSheetSeries#3097",
   "OWASP/DecodeBox#39",
   "OWASP/DecodeBox#40",
   "OWASP/DecodeBox#53",
@@ -628,6 +629,6 @@
   "zulip/zulip-terminal#1702"
  ],
  "free": [],
- "last_scan": "2026-12-03T04:15:39.422740+00:00",
- "updated": "2026-12-03T04:15:39.422740+00:00"
+ "last_scan": "2026-12-03T04:30:58.141795+00:00",
+ "updated": "2026-12-03T04:30:58.141795+00:00"
 }
