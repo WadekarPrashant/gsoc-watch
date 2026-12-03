@@ -53,6 +53,7 @@
   "AOSSIE-Org/PictoPy#1803",
   "AOSSIE-Org/PictoPy#1805",
   "AOSSIE-Org/PictoPy#1809",
+  "AOSSIE-Org/PictoPy#1811",
   "AOSSIE-Org/PullRequestDashboard#72",
   "AOSSIE-Org/PullRequestDashboard#73",
   "AOSSIE-Org/Rein#529",
@@ -467,6 +468,7 @@
   "godotengine/godot#126048",
   "godotengine/godot#126050",
   "godotengine/godot#126051",
+  "godotengine/godot#126052",
   "godotengine/godot-csharp-vscode#72",
   "godotengine/godot-docs#12538",
   "godotengine/godot-docs#12546",
@@ -656,7 +658,9 @@
   "zulip/zulip-terminal#1699",
   "zulip/zulip-terminal#1702"
  ],
- "free": [],
- "last_scan": "2026-12-03T12:01:18.654307+00:00",
- "updated": "2026-12-03T12:01:18.654307+00:00"
+ "free": [
+  "godotengine/godot#126052"
+ ],
+ "last_scan": "2026-12-03T12:15:40.735931+00:00",
+ "updated": "2026-12-03T12:15:40.735931+00:00"
 }
