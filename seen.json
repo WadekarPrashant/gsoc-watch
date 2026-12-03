@@ -253,6 +253,7 @@
   "OWASP/cve-lite-cli#1962",
   "OWASP/cve-lite-cli#1963",
   "OWASP/cve-lite-cli#1964",
+  "OWASP/cve-lite-cli#1968",
   "OWASP/legacy2mcp#100",
   "OWASP/legacy2mcp#101",
   "OWASP/legacy2mcp#102",
@@ -753,18 +754,8 @@
   "zulip/zulip-terminal#1702"
  ],
  "free": [
-  "ML4SCI/DeepLense-AI-Scientist#54",
-  "ML4SCI/DeepLense-AI-Scientist#55",
-  "ML4SCI/DeepLense-AI-Scientist#56",
-  "ML4SCI/DeepLense-AI-Scientist#57",
-  "ML4SCI/DeepLense-AI-Scientist#58",
-  "ML4SCI/DeepLense-AI-Scientist#59",
-  "ML4SCI/DeepLense-AI-Scientist#60",
-  "ML4SCI/DeepLense-AI-Scientist#61",
-  "ML4SCI/DeepLense-AI-Scientist#62",
-  "ML4SCI/DeepLense-AI-Scientist#63",
-  "RocketChat/Rocket.Chat.ReactNative#7982"
+  "OWASP/cve-lite-cli#1968"
  ],
- "last_scan": "2026-12-03T22:01:11.760790+00:00",
- "updated": "2026-12-03T22:01:11.760790+00:00"
+ "last_scan": "2026-12-03T22:15:39.298150+00:00",
+ "updated": "2026-12-03T22:15:39.298150+00:00"
 }
