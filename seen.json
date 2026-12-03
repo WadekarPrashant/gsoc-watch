@@ -465,6 +465,7 @@
   "godotengine/godot#126046",
   "godotengine/godot#126048",
   "godotengine/godot#126050",
+  "godotengine/godot#126051",
   "godotengine/godot-csharp-vscode#72",
   "godotengine/godot-docs#12538",
   "godotengine/godot-docs#12546",
@@ -525,6 +526,8 @@
   "llvm/llvm-project#246658",
   "llvm/llvm-project#246669",
   "llvm/llvm-project#248365",
+  "llvm/llvm-project#248394",
+  "llvm/llvm-project#248395",
   "matrix-org/matrix.org#3817",
   "mautic/mautic#18440",
   "mautic/mautic#18472",
@@ -653,8 +656,8 @@
   "zulip/zulip-terminal#1702"
  ],
  "free": [
-  "godotengine/godot#126050"
+  "godotengine/godot#126051"
  ],
- "last_scan": "2026-12-03T11:01:23.977949+00:00",
- "updated": "2026-12-03T11:01:23.977949+00:00"
+ "last_scan": "2026-12-03T11:15:40.960774+00:00",
+ "updated": "2026-12-03T11:15:40.960774+00:00"
 }
