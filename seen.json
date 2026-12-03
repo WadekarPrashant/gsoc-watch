@@ -168,6 +168,7 @@
   "OWASP/Nest#5978",
   "OWASP/Nest#5980",
   "OWASP/Nest#5983",
+  "OWASP/Nest#5985",
   "OWASP/Nettacker#1945",
   "OWASP/Nettacker#1950",
   "OWASP/Nettacker#1951",
@@ -518,6 +519,7 @@
   "godotengine/godot#126059",
   "godotengine/godot#126070",
   "godotengine/godot#126071",
+  "godotengine/godot#126074",
   "godotengine/godot-csharp-vscode#72",
   "godotengine/godot-docs#12538",
   "godotengine/godot-docs#12546",
@@ -591,6 +593,7 @@
   "llvm/llvm-project#248365",
   "llvm/llvm-project#248394",
   "llvm/llvm-project#248395",
+  "matrix-org/matrix-spec#2490",
   "matrix-org/matrix.org#3817",
   "mautic/mautic#18440",
   "mautic/mautic#18472",
@@ -604,6 +607,7 @@
   "meshery/meshery#24733",
   "meshery/meshery#24858",
   "meshery/meshery#24886",
+  "meshery/meshery#24946",
   "meshery/meshery.io#3317",
   "meshery/meshery.io#3321",
   "meshery/meshery.io#3322",
@@ -711,6 +715,7 @@
   "stdlib-js/stdlib#17030",
   "stdlib-js/stdlib#17031",
   "stdlib-js/stdlib#17032",
+  "stjude-rust-labs/sprocket#1474",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -730,7 +735,11 @@
   "zulip/zulip-terminal#1699",
   "zulip/zulip-terminal#1702"
  ],
- "free": [],
- "last_scan": "2026-12-03T21:01:17.218513+00:00",
- "updated": "2026-12-03T21:01:17.218513+00:00"
+ "free": [
+  "godotengine/godot#126074",
+  "matrix-org/matrix-spec#2490",
+  "stjude-rust-labs/sprocket#1474"
+ ],
+ "last_scan": "2026-12-03T21:15:50.302915+00:00",
+ "updated": "2026-12-03T21:15:50.302915+00:00"
 }
