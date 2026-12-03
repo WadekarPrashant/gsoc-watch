@@ -329,6 +329,7 @@
   "OneBusAway/wayfinder#793",
   "RocketChat/Apps.QuickReplies#86",
   "RocketChat/Apps.QuickReplies#88",
+  "RocketChat/Apps.QuickReplies#90",
   "RocketChat/EmbeddedChat#1465",
   "RocketChat/EmbeddedChat#1466",
   "RocketChat/EmbeddedChat#1471",
@@ -680,9 +681,7 @@
   "zulip/zulip-terminal#1699",
   "zulip/zulip-terminal#1702"
  ],
- "free": [
-  "OWASP/CheatSheetSeries#3100"
- ],
- "last_scan": "2026-12-03T15:45:46.466445+00:00",
- "updated": "2026-12-03T15:45:46.466445+00:00"
+ "free": [],
+ "last_scan": "2026-12-03T16:01:18.238169+00:00",
+ "updated": "2026-12-03T16:01:18.238169+00:00"
 }
