@@ -558,6 +558,7 @@
   "godotengine/godot#126074",
   "godotengine/godot#126078",
   "godotengine/godot#126079",
+  "godotengine/godot#126081",
   "godotengine/godot-csharp-vscode#72",
   "godotengine/godot-docs#12538",
   "godotengine/godot-docs#12546",
@@ -637,6 +638,7 @@
   "mautic/mautic#18440",
   "mautic/mautic#18472",
   "mautic/mautic#18485",
+  "mautic/mautic#18488",
   "meshery/meshery#24534",
   "meshery/meshery#24572",
   "meshery/meshery#24645",
@@ -775,7 +777,10 @@
   "zulip/zulip-terminal#1699",
   "zulip/zulip-terminal#1702"
  ],
- "free": [],
- "last_scan": "2026-12-04T06:15:38.492896+00:00",
- "updated": "2026-12-04T06:15:38.492896+00:00"
+ "free": [
+  "godotengine/godot#126081",
+  "mautic/mautic#18488"
+ ],
+ "last_scan": "2026-12-04T06:30:57.098791+00:00",
+ "updated": "2026-12-04T06:30:57.098791+00:00"
 }
