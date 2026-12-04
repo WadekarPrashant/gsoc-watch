@@ -572,6 +572,7 @@
   "godotengine/godot#126081",
   "godotengine/godot#126088",
   "godotengine/godot#126089",
+  "godotengine/godot#126091",
   "godotengine/godot-csharp-vscode#72",
   "godotengine/godot-docs#12538",
   "godotengine/godot-docs#12546",
@@ -801,9 +802,8 @@
   "zulip/zulip-terminal#1702"
  ],
  "free": [
-  "OWASP/ASVS#3471",
-  "godotengine/godot#126089"
+  "godotengine/godot#126091"
  ],
- "last_scan": "2026-12-04T15:45:42.019436+00:00",
- "updated": "2026-12-04T15:45:42.019436+00:00"
+ "last_scan": "2026-12-04T16:01:14.586227+00:00",
+ "updated": "2026-12-04T16:01:14.586227+00:00"
 }
