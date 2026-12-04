@@ -114,6 +114,7 @@
   "OWASP/ASVS#3468",
   "OWASP/ASVS#3469",
   "OWASP/ASVS#3470",
+  "OWASP/ASVS#3471",
   "OWASP/Agentic-Evidence#24",
   "OWASP/Agentic-Evidence#25",
   "OWASP/Agentic-Evidence#26",
@@ -570,6 +571,7 @@
   "godotengine/godot#126079",
   "godotengine/godot#126081",
   "godotengine/godot#126088",
+  "godotengine/godot#126089",
   "godotengine/godot-csharp-vscode#72",
   "godotengine/godot-docs#12538",
   "godotengine/godot-docs#12546",
@@ -799,8 +801,9 @@
   "zulip/zulip-terminal#1702"
  ],
  "free": [
-  "RocketChat/Rocket.Chat#44175"
+  "OWASP/ASVS#3471",
+  "godotengine/godot#126089"
  ],
- "last_scan": "2026-12-04T15:31:05.613083+00:00",
- "updated": "2026-12-04T15:31:05.613083+00:00"
+ "last_scan": "2026-12-04T15:45:42.019436+00:00",
+ "updated": "2026-12-04T15:45:42.019436+00:00"
 }
