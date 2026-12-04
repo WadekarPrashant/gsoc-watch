@@ -436,6 +436,8 @@
   "RocketChat/Rocket.Chat#44123",
   "RocketChat/Rocket.Chat#44175",
   "RocketChat/Rocket.Chat#44188",
+  "RocketChat/Rocket.Chat#44189",
+  "RocketChat/Rocket.Chat#44190",
   "RocketChat/Rocket.Chat.Electron#3705",
   "RocketChat/Rocket.Chat.Houston#11",
   "RocketChat/Rocket.Chat.Houston#13",
@@ -845,13 +847,16 @@
   "OWASP/www-project-api-security-testing-framework#218": "",
   "OWASP/AISVS#1248": ""
  },
- "free": [],
+ "free": [
+  "RocketChat/Rocket.Chat#44189",
+  "RocketChat/Rocket.Chat#44190"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-04T22:30:57.682197+00:00",
- "updated": "2026-12-04T22:30:57.682197+00:00"
+ "last_scan": "2026-12-04T22:45:37.151125+00:00",
+ "updated": "2026-12-04T22:45:37.151125+00:00"
 }
