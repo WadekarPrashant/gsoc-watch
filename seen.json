@@ -839,19 +839,16 @@
   "OWASP/wrongsecrets-ctf-party#766": "",
   "OWASP/AISVS#1247": "",
   "OWASP/www-project-api-security-testing-framework#215": "",
-  "OWASP/wrongsecrets#1715": ""
+  "OWASP/wrongsecrets#1715": "",
+  "OWASP/Nest#6004": "bug"
  },
- "free": [
-  "ML4SCI/DeepLense-AI-Scientist#74",
-  "ML4SCI/DeepLense-AI-Scientist#75",
-  "ML4SCI/DeepLense-AI-Scientist#76"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-04T21:01:21.468070+00:00",
- "updated": "2026-12-04T21:01:21.468070+00:00"
+ "last_scan": "2026-12-04T21:15:38.196031+00:00",
+ "updated": "2026-12-04T21:15:38.196031+00:00"
 }
