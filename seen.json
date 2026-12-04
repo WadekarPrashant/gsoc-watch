@@ -847,16 +847,13 @@
   "OWASP/www-project-api-security-testing-framework#218": "",
   "OWASP/AISVS#1248": ""
  },
- "free": [
-  "RocketChat/Rocket.Chat#44189",
-  "RocketChat/Rocket.Chat#44190"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-04T22:45:37.151125+00:00",
- "updated": "2026-12-04T22:45:37.151125+00:00"
+ "last_scan": "2026-12-04T23:01:15.420343+00:00",
+ "updated": "2026-12-04T23:01:15.420343+00:00"
 }
