@@ -1,10 +1,10 @@
 # GSoC watcher
 
-Last run: 2026-12-04 16:45 UTC  
+Last run: 2026-12-04 17:01 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-04T16:31:00Z: **17** new, **3** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-12-04T16:45:40Z: **17** new, **2** passed the noise/interest filter, **1** genuinely free.
 
 ## Free to claim
 
-- [RocketChat/Rocket.Chat.Houston#13](https://github.com/RocketChat/Rocket.Chat.Houston/issues/13) Releases are published by hand from a maintainer's machine
+- [konflux-ci/integration-service#1945](https://github.com/konflux-ci/integration-service/issues/1945) **[beginner]** Add e2e-tests compilation check to CI to catch import errors before merge
