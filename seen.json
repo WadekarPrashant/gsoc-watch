@@ -258,6 +258,7 @@
   "OWASP/cve-lite-cli#1963",
   "OWASP/cve-lite-cli#1964",
   "OWASP/cve-lite-cli#1968",
+  "OWASP/cve-lite-cli#1969",
   "OWASP/legacy2mcp#100",
   "OWASP/legacy2mcp#101",
   "OWASP/legacy2mcp#102",
@@ -770,6 +771,6 @@
   "zulip/zulip-terminal#1702"
  ],
  "free": [],
- "last_scan": "2026-12-04T02:30:59.226536+00:00",
- "updated": "2026-12-04T02:30:59.226536+00:00"
+ "last_scan": "2026-12-04T02:45:37.929542+00:00",
+ "updated": "2026-12-04T02:45:37.929542+00:00"
 }
