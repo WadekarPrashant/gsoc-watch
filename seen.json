@@ -844,15 +844,13 @@
   "OWASP/Nest#6004": "bug",
   "OWASP/www-project-api-security-testing-framework#218": ""
  },
- "free": [
-  "RocketChat/Rocket.Chat#44188"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-04T21:45:38.766990+00:00",
- "updated": "2026-12-04T21:45:38.766990+00:00"
+ "last_scan": "2026-12-04T22:01:10.824319+00:00",
+ "updated": "2026-12-04T22:01:10.824319+00:00"
 }
