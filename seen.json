@@ -759,6 +759,7 @@
   "sugarlabs/musicblocks-v4#1098",
   "sugarlabs/musicblocks-v4#1099",
   "sugarlabs/musicblocks-v4#1100",
+  "sympy/sympy#31514",
   "zulip/zulip#40842",
   "zulip/zulip#40848",
   "zulip/zulip#40850",
@@ -772,6 +773,6 @@
   "zulip/zulip-terminal#1702"
  ],
  "free": [],
- "last_scan": "2026-12-04T03:45:36.850651+00:00",
- "updated": "2026-12-04T03:45:36.850651+00:00"
+ "last_scan": "2026-12-04T04:01:09.029798+00:00",
+ "updated": "2026-12-04T04:01:09.029798+00:00"
 }
