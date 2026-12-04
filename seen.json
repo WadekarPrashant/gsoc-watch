@@ -89,6 +89,8 @@
   "CCExtractor/ccextractor#2520",
   "CCExtractor/ccsync#482",
   "CCExtractor/ccsync#484",
+  "CCExtractor/ccsync#488",
+  "CCExtractor/ccsync#489",
   "CCExtractor/sample-platform#1295",
   "ML4SCI/DeepLense-AI-Scientist#54",
   "ML4SCI/DeepLense-AI-Scientist#55",
@@ -774,6 +776,6 @@
   "zulip/zulip-terminal#1702"
  ],
  "free": [],
- "last_scan": "2026-12-04T05:01:14.231181+00:00",
- "updated": "2026-12-04T05:01:14.231181+00:00"
+ "last_scan": "2026-12-04T05:15:39.625625+00:00",
+ "updated": "2026-12-04T05:15:39.625625+00:00"
 }
