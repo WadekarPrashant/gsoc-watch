@@ -478,6 +478,17 @@ def newly_claimable(already):
             keys.add(key)
             if key in already:
                 continue
+            # The query only proves nobody is assigned. It cannot see a fix
+            # that already merged without closing the issue, or a cross-
+            # referenced open PR. cve-lite-cli#1590 passed every filter here
+            # while being fixed and parked: open, unassigned, `help wanted`,
+            # no linked PR, and the author asking a maintainer to close it.
+            v = is_free(repo, it["number"], it.get("body") or "",
+                        (it.get("user") or {}).get("login", ""))
+            if not v:
+                # None means the API failed. Neither it nor a False lands in
+                # `already`, so a transient failure is retried next run.
+                continue
             out.append({"repo": repo, "num": it["number"],
                         "title": it["title"], "url": it["html_url"],
                         "beginner": True, "claimable": True})
