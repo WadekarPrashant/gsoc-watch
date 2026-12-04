@@ -431,7 +431,12 @@ def owasp_sweep(prev, stamp):
     # and the pass would never push anything.
     seeding = prev is None
     state, hits = dict(prev or {}), []
-    q = f"org:{PRIMARY_OWNER} is:issue is:open no:assignee updated:>={stamp}"
+    # `-linked:pr` is the one filter that stays. "Every issue, labels or
+    # not" does not mean issues whose author already has a PR open on
+    # them: legacy2mcp#204, #205 and #206 were each pushed as new while
+    # PR #207, by the same person, was already linked to close all three.
+    q = (f"org:{PRIMARY_OWNER} is:issue is:open no:assignee "
+         f"-linked:pr updated:>={stamp}")
     for it in search(q, pages=5):
         m = re.match(r"https?://github\.com/([^/]+)/([^/]+)/issues/",
                      it["html_url"])
