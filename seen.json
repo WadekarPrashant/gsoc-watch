@@ -833,7 +833,8 @@
   "OWASP/Nest#6002": "enhancement",
   "OWASP/Nest#6003": "bug",
   "OWASP/owasp-ctf-in-a-box#883": "area:docs,bug,documentation,github_actions,hardening,infrastructure,scoring,security,size:M,test",
-  "OWASP/wrongsecrets-ctf-party#766": ""
+  "OWASP/wrongsecrets-ctf-party#766": "",
+  "OWASP/AISVS#1247": ""
  },
  "free": [],
  "claimable_seen": [
@@ -842,6 +843,6 @@
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-04T20:15:45.684784+00:00",
- "updated": "2026-12-04T20:15:45.684784+00:00"
+ "last_scan": "2026-12-04T20:31:00.536500+00:00",
+ "updated": "2026-12-04T20:31:00.536500+00:00"
 }
