@@ -821,7 +821,10 @@
  "owasp": {
   "OWASP/legacy2mcp#206": "",
   "OWASP/legacy2mcp#205": "",
-  "OWASP/legacy2mcp#204": ""
+  "OWASP/legacy2mcp#204": "",
+  "OWASP/Nest#6001": "bug",
+  "OWASP/Nest#6000": "bug",
+  "OWASP/Nest#5914": "bug"
  },
  "free": [],
  "claimable_seen": [
@@ -830,6 +833,6 @@
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-04T18:15:39.081985+00:00",
- "updated": "2026-12-04T18:15:39.081985+00:00"
+ "last_scan": "2026-12-04T18:30:58.090613+00:00",
+ "updated": "2026-12-04T18:30:58.090613+00:00"
 }
