@@ -631,7 +631,13 @@ def main():
 
     # Claimable items go first: they have a minutes-long window, new issues
     # do not. Both ride the same Telegram message so volume is unchanged.
-    push = owasp_hits + just_claimable + free
+    # owasp_sweep covers all of org:OWASP and WATCH_REPOS holds OWASP repos
+    # too, so one issue can surface in both. The claimable tag is the
+    # stronger signal, so it wins and the OWASP copy is dropped.
+    claimable_keys = {f"{c['repo']}#{c['num']}" for c in just_claimable}
+    owasp_hits = [c for c in owasp_hits
+                  if f"{c['repo']}#{c['num']}" not in claimable_keys]
+    push = just_claimable + owasp_hits + free
     if push:
         print(f"{len(free)} free issue(s), {len(just_claimable)} newly claimable",
               flush=True)
