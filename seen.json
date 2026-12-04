@@ -193,6 +193,7 @@
   "OWASP/Nest#5991",
   "OWASP/Nest#5994",
   "OWASP/Nest#5995",
+  "OWASP/Nest#5996",
   "OWASP/Nettacker#1945",
   "OWASP/Nettacker#1950",
   "OWASP/Nettacker#1951",
@@ -628,6 +629,7 @@
   "learningequality/kolibri-design-system#1443",
   "learningequality/kolibri-design-system#1444",
   "learningequality/kolibri-design-system#1445",
+  "learningequality/kolibri-design-system#1446",
   "learningequality/ricecooker#898",
   "learningequality/studio#6482",
   "learningequality/studio#6485",
@@ -784,6 +786,6 @@
   "zulip/zulip-terminal#1702"
  ],
  "free": [],
- "last_scan": "2026-12-04T10:30:57.514482+00:00",
- "updated": "2026-12-04T10:30:57.514482+00:00"
+ "last_scan": "2026-12-04T10:45:45.076991+00:00",
+ "updated": "2026-12-04T10:45:45.076991+00:00"
 }
