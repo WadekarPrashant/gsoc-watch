@@ -426,8 +426,11 @@ def owasp_sweep(prev, stamp):
     The first run only records. There are ~2700 open unassigned OWASP issues
     and nobody wants them in one message.
     """
-    seeding = not prev
-    state, hits = dict(prev), []
+    # `prev is None` means the key has never been written. An empty dict is a
+    # real seeded state: testing truthiness instead would re-seed every run
+    # and the pass would never push anything.
+    seeding = prev is None
+    state, hits = dict(prev or {}), []
     q = f"org:{PRIMARY_OWNER} is:issue is:open no:assignee updated:>={stamp}"
     for it in search(q, pages=5):
         m = re.match(r"https?://github\.com/([^/]+)/([^/]+)/issues/",
@@ -563,12 +566,12 @@ def main():
     # Failures here must not cost us the new-issue results, so it is wrapped.
     # Primary org: everything, labelled or not, and again when triage lands.
     # Wrapped like the pass below so a failure cannot cost us the main sweep.
-    owasp_state = state.get("owasp", {})
+    owasp_state = state.get("owasp")   # None until the first run
     try:
         owasp_hits, owasp_state = owasp_sweep(owasp_state, stamp)
     except Exception as exc:  # noqa: BLE001
         print(f"  ! OWASP pass failed: {exc}", flush=True)
-        owasp_hits = []
+        owasp_hits, owasp_state = [], (owasp_state or {})
     if owasp_hits:
         print(f"{len(owasp_hits)} OWASP issue(s) new or retriaged", flush=True)
         for c in owasp_hits:
