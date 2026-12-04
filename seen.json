@@ -664,6 +664,7 @@
   "meshery/meshery.io#3353",
   "meshery/meshery.io#3361",
   "meshery/meshery.io#3362",
+  "meshery/meshery.io#3373",
   "mozilla/ai-dev#7782",
   "openfoodfacts/nutripatrol#225",
   "openfoodfacts/openfoodfacts-auth#480",
@@ -782,7 +783,9 @@
   "zulip/zulip-terminal#1699",
   "zulip/zulip-terminal#1702"
  ],
- "free": [],
- "last_scan": "2026-12-04T10:01:12.323312+00:00",
- "updated": "2026-12-04T10:01:12.323312+00:00"
+ "free": [
+  "meshery/meshery.io#3373"
+ ],
+ "last_scan": "2026-12-04T10:15:38.908317+00:00",
+ "updated": "2026-12-04T10:15:38.908317+00:00"
 }
