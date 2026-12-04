@@ -840,7 +840,8 @@
   "OWASP/AISVS#1247": "",
   "OWASP/www-project-api-security-testing-framework#215": "",
   "OWASP/wrongsecrets#1715": "",
-  "OWASP/Nest#6004": "bug"
+  "OWASP/Nest#6004": "bug",
+  "OWASP/www-project-api-security-testing-framework#218": ""
  },
  "free": [],
  "claimable_seen": [
@@ -849,6 +850,6 @@
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-04T21:15:38.196031+00:00",
- "updated": "2026-12-04T21:15:38.196031+00:00"
+ "last_scan": "2026-12-04T21:30:56.444451+00:00",
+ "updated": "2026-12-04T21:30:56.444451+00:00"
 }
