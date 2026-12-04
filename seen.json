@@ -568,6 +568,7 @@
   "godotengine/godot#126078",
   "godotengine/godot#126079",
   "godotengine/godot#126081",
+  "godotengine/godot#126088",
   "godotengine/godot-csharp-vscode#72",
   "godotengine/godot-docs#12538",
   "godotengine/godot-docs#12546",
@@ -796,8 +797,8 @@
   "zulip/zulip-terminal#1702"
  ],
  "free": [
-  "RocketChat/Rocket.Chat.Houston#11"
+  "godotengine/godot#126088"
  ],
- "last_scan": "2026-12-04T14:45:39.412462+00:00",
- "updated": "2026-12-04T14:45:39.412462+00:00"
+ "last_scan": "2026-12-04T15:01:18.805705+00:00",
+ "updated": "2026-12-04T15:01:18.805705+00:00"
 }
