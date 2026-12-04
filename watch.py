@@ -44,8 +44,13 @@ except Exception:  # noqa: BLE001
     pass
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-STATE = os.path.join(HERE, "seen.json")
-LATEST = os.path.join(HERE, "latest.md")
+# State lives in the repo because the Action needs it to survive between
+# runs, and the Action commits it every 30 minutes. That makes the tracked
+# copy a moving target: a local run used to dirty the same file and every
+# `git pull` then conflicted. Point a local run somewhere gitignored:
+#   WATCH_STATE=local-seen.json WATCH_LATEST=local-latest.md python watch.py
+STATE = os.environ.get("WATCH_STATE") or os.path.join(HERE, "seen.json")
+LATEST = os.environ.get("WATCH_LATEST") or os.path.join(HERE, "latest.md")
 ORGS = os.path.join(HERE, "orgs.json")
 
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
@@ -56,10 +61,37 @@ NTFY_SERVER = os.environ.get("NTFY_SERVER", "https://ntfy.sh").rstrip("/")
 
 # Orgs where ANY real issue is worth hearing about, not just beginner-labelled
 # ones. Keep this list short -- every name here adds to the daily volume.
+# godotengine REMOVED 2026-12-03: not a GSoC org since 2022 (3/7: 2020-22,
+# confirmed absent from the official 2023/24/25/26 org lists), and its raw
+# issue firehose was ~60% of every sweep.
 FOCUS = {
-    "zulip", "matplotlib", "learningequality", "godotengine", "oppia",
+    "zulip", "matplotlib", "learningequality", "oppia",
     "RocketChat", "numpy", "scikit-learn", "pandas-dev", "OWASP",
     "openfoodfacts", "AOSSIE-Org", "CCExtractor", "python-gsoc",
+}
+
+# Repos polled separately from the new-issue sweep, because an OLD issue can
+# become takeable with no "new issue" event to catch. Each maps to the extra
+# query terms that define "takeable here"; the base is always
+# `repo:X is:issue is:open no:assignee`.
+#
+#   cve-lite-cli has a claim bot: an issue is unclaimable until a maintainer
+#   strips `needs triage` AND it carries a qualifying label. The gap between
+#   that and someone else's /assign-me has been as short as one minute.
+#
+#   owasp-ctf-in-a-box has NO bot, so the first comment effectively wins.
+#   `comments:0` is the real window -- once anyone has asked, it is gone.
+#   Lost #877 this way: filed 6h before the sweep saw it, claimed at 1h.
+# `-linked:pr` matters more than anything else here: an issue can show
+# no assignee and no comments while someone's PR already closes it, and
+# both bots then refuse the claim. It cut cve-lite from 9 hits to 3 and
+# ctf-in-a-box from 2 to 0, every excluded one a false alarm.
+WATCH_REPOS = {
+    "OWASP/cve-lite-cli":
+        '-label:"needs triage" -linked:pr '
+        'label:"help wanted","good first issue","first-timers-only"',
+    "OWASP/owasp-ctf-in-a-box":
+        "comments:0 -linked:pr",
 }
 
 # How many issues a single Telegram message will list before summarising.
@@ -96,6 +128,22 @@ NOISE_LABEL = re.compile(
     r"anneal|autotest|automated|dependencies|renovate|dependabot", re.I)
 # Some projects explicitly do not want AI-assisted contributions.
 AI_BANNED = re.compile(r"not for ai|no.?ai\b|ai.?free", re.I)
+
+# OWASP is the campaign's primary org: every issue in every OWASP repo is
+# wanted, labelled or not, and again when triage changes it. owasp_sweep()
+# owns them; the generic sweep below skips the owner so nothing doubles up.
+PRIMARY_OWNER = "OWASP"
+# A claim bot answers a failed /assign-me in its own comment. Without this,
+# the contributor's OWN refused claim marked the issue taken for good:
+# cve-lite-cli#1907 was filed here, /assign-me was refused for "needs
+# triage", the watcher never spoke again, and it was lost to someone else
+# 2h30m after a maintainer triaged it and added `help wanted`.
+BOT_REFUSAL = re.compile(
+    r"hasn't been triaged yet|has not been triaged yet|"
+    r"isn't open for claiming|is not open for claiming|"
+    r"already assigned to someone else|can't be claimed|cannot be claimed|"
+    r"you're already assigned to|a maintainer needs to assign", re.I)
+TRIAGE_LABEL = re.compile(r"needs.?triage|awaiting.?triage|untriaged", re.I)
 # Learning Equality stamps a banner into the issue body itself, and a bot
 # turns away anyone who asks anyway. The issue is open, unassigned, labelled
 # "good first issue" -- and still not yours to take. Other projects word it
@@ -263,7 +311,7 @@ def is_free(repo, num, body="", author=""):
     if comments is None:
         return None
     last_claim = last_release = None
-    for c in comments:
+    for idx, c in enumerate(comments):
         cbody = c.get("body") or ""
         if author and c["user"]["login"] == author and SELF_PR.search(cbody):
             return False
@@ -272,8 +320,20 @@ def is_free(repo, num, body="", author=""):
         # ASSIGN_ME was only ever read against the body, but "Please do assign
         # me the issue" is far more often a comment. CLAIM misses it because
         # the object comes before "me" rather than after it.
-        elif CLAIM.search(cbody) or ASSIGN_ME.search(cbody):
-            last_claim = c["created_at"]
+        # A bot never claims an issue, and the claim bot's own refusal says
+        # "can't be claimed", which the CLAIM pattern would otherwise read
+        # as a claim. ABANDON above still applies to bots: that is how the
+        # release notices arrive.
+        elif ((c.get("user") or {}).get("type") != "Bot"
+              and (CLAIM.search(cbody) or ASSIGN_ME.search(cbody))):
+            # A claim the bot turned down leaves the issue free. The refusal
+            # is the next comment, it comes from a bot, and it says so.
+            nxt = comments[idx + 1] if idx + 1 < len(comments) else None
+            refused = (nxt is not None
+                       and (nxt.get("user") or {}).get("type") == "Bot"
+                       and BOT_REFUSAL.search(nxt.get("body") or ""))
+            if not refused:
+                last_claim = c["created_at"]
     if last_claim is None:
         return True
     if last_release and last_release > last_claim:
@@ -289,7 +349,16 @@ def send_telegram(new, extra=0):
     lines = ["*%d GSoC issue%s free to claim*" % (len(new), "s" if len(new) > 1 else ""), ""]
     for i in new:
         title = re.sub(r"[\[\]*_`]", "", i["title"])[:90]
-        tag = " _(beginner)_" if i.get("beginner") else ""
+        if i.get("primary") == "triaged":
+            tag = " *- JUST TRIAGED, /assign-me NOW*"
+        elif i.get("primary") == "labels changed":
+            tag = " *- labels changed*"
+        elif i.get("primary"):
+            tag = " *- OWASP, new*"
+        elif i.get("claimable"):
+            tag = " *- JUST BECAME CLAIMABLE, /assign-me NOW*"
+        else:
+            tag = " _(beginner)_" if i.get("beginner") else ""
         lines.append(f"[{i['repo']}#{i['num']}]({i['url']}){tag}")
         lines.append(title)
         lines.append("")
@@ -347,6 +416,71 @@ def interesting(labels, owner):
     return (beg or owner in FOCUS), beg
 
 
+def owasp_sweep(prev, stamp):
+    """Every OWASP issue, labels or not, on open AND again when triage lands.
+
+    `prev` maps "owner/repo#n" to the label signature last seen. An issue is
+    pushed when it is new to us, and again whenever its labels change, which
+    is what triage looks like from the outside. Returns (hits, new_state).
+
+    The first run only records. There are ~2700 open unassigned OWASP issues
+    and nobody wants them in one message.
+    """
+    seeding = not prev
+    state, hits = dict(prev), []
+    q = f"org:{PRIMARY_OWNER} is:issue is:open no:assignee updated:>={stamp}"
+    for it in search(q, pages=5):
+        m = re.match(r"https?://github\.com/([^/]+)/([^/]+)/issues/",
+                     it["html_url"])
+        if not m:
+            continue
+        repo = f"{m.group(1)}/{m.group(2)}"
+        key = f"{repo}#{it['number']}"
+        sig = ",".join(sorted(l["name"] for l in it.get("labels", [])))
+        was = state.get(key)
+        state[key] = sig
+        if seeding or was == sig:
+            continue
+        if was is None:
+            why = "new"
+        elif TRIAGE_LABEL.search(was) and not TRIAGE_LABEL.search(sig):
+            why = "triaged"
+        else:
+            why = "labels changed"
+        hits.append({"repo": repo, "num": it["number"], "title": it["title"],
+                     "url": it["html_url"], "created": it["created_at"],
+                     "beginner": bool(BEGINNER.search(sig)), "primary": why})
+    if seeding:
+        print(f"  OWASP pass seeded with {len(state)} issues, none pushed",
+              flush=True)
+    # Keep the file bounded. A dropped key simply alerts once more if it returns.
+    if len(state) > 6000:
+        state = dict(sorted(state.items())[-6000:])
+    return hits, state
+
+
+
+def newly_claimable(already):
+    """Issues in WATCH_REPOS that have just become takeable.
+
+    Independent of the new-issue sweep: its own state key, its own query, and
+    it never touches `seen`. One search call per repo. An issue only appears
+    here once -- after that its key lives in `claimable_seen`.
+    """
+    out, keys = [], set()
+    for repo, extra in WATCH_REPOS.items():
+        q = f"repo:{repo} is:issue is:open no:assignee {extra}"
+        for it in search(q, pages=1):
+            key = f"{repo}#{it['number']}"
+            keys.add(key)
+            if key in already:
+                continue
+            out.append({"repo": repo, "num": it["number"],
+                        "title": it["title"], "url": it["html_url"],
+                        "beginner": True, "claimable": True})
+    return out, keys
+
+
 def main():
     if not TOKEN:
         print("ERROR: GITHUB_TOKEN not set")
@@ -401,6 +535,9 @@ def main():
             continue
         if NOISE_REPO.search(key.rsplit("#", 1)[0].split("/")[-1]):
             continue
+        # The primary org has its own pass with no label gate at all.
+        if owner == PRIMARY_OWNER:
+            continue
         keep, beg = interesting(labels, owner)
         if not keep:
             continue
@@ -422,8 +559,40 @@ def main():
             free.append(c)
     free.sort(key=lambda c: (not c["beginner"], c["created"]))
 
+    # Separate pass: gated repos where an OLD issue just became claimable.
+    # Failures here must not cost us the new-issue results, so it is wrapped.
+    # Primary org: everything, labelled or not, and again when triage lands.
+    # Wrapped like the pass below so a failure cannot cost us the main sweep.
+    owasp_state = state.get("owasp", {})
+    try:
+        owasp_hits, owasp_state = owasp_sweep(owasp_state, stamp)
+    except Exception as exc:  # noqa: BLE001
+        print(f"  ! OWASP pass failed: {exc}", flush=True)
+        owasp_hits = []
+    if owasp_hits:
+        print(f"{len(owasp_hits)} OWASP issue(s) new or retriaged", flush=True)
+        for c in owasp_hits:
+            print(f"   >>> [{c['primary']}] {c['repo']}#{c['num']} "
+                  f"{c['title'][:60]}", flush=True)
+
+    claim_seen = set(state.get("claimable_seen", []))
+    try:
+        just_claimable, still_claimable = newly_claimable(claim_seen)
+    except Exception as exc:  # noqa: BLE001
+        print(f"  ! claimable pass failed: {exc}", flush=True)
+        just_claimable, still_claimable = [], claim_seen
+    if just_claimable:
+        print(f"{len(just_claimable)} JUST BECAME CLAIMABLE", flush=True)
+        for c in just_claimable:
+            print(f"   >>> {c['repo']}#{c['num']} {c['title'][:60]}", flush=True)
+    # Drop keys that are no longer claimable so they alert again if they return.
+    claim_seen = (claim_seen & still_claimable) | {
+        f"{c['repo']}#{c['num']}" for c in just_claimable}
+
     json.dump({"seen": sorted(seen | evaluated)[-4000:],
+               "owasp": owasp_state,
                "free": sorted(f"{c['repo']}#{c['num']}" for c in free),
+               "claimable_seen": sorted(claim_seen),
                "last_scan": now.isoformat(),
                "updated": now.isoformat()},
               open(STATE, "w", encoding="utf-8"), indent=1)
@@ -441,11 +610,15 @@ def main():
                 fh.write(f"- [{c['repo']}#{c['num']}]({c['url']}){star} "
                          f"{c['title']}\n")
 
-    if free:
-        print(f"{len(free)} free issue(s)", flush=True)
+    # Claimable items go first: they have a minutes-long window, new issues
+    # do not. Both ride the same Telegram message so volume is unchanged.
+    push = owasp_hits + just_claimable + free
+    if push:
+        print(f"{len(free)} free issue(s), {len(just_claimable)} newly claimable",
+              flush=True)
         for c in free[:20]:
             print(f"   {c['repo']}#{c['num']} {c['title'][:70]}", flush=True)
-        notify(free[:MAX_PUSH], max(0, len(free) - MAX_PUSH))
+        notify(push[:MAX_PUSH], max(0, len(push) - MAX_PUSH))
     else:
         print("nothing new and free this run", flush=True)
     return 0
