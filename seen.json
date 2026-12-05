@@ -868,7 +868,8 @@
   "OWASP/cve-lite-cli#1982": "bug,needs triage",
   "OWASP/Nest#6007": "bug",
   "OWASP/Nest#6008": "bug",
-  "OWASP/Nettacker#1960": ""
+  "OWASP/Nettacker#1960": "",
+  "OWASP/legacy2mcp#99": "adapter,enhancement,help wanted,legacy-tech"
  },
  "free": [],
  "claimable_seen": [
@@ -877,6 +878,6 @@
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-05T10:45:38.490493+00:00",
- "updated": "2026-12-05T10:45:38.490493+00:00"
+ "last_scan": "2026-12-05T11:01:14.426566+00:00",
+ "updated": "2026-12-05T11:01:14.426566+00:00"
 }
