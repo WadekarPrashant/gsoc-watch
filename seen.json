@@ -66,6 +66,7 @@
   "AOSSIE-Org/PictoPy#1813",
   "AOSSIE-Org/PictoPy#1814",
   "AOSSIE-Org/PictoPy#1816",
+  "AOSSIE-Org/PictoPy#1817",
   "AOSSIE-Org/PullRequestDashboard#72",
   "AOSSIE-Org/PullRequestDashboard#73",
   "AOSSIE-Org/Rein#529",
@@ -859,13 +860,15 @@
   "OWASP/AISVS#1249": "",
   "OWASP/OWASP-Top-10-Neocloud-and-AI-Data-Center-Security-Risks#3": "enhancement,help wanted"
  },
- "free": [],
+ "free": [
+  "AOSSIE-Org/PictoPy#1817"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-05T05:30:56.583110+00:00",
- "updated": "2026-12-05T05:30:56.583110+00:00"
+ "last_scan": "2026-12-05T05:45:33.383836+00:00",
+ "updated": "2026-12-05T05:45:33.383836+00:00"
 }
