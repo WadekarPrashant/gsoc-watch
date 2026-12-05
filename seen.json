@@ -30,6 +30,7 @@
   "AOSSIE-Org/Gitcord-GithubDiscordBot#275",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#276",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#279",
+  "AOSSIE-Org/IndexedDB-Import-Export#143",
   "AOSSIE-Org/MCP-Template#40",
   "AOSSIE-Org/Ogh#30",
   "AOSSIE-Org/Ogh#31",
@@ -895,7 +896,7 @@
   "OWASP/Nest#6012": ""
  },
  "free": [
-  "oppia/oppia-android#6605"
+  "AOSSIE-Org/IndexedDB-Import-Export#143"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -903,6 +904,6 @@
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-05T18:01:09.181111+00:00",
- "updated": "2026-12-05T18:01:09.181111+00:00"
+ "last_scan": "2026-12-05T18:15:37.678718+00:00",
+ "updated": "2026-12-05T18:15:37.678718+00:00"
 }
