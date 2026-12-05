@@ -817,6 +817,7 @@
   "oppia/oppia-android#6592",
   "oppia/oppia-android#6593",
   "oppia/oppia-android#6597",
+  "oppia/oppia-android#6605",
   "orcasound/orcasite#1106",
   "orcasound/pods-ai#645",
   "orcasound/pods-ai#648",
@@ -890,15 +891,18 @@
   "OWASP/www-project-webshield-library#89": "",
   "OWASP/openshield#379": "blocked,enhancement,good first issue,help wanted,priority: medium,python",
   "OWASP/openshield#378": "blocked,enhancement,good first issue,help wanted,priority: medium,python",
-  "OWASP/ASVS#3290": "V1 (prev V5),Will be closed if no response/opposite arguments"
+  "OWASP/ASVS#3290": "V1 (prev V5),Will be closed if no response/opposite arguments",
+  "OWASP/Nest#6012": ""
  },
- "free": [],
+ "free": [
+  "oppia/oppia-android#6605"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-05T17:45:41.698907+00:00",
- "updated": "2026-12-05T17:45:41.698907+00:00"
+ "last_scan": "2026-12-05T18:01:09.181111+00:00",
+ "updated": "2026-12-05T18:01:09.181111+00:00"
 }
