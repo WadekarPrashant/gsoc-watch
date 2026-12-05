@@ -685,6 +685,7 @@
   "mautic/mautic#18490",
   "mautic/mautic#18493",
   "mautic/mautic#18496",
+  "mautic/mautic#18506",
   "meshery/meshery#24534",
   "meshery/meshery#24572",
   "meshery/meshery#24645",
@@ -865,15 +866,18 @@
   "OWASP/cve-lite-cli#1906": "bug,help wanted",
   "OWASP/cve-lite-cli#1982": "bug,needs triage",
   "OWASP/Nest#6007": "bug",
-  "OWASP/Nest#6008": "bug"
+  "OWASP/Nest#6008": "bug",
+  "OWASP/Nettacker#1960": ""
  },
- "free": [],
+ "free": [
+  "mautic/mautic#18506"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-05T09:45:41.669619+00:00",
- "updated": "2026-12-05T09:45:41.669619+00:00"
+ "last_scan": "2026-12-05T10:01:10.085856+00:00",
+ "updated": "2026-12-05T10:01:10.085856+00:00"
 }
