@@ -865,15 +865,13 @@
   "OWASP/Nest#6007": "bug",
   "OWASP/Nest#6008": "bug"
  },
- "free": [
-  "openfoodfacts/smooth-app#8080"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-05T08:01:11.141847+00:00",
- "updated": "2026-12-05T08:01:11.141847+00:00"
+ "last_scan": "2026-12-05T08:15:36.408083+00:00",
+ "updated": "2026-12-05T08:15:36.408083+00:00"
 }
