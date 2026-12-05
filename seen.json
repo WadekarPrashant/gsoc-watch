@@ -895,17 +895,16 @@
   "OWASP/openshield#379": "blocked,enhancement,good first issue,help wanted,priority: medium,python",
   "OWASP/openshield#378": "blocked,enhancement,good first issue,help wanted,priority: medium,python",
   "OWASP/ASVS#3290": "V1 (prev V5),Will be closed if no response/opposite arguments",
-  "OWASP/Nest#6012": ""
+  "OWASP/Nest#6012": "",
+  "OWASP/cve-lite-cli#1988": "enhancement,needs triage"
  },
- "free": [
-  "AOSSIE-Org/PullRequestDashboard#78"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-05T18:30:56.832874+00:00",
- "updated": "2026-12-05T18:30:56.832874+00:00"
+ "last_scan": "2026-12-05T18:45:34.819170+00:00",
+ "updated": "2026-12-05T18:45:34.819170+00:00"
 }
