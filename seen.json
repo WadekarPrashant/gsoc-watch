@@ -877,17 +877,16 @@
   "OWASP/Nettacker#1960": "",
   "OWASP/legacy2mcp#99": "adapter,enhancement,help wanted,legacy-tech",
   "OWASP/DecodeBox#71": "bug",
-  "OWASP/CheatSheetSeries#3153": "ACK_WAITING,HELP_WANTED,UPDATE_CS"
+  "OWASP/CheatSheetSeries#3153": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
+  "OWASP/cornucopia#3790": ""
  },
- "free": [
-  "oppia/oppia#28444"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-05T14:15:37.006971+00:00",
- "updated": "2026-12-05T14:15:37.006971+00:00"
+ "last_scan": "2026-12-05T14:30:58.457857+00:00",
+ "updated": "2026-12-05T14:30:58.457857+00:00"
 }
