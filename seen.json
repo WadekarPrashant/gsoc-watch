@@ -903,15 +903,13 @@
   "OWASP/CheatSheetSeries#3155": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
   "OWASP/cve-lite-cli#1990": "bug,needs triage,parser"
  },
- "free": [
-  "openfoodfacts/openfoodfacts-python#585"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-05T20:30:56.347215+00:00",
- "updated": "2026-12-05T20:30:56.347215+00:00"
+ "last_scan": "2026-12-05T20:45:34.315501+00:00",
+ "updated": "2026-12-05T20:45:34.315501+00:00"
 }
