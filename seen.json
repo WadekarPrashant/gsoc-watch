@@ -468,6 +468,7 @@
   "apache/magpie#2566",
   "apache/magpie#2567",
   "apache/magpie#2631",
+  "apache/magpie#2661",
   "apache/maven-archetype#1086",
   "apache/maven-assembly-plugin#1425",
   "apache/maven-changelog-plugin#269",
@@ -854,13 +855,15 @@
   "OWASP/ASVS#3469": "Appendix C",
   "OWASP/ASVS#3361": ""
  },
- "free": [],
+ "free": [
+  "apache/magpie#2661"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-05T03:15:35.900763+00:00",
- "updated": "2026-12-05T03:15:35.900763+00:00"
+ "last_scan": "2026-12-05T03:30:55.300063+00:00",
+ "updated": "2026-12-05T03:30:55.300063+00:00"
 }
