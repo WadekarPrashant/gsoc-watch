@@ -747,6 +747,7 @@
   "openfoodfacts/openfoodfacts-python#579",
   "openfoodfacts/openfoodfacts-python#580",
   "openfoodfacts/openfoodfacts-python#583",
+  "openfoodfacts/openfoodfacts-python#585",
   "openfoodfacts/openfoodfacts-server#15595",
   "openfoodfacts/openfoodfacts-server#15624",
   "openfoodfacts/openfoodfacts-server#15625",
@@ -902,13 +903,15 @@
   "OWASP/CheatSheetSeries#3155": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
   "OWASP/cve-lite-cli#1990": "bug,needs triage,parser"
  },
- "free": [],
+ "free": [
+  "openfoodfacts/openfoodfacts-python#585"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-05T20:15:35.354631+00:00",
- "updated": "2026-12-05T20:15:35.354631+00:00"
+ "last_scan": "2026-12-05T20:30:56.347215+00:00",
+ "updated": "2026-12-05T20:30:56.347215+00:00"
 }
