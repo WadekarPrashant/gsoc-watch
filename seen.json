@@ -653,6 +653,7 @@
   "learningequality/kolibri#16162",
   "learningequality/kolibri#16165",
   "learningequality/kolibri#16166",
+  "learningequality/kolibri#16168",
   "learningequality/kolibri-design-system#1441",
   "learningequality/kolibri-design-system#1442",
   "learningequality/kolibri-design-system#1443",
@@ -857,6 +858,6 @@
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-05T01:30:53.957474+00:00",
- "updated": "2026-12-05T01:30:53.957474+00:00"
+ "last_scan": "2026-12-05T01:38:05.911348+00:00",
+ "updated": "2026-12-05T01:38:05.911348+00:00"
 }
