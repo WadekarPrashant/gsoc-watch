@@ -11,6 +11,7 @@
   "AOSSIE-Org/DebateAI#827",
   "AOSSIE-Org/DebateAI#828",
   "AOSSIE-Org/DebateAI#830",
+  "AOSSIE-Org/DebateAI#833",
   "AOSSIE-Org/Devr.AI#315",
   "AOSSIE-Org/Ell-ena#365",
   "AOSSIE-Org/Ell-ena#366",
@@ -884,7 +885,9 @@
   "OWASP/CheatSheetSeries#3153": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
   "OWASP/cornucopia#3790": "",
   "OWASP/Nest#6011": "bug",
-  "OWASP/www-project-webshield-library#89": ""
+  "OWASP/www-project-webshield-library#89": "",
+  "OWASP/openshield#379": "blocked,enhancement,good first issue,help wanted,priority: medium,python",
+  "OWASP/openshield#378": "blocked,enhancement,good first issue,help wanted,priority: medium,python"
  },
  "free": [],
  "claimable_seen": [
@@ -893,6 +896,6 @@
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-05T16:15:37.941789+00:00",
- "updated": "2026-12-05T16:15:37.941789+00:00"
+ "last_scan": "2026-12-05T16:30:53.973944+00:00",
+ "updated": "2026-12-05T16:30:53.973944+00:00"
 }
