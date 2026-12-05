@@ -719,6 +719,7 @@
   "openfoodfacts/nutripatrol#225",
   "openfoodfacts/open-prices#1633",
   "openfoodfacts/open-prices-frontend#2627",
+  "openfoodfacts/open-prices-frontend#2629",
   "openfoodfacts/openfoodfacts-auth#480",
   "openfoodfacts/openfoodfacts-explorer#2282",
   "openfoodfacts/openfoodfacts-explorer#2286",
@@ -878,7 +879,7 @@
   "OWASP/CheatSheetSeries#3153": "ACK_WAITING,HELP_WANTED,UPDATE_CS"
  },
  "free": [
-  "RocketChat/Rocket.Chat#44196"
+  "openfoodfacts/open-prices-frontend#2629"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -886,6 +887,6 @@
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-05T13:45:35.761314+00:00",
- "updated": "2026-12-05T13:45:35.761314+00:00"
+ "last_scan": "2026-12-05T14:01:09.792565+00:00",
+ "updated": "2026-12-05T14:01:09.792565+00:00"
 }
