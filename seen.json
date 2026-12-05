@@ -875,17 +875,13 @@
   "OWASP/legacy2mcp#99": "adapter,enhancement,help wanted,legacy-tech",
   "OWASP/DecodeBox#71": "bug"
  },
- "free": [
-  "meshery/meshery.io#3389",
-  "openfoodfacts/smooth-app#8082",
-  "openfoodfacts/smooth-app#8083"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-05T12:30:56.404682+00:00",
- "updated": "2026-12-05T12:30:56.404682+00:00"
+ "last_scan": "2026-12-05T12:45:43.849848+00:00",
+ "updated": "2026-12-05T12:45:43.849848+00:00"
 }
