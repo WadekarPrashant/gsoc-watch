@@ -710,6 +710,7 @@
   "meshery/meshery.io#3373",
   "meshery/meshery.io#3377",
   "meshery/meshery.io#3383",
+  "meshery/meshery.io#3389",
   "mozilla/ai-dev#7782",
   "mozilla/ai-dev#7820",
   "mozilla/ai-dev#7821",
@@ -775,6 +776,8 @@
   "openfoodfacts/search-a-licious#643",
   "openfoodfacts/smooth-app#8060",
   "openfoodfacts/smooth-app#8080",
+  "openfoodfacts/smooth-app#8082",
+  "openfoodfacts/smooth-app#8083",
   "openfoodfacts/taxonomy-editor#800",
   "oppia/design-team#229",
   "oppia/oppia#28308",
@@ -872,13 +875,17 @@
   "OWASP/legacy2mcp#99": "adapter,enhancement,help wanted,legacy-tech",
   "OWASP/DecodeBox#71": "bug"
  },
- "free": [],
+ "free": [
+  "meshery/meshery.io#3389",
+  "openfoodfacts/smooth-app#8082",
+  "openfoodfacts/smooth-app#8083"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-05T12:15:37.111829+00:00",
- "updated": "2026-12-05T12:15:37.111829+00:00"
+ "last_scan": "2026-12-05T12:30:56.404682+00:00",
+ "updated": "2026-12-05T12:30:56.404682+00:00"
 }
