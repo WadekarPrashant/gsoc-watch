@@ -861,7 +861,8 @@
   "OWASP/OWASP-Top-10-Neocloud-and-AI-Data-Center-Security-Risks#3": "enhancement,help wanted",
   "OWASP/cve-lite-cli#1906": "bug,help wanted",
   "OWASP/cve-lite-cli#1982": "bug,needs triage",
-  "OWASP/Nest#6007": "bug"
+  "OWASP/Nest#6007": "bug",
+  "OWASP/Nest#6008": "bug"
  },
  "free": [],
  "claimable_seen": [
@@ -870,6 +871,6 @@
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-05T07:15:36.623572+00:00",
- "updated": "2026-12-05T07:15:36.623572+00:00"
+ "last_scan": "2026-12-05T07:31:01.759535+00:00",
+ "updated": "2026-12-05T07:31:01.759535+00:00"
 }
