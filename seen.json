@@ -449,6 +449,8 @@
   "RocketChat/Rocket.Chat#44194",
   "RocketChat/Rocket.Chat#44196",
   "RocketChat/Rocket.Chat.Electron#3705",
+  "RocketChat/Rocket.Chat.Electron#3716",
+  "RocketChat/Rocket.Chat.Electron#3717",
   "RocketChat/Rocket.Chat.Houston#11",
   "RocketChat/Rocket.Chat.Houston#13",
   "RocketChat/Rocket.Chat.Houston#9",
@@ -910,6 +912,6 @@
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-05T20:45:34.315501+00:00",
- "updated": "2026-12-05T20:45:34.315501+00:00"
+ "last_scan": "2026-12-05T21:01:09.883065+00:00",
+ "updated": "2026-12-05T21:01:09.883065+00:00"
 }
