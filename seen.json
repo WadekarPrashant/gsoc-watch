@@ -706,6 +706,7 @@
   "meshery/meshery.io#3362",
   "meshery/meshery.io#3373",
   "meshery/meshery.io#3377",
+  "meshery/meshery.io#3383",
   "mozilla/ai-dev#7782",
   "mozilla/ai-dev#7820",
   "mozilla/ai-dev#7821",
@@ -872,6 +873,6 @@
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-05T08:15:36.408083+00:00",
- "updated": "2026-12-05T08:15:36.408083+00:00"
+ "last_scan": "2026-12-05T08:31:02.058316+00:00",
+ "updated": "2026-12-05T08:31:02.058316+00:00"
 }
