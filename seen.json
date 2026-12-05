@@ -899,7 +899,8 @@
   "OWASP/ASVS#3290": "V1 (prev V5),Will be closed if no response/opposite arguments",
   "OWASP/Nest#6012": "",
   "OWASP/cve-lite-cli#1988": "enhancement,needs triage",
-  "OWASP/CheatSheetSeries#3155": "ACK_WAITING,HELP_WANTED,UPDATE_CS"
+  "OWASP/CheatSheetSeries#3155": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
+  "OWASP/cve-lite-cli#1990": "bug,needs triage,parser"
  },
  "free": [],
  "claimable_seen": [
@@ -908,6 +909,6 @@
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-05T19:30:56.495320+00:00",
- "updated": "2026-12-05T19:30:56.495320+00:00"
+ "last_scan": "2026-12-05T19:45:38.807603+00:00",
+ "updated": "2026-12-05T19:45:38.807603+00:00"
 }
