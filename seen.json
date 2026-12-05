@@ -855,7 +855,9 @@
   "OWASP/ASVS#3469": "Appendix C",
   "OWASP/ASVS#3361": "",
   "OWASP/Nest#6006": "bug",
-  "OWASP/Nest#5995": "enhancement"
+  "OWASP/Nest#5995": "enhancement",
+  "OWASP/AISVS#1249": "",
+  "OWASP/OWASP-Top-10-Neocloud-and-AI-Data-Center-Security-Risks#3": "enhancement,help wanted"
  },
  "free": [],
  "claimable_seen": [
@@ -864,6 +866,6 @@
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-05T05:01:11.946943+00:00",
- "updated": "2026-12-05T05:01:11.946943+00:00"
+ "last_scan": "2026-12-05T05:15:37.652106+00:00",
+ "updated": "2026-12-05T05:15:37.652106+00:00"
 }
