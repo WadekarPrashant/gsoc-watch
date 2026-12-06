@@ -918,7 +918,8 @@
   "OWASP/cve-lite-cli#1993": "bug,good first issue,help wanted",
   "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#43": "",
   "OWASP/Nest#6017": "",
-  "OWASP/legacy2mcp#94": "adapter,enhancement,good first adapter,help wanted,legacy-tech"
+  "OWASP/legacy2mcp#94": "adapter,enhancement,good first adapter,help wanted,legacy-tech",
+  "OWASP/owasp-scs#45": ""
  },
  "free": [],
  "claimable_seen": [
@@ -927,6 +928,6 @@
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-06T06:01:05.236632+00:00",
- "updated": "2026-12-06T06:01:05.236632+00:00"
+ "last_scan": "2026-12-06T06:15:40.662823+00:00",
+ "updated": "2026-12-06T06:15:40.662823+00:00"
 }
