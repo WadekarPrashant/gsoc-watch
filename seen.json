@@ -967,15 +967,13 @@
   "OWASP/cve-lite-cli#2000": "ci,documentation,enhancement,help wanted",
   "OWASP/cve-lite-cli#2002": "bug,ci,needs triage"
  },
- "free": [
-  "openfoodfacts/smooth-app#8104"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-06T13:45:37.049927+00:00",
- "updated": "2026-12-06T13:45:37.049927+00:00"
+ "last_scan": "2026-12-06T14:01:03.696672+00:00",
+ "updated": "2026-12-06T14:01:03.696672+00:00"
 }
