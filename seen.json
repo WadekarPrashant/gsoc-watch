@@ -933,15 +933,13 @@
   "OWASP/SecurityShepherd#996": "Bug,WebApp",
   "OWASP/Nest#6020": "enhancement"
  },
- "free": [
-  "AOSSIE-Org/IndexedDB-Import-Export#145"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-06T08:30:53.811571+00:00",
- "updated": "2026-12-06T08:30:53.811571+00:00"
+ "last_scan": "2026-12-06T08:39:33.160720+00:00",
+ "updated": "2026-12-06T08:39:33.160720+00:00"
 }
