@@ -987,7 +987,8 @@
   "OWASP/AISVS#1253": "",
   "OWASP/AISVS#1252": "",
   "OWASP/Docker-Security#17": "polish",
-  "OWASP/legacy2mcp#96": "adapter,enhancement,good first adapter,help wanted,legacy-tech"
+  "OWASP/legacy2mcp#96": "adapter,enhancement,good first adapter,help wanted,legacy-tech",
+  "OWASP/cve-lite-cli#2014": "enhancement,needs triage"
  },
  "free": [],
  "claimable_seen": [
@@ -996,6 +997,6 @@
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-06T18:15:34.243686+00:00",
- "updated": "2026-12-06T18:15:34.243686+00:00"
+ "last_scan": "2026-12-06T18:30:50.326518+00:00",
+ "updated": "2026-12-06T18:30:50.326518+00:00"
 }
