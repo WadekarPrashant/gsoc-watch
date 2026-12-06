@@ -996,15 +996,13 @@
   "OWASP/Nest#6024": "bug",
   "OWASP/AISVS#1254": ""
  },
- "free": [
-  "learningequality/kolibri#16177"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-06T22:01:04.501538+00:00",
- "updated": "2026-12-06T22:01:04.501538+00:00"
+ "last_scan": "2026-12-06T22:15:33.842117+00:00",
+ "updated": "2026-12-06T22:15:33.842117+00:00"
 }
