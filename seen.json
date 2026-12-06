@@ -53,6 +53,8 @@
   "AOSSIE-Org/OpenVerifiableLLM#420",
   "AOSSIE-Org/OpenVerifiableLLM#421",
   "AOSSIE-Org/OpenVerifiableLLM#426",
+  "AOSSIE-Org/OpenVerifiableLLM#428",
+  "AOSSIE-Org/OpenVerifiableLLM#430",
   "AOSSIE-Org/OrgExplorer#481",
   "AOSSIE-Org/PictoPy#1786",
   "AOSSIE-Org/PictoPy#1787",
@@ -946,6 +948,6 @@
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-06T09:30:55.672375+00:00",
- "updated": "2026-12-06T09:30:55.672375+00:00"
+ "last_scan": "2026-12-06T09:45:38.920425+00:00",
+ "updated": "2026-12-06T09:45:38.920425+00:00"
 }
