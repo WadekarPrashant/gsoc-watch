@@ -78,6 +78,7 @@
   "AOSSIE-Org/PictoPy#1825",
   "AOSSIE-Org/PictoPy#1826",
   "AOSSIE-Org/PictoPy#1827",
+  "AOSSIE-Org/PictoPy#1829",
   "AOSSIE-Org/PullRequestDashboard#72",
   "AOSSIE-Org/PullRequestDashboard#73",
   "AOSSIE-Org/PullRequestDashboard#78",
@@ -818,6 +819,12 @@
   "openfoodfacts/smooth-app#8085",
   "openfoodfacts/smooth-app#8086",
   "openfoodfacts/smooth-app#8090",
+  "openfoodfacts/smooth-app#8093",
+  "openfoodfacts/smooth-app#8094",
+  "openfoodfacts/smooth-app#8095",
+  "openfoodfacts/smooth-app#8096",
+  "openfoodfacts/smooth-app#8097",
+  "openfoodfacts/smooth-app#8098",
   "openfoodfacts/taxonomy-editor#800",
   "oppia/design-team#229",
   "oppia/oppia#28308",
@@ -842,6 +849,7 @@
   "oppia/oppia#28414",
   "oppia/oppia#28415",
   "oppia/oppia#28444",
+  "oppia/oppia#28453",
   "oppia/oppia-android#6585",
   "oppia/oppia-android#6590",
   "oppia/oppia-android#6591",
@@ -942,13 +950,21 @@
   "OWASP/legacy2mcp#66": "adapter,enhancement,help wanted,legacy-tech",
   "OWASP/legacy2mcp#92": "adapter,enhancement,good first adapter,help wanted,legacy-tech"
  },
- "free": [],
+ "free": [
+  "openfoodfacts/smooth-app#8093",
+  "openfoodfacts/smooth-app#8094",
+  "openfoodfacts/smooth-app#8095",
+  "openfoodfacts/smooth-app#8096",
+  "openfoodfacts/smooth-app#8097",
+  "openfoodfacts/smooth-app#8098",
+  "oppia/oppia#28453"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-06T10:15:35.096033+00:00",
- "updated": "2026-12-06T10:15:35.096033+00:00"
+ "last_scan": "2026-12-06T10:30:52.272158+00:00",
+ "updated": "2026-12-06T10:30:52.272158+00:00"
 }
