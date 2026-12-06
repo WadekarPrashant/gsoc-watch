@@ -996,7 +996,8 @@
   "OWASP/cve-lite-cli#2014": "enhancement,needs triage",
   "OWASP/Nest#6024": "bug",
   "OWASP/AISVS#1254": "",
-  "OWASP/openshield#432": ""
+  "OWASP/openshield#432": "",
+  "OWASP/owasp-scs#46": ""
  },
  "free": [],
  "claimable_seen": [
@@ -1005,6 +1006,6 @@
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-06T23:15:31.766682+00:00",
- "updated": "2026-12-06T23:15:31.766682+00:00"
+ "last_scan": "2026-12-06T23:30:51.815633+00:00",
+ "updated": "2026-12-06T23:30:51.815633+00:00"
 }
