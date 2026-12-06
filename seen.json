@@ -988,15 +988,13 @@
   "OWASP/AISVS#1252": "",
   "OWASP/Docker-Security#17": "polish"
  },
- "free": [
-  "AOSSIE-Org/OpenVerifiableLLM#434"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-06T17:44:12.565699+00:00",
- "updated": "2026-12-06T17:44:12.565699+00:00"
+ "last_scan": "2026-12-06T17:45:34.116963+00:00",
+ "updated": "2026-12-06T17:45:34.116963+00:00"
 }
