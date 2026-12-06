@@ -910,7 +910,8 @@
   "OWASP/cve-lite-cli#1990": "bug,help wanted,parser",
   "OWASP/Nest#6014": "bug",
   "OWASP/cve-lite-cli#1992": "bug,in-house,parser",
-  "OWASP/cve-lite-cli#1993": "bug,good first issue,help wanted"
+  "OWASP/cve-lite-cli#1993": "bug,good first issue,help wanted",
+  "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#43": ""
  },
  "free": [],
  "claimable_seen": [
@@ -920,6 +921,6 @@
   "OWASP/cve-lite-cli#1590",
   "OWASP/cve-lite-cli#1988"
  ],
- "last_scan": "2026-12-06T00:30:55.950472+00:00",
- "updated": "2026-12-06T00:30:55.950472+00:00"
+ "last_scan": "2026-12-06T00:45:34.797152+00:00",
+ "updated": "2026-12-06T00:45:34.797152+00:00"
 }
