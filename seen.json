@@ -738,6 +738,8 @@
   "openfoodfacts/open-prices-frontend#2627",
   "openfoodfacts/open-prices-frontend#2629",
   "openfoodfacts/open-prices-frontend#2632",
+  "openfoodfacts/open-prices-frontend#2633",
+  "openfoodfacts/open-prices-frontend#2634",
   "openfoodfacts/openfoodfacts-auth#480",
   "openfoodfacts/openfoodfacts-explorer#2282",
   "openfoodfacts/openfoodfacts-explorer#2286",
@@ -931,7 +933,8 @@
   "OWASP/Nest#6020": "enhancement"
  },
  "free": [
-  "openfoodfacts/open-prices-frontend#2632"
+  "openfoodfacts/open-prices-frontend#2633",
+  "openfoodfacts/open-prices-frontend#2634"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -939,6 +942,6 @@
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-06T08:01:10.411604+00:00",
- "updated": "2026-12-06T08:01:10.411604+00:00"
+ "last_scan": "2026-12-06T08:15:33.435439+00:00",
+ "updated": "2026-12-06T08:15:33.435439+00:00"
 }
