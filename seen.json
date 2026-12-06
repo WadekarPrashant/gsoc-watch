@@ -741,6 +741,7 @@
   "meshery/meshery.io#3383",
   "meshery/meshery.io#3389",
   "meshery/meshery.io#3402",
+  "meshery/meshery.io#3407",
   "mozilla/ai-dev#7782",
   "mozilla/ai-dev#7820",
   "mozilla/ai-dev#7821",
@@ -971,15 +972,13 @@
   "OWASP/cve-lite-cli#2011": "bug,needs triage,parser",
   "OWASP/cve-lite-cli#2010": "bug,needs triage,parser"
  },
- "free": [
-  "AOSSIE-Org/DebateAI#835"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-06T14:45:32.733065+00:00",
- "updated": "2026-12-06T14:45:32.733065+00:00"
+ "last_scan": "2026-12-06T15:01:07.890143+00:00",
+ "updated": "2026-12-06T15:01:07.890143+00:00"
 }
