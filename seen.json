@@ -740,6 +740,7 @@
   "ohcnetwork/care_fe#17554",
   "openfoodfacts/nutripatrol#225",
   "openfoodfacts/open-prices#1633",
+  "openfoodfacts/open-prices#1641",
   "openfoodfacts/open-prices-frontend#2627",
   "openfoodfacts/open-prices-frontend#2629",
   "openfoodfacts/open-prices-frontend#2632",
@@ -950,21 +951,13 @@
   "OWASP/legacy2mcp#66": "adapter,enhancement,help wanted,legacy-tech",
   "OWASP/legacy2mcp#92": "adapter,enhancement,good first adapter,help wanted,legacy-tech"
  },
- "free": [
-  "openfoodfacts/smooth-app#8093",
-  "openfoodfacts/smooth-app#8094",
-  "openfoodfacts/smooth-app#8095",
-  "openfoodfacts/smooth-app#8096",
-  "openfoodfacts/smooth-app#8097",
-  "openfoodfacts/smooth-app#8098",
-  "oppia/oppia#28453"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-06T10:30:52.272158+00:00",
- "updated": "2026-12-06T10:30:52.272158+00:00"
+ "last_scan": "2026-12-06T10:45:36.401909+00:00",
+ "updated": "2026-12-06T10:45:36.401909+00:00"
 }
