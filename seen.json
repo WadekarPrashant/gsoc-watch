@@ -58,6 +58,7 @@
   "AOSSIE-Org/OpenVerifiableLLM#428",
   "AOSSIE-Org/OpenVerifiableLLM#430",
   "AOSSIE-Org/OpenVerifiableLLM#432",
+  "AOSSIE-Org/OpenVerifiableLLM#434",
   "AOSSIE-Org/OrgExplorer#481",
   "AOSSIE-Org/PictoPy#1786",
   "AOSSIE-Org/PictoPy#1787",
@@ -982,10 +983,13 @@
   "OWASP/cve-lite-cli#2011": "bug,needs triage,parser",
   "OWASP/cve-lite-cli#2010": "bug,needs triage,parser",
   "OWASP/CheatSheetSeries#3160": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
-  "OWASP/CheatSheetSeries#3161": "ACK_WAITING,HELP_WANTED,UPDATE_CS"
+  "OWASP/CheatSheetSeries#3161": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
+  "OWASP/AISVS#1253": "",
+  "OWASP/AISVS#1252": "",
+  "OWASP/Docker-Security#17": "polish"
  },
  "free": [
-  "openfoodfacts/openfoodfacts-server#15759"
+  "AOSSIE-Org/OpenVerifiableLLM#434"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -993,6 +997,6 @@
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-06T17:30:56.347123+00:00",
- "updated": "2026-12-06T17:30:56.347123+00:00"
+ "last_scan": "2026-12-06T17:44:12.565699+00:00",
+ "updated": "2026-12-06T17:44:12.565699+00:00"
 }
