@@ -71,6 +71,7 @@
   "AOSSIE-Org/PictoPy#1816",
   "AOSSIE-Org/PictoPy#1817",
   "AOSSIE-Org/PictoPy#1821",
+  "AOSSIE-Org/PictoPy#1824",
   "AOSSIE-Org/PullRequestDashboard#72",
   "AOSSIE-Org/PullRequestDashboard#73",
   "AOSSIE-Org/PullRequestDashboard#78",
@@ -914,13 +915,15 @@
   "OWASP/cve-lite-cli#1993": "bug,good first issue,help wanted",
   "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#43": ""
  },
- "free": [],
+ "free": [
+  "AOSSIE-Org/PictoPy#1824"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-06T03:30:53.453508+00:00",
- "updated": "2026-12-06T03:30:53.453508+00:00"
+ "last_scan": "2026-12-06T03:45:34.017087+00:00",
+ "updated": "2026-12-06T03:45:34.017087+00:00"
 }
