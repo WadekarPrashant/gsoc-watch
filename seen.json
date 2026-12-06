@@ -828,6 +828,7 @@
   "openfoodfacts/openfoodfacts-web#1165",
   "openfoodfacts/openfoodfacts-web#1167",
   "openfoodfacts/openfoodfacts-web#1169",
+  "openfoodfacts/openfoodfacts-web#1171",
   "openfoodfacts/products-catalog#11",
   "openfoodfacts/products-catalog#12",
   "openfoodfacts/products-catalog#13",
@@ -1003,6 +1004,6 @@
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-06T22:45:37.519517+00:00",
- "updated": "2026-12-06T22:45:37.519517+00:00"
+ "last_scan": "2026-12-06T23:01:07.835007+00:00",
+ "updated": "2026-12-06T23:01:07.835007+00:00"
 }
