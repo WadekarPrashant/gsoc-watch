@@ -725,6 +725,7 @@
   "meshery/meshery.io#3377",
   "meshery/meshery.io#3383",
   "meshery/meshery.io#3389",
+  "meshery/meshery.io#3402",
   "mozilla/ai-dev#7782",
   "mozilla/ai-dev#7820",
   "mozilla/ai-dev#7821",
@@ -917,15 +918,13 @@
   "OWASP/cve-lite-cli#1993": "bug,good first issue,help wanted",
   "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#43": ""
  },
- "free": [
-  "fossasia/scrum_helper#999"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-06T04:15:35.224433+00:00",
- "updated": "2026-12-06T04:15:35.224433+00:00"
+ "last_scan": "2026-12-06T04:30:52.750949+00:00",
+ "updated": "2026-12-06T04:30:52.750949+00:00"
 }
