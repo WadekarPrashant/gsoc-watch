@@ -989,7 +989,8 @@
   "OWASP/Docker-Security#17": "polish",
   "OWASP/legacy2mcp#96": "adapter,enhancement,good first adapter,help wanted,legacy-tech",
   "OWASP/cve-lite-cli#2014": "enhancement,needs triage",
-  "OWASP/Nest#6024": "bug"
+  "OWASP/Nest#6024": "bug",
+  "OWASP/AISVS#1254": ""
  },
  "free": [],
  "claimable_seen": [
@@ -998,6 +999,6 @@
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-06T19:30:50.245329+00:00",
- "updated": "2026-12-06T19:30:50.245329+00:00"
+ "last_scan": "2026-12-06T19:45:33.867223+00:00",
+ "updated": "2026-12-06T19:45:33.867223+00:00"
 }
