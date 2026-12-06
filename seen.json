@@ -965,7 +965,10 @@
   "OWASP/legacy2mcp#92": "adapter,enhancement,good first adapter,help wanted,legacy-tech",
   "OWASP/owasp-ctf-in-a-box#890": "area:admin,bug,scoring,size:S",
   "OWASP/cve-lite-cli#2000": "ci,documentation,enhancement,help wanted",
-  "OWASP/cve-lite-cli#2002": "bug,ci,needs triage"
+  "OWASP/cve-lite-cli#2002": "bug,ci,needs triage",
+  "OWASP/cve-lite-cli#2012": "enhancement,needs triage",
+  "OWASP/cve-lite-cli#2011": "bug,needs triage,parser",
+  "OWASP/cve-lite-cli#2010": "bug,needs triage,parser"
  },
  "free": [],
  "claimable_seen": [
@@ -974,6 +977,6 @@
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-06T14:15:34.328872+00:00",
- "updated": "2026-12-06T14:15:34.328872+00:00"
+ "last_scan": "2026-12-06T14:30:50.825004+00:00",
+ "updated": "2026-12-06T14:30:50.825004+00:00"
 }
