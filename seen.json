@@ -1091,14 +1091,12 @@
   "OWASP/Nest#4564": "bug,enhancement,question",
   "OWASP/Xpsd#12": ""
  },
- "free": [
-  "oppia/oppia#28480"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-07T23:15:39.256547+00:00",
- "updated": "2026-12-07T23:15:39.256547+00:00"
+ "last_scan": "2026-12-07T23:30:55.928992+00:00",
+ "updated": "2026-12-07T23:30:55.928992+00:00"
 }
