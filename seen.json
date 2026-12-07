@@ -87,6 +87,7 @@
   "AOSSIE-Org/PictoPy#1833",
   "AOSSIE-Org/PictoPy#1834",
   "AOSSIE-Org/PictoPy#1835",
+  "AOSSIE-Org/PictoPy#1836",
   "AOSSIE-Org/PullRequestDashboard#72",
   "AOSSIE-Org/PullRequestDashboard#73",
   "AOSSIE-Org/PullRequestDashboard#78",
@@ -726,6 +727,7 @@
   "llvm/llvm-project#248395",
   "llvm/llvm-project#248987",
   "llvm/llvm-project#248993",
+  "llvm/llvm-project#249803",
   "matrix-org/conference-bot#275",
   "matrix-org/matrix-spec#2490",
   "matrix-org/matrix.org#3817",
@@ -772,6 +774,7 @@
   "meshery/meshery.io#3407",
   "meshery/meshery.io#3410",
   "meshery/meshery.io#3413",
+  "meshery/meshery.io#3415",
   "mozilla/ai-dev#7782",
   "mozilla/ai-dev#7820",
   "mozilla/ai-dev#7821",
@@ -1057,7 +1060,7 @@
   "OWASP/owasp-ctf-in-a-box#894": "enhancement,hardening,question,security,size:L"
  },
  "free": [
-  "ML4SCI/DeepLense-AI-Scientist#119"
+  "llvm/llvm-project#249803"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -1065,6 +1068,6 @@
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-07T15:45:38.484890+00:00",
- "updated": "2026-12-07T15:45:38.484890+00:00"
+ "last_scan": "2026-12-07T16:01:12.239683+00:00",
+ "updated": "2026-12-07T16:01:12.239683+00:00"
 }
