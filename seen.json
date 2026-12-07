@@ -123,6 +123,7 @@
   "CCExtractor/ccsync#488",
   "CCExtractor/ccsync#489",
   "CCExtractor/ccsync#491",
+  "CCExtractor/ccsync#493",
   "CCExtractor/sample-platform#1295",
   "CCExtractor/taskwarrior-flutter#667",
   "CCExtractor/taskwarrior-flutter#668",
@@ -959,6 +960,7 @@
   "zulip/zulip#40884",
   "zulip/zulip#40898",
   "zulip/zulip#40905",
+  "zulip/zulip#40917",
   "zulip/zulip-terminal#1694",
   "zulip/zulip-terminal#1698",
   "zulip/zulip-terminal#1699",
@@ -1078,12 +1080,14 @@
   "OWASP/Agentic-Evidence#34": "research",
   "OWASP/Nest#5698": "enhancement"
  },
- "free": [],
+ "free": [
+  "zulip/zulip#40917"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-07T19:45:39.425351+00:00",
- "updated": "2026-12-07T19:45:39.425351+00:00"
+ "last_scan": "2026-12-07T20:01:11.130416+00:00",
+ "updated": "2026-12-07T20:01:11.130416+00:00"
 }
