@@ -712,6 +712,7 @@
   "learningequality/kolibri#16175",
   "learningequality/kolibri#16176",
   "learningequality/kolibri#16177",
+  "learningequality/kolibri#16180",
   "learningequality/kolibri-design-system#1441",
   "learningequality/kolibri-design-system#1442",
   "learningequality/kolibri-design-system#1443",
@@ -1078,16 +1079,16 @@
   "OWASP/Nest#6038": "",
   "OWASP/Nest#6037": "",
   "OWASP/Agentic-Evidence#34": "research",
-  "OWASP/Nest#5698": "enhancement"
+  "OWASP/Nest#5698": "enhancement",
+  "OWASP/Nest#4566": "enhancement",
+  "OWASP/Nest#4564": "bug,enhancement,question"
  },
- "free": [
-  "zulip/zulip#40917"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-07T20:01:11.130416+00:00",
- "updated": "2026-12-07T20:01:11.130416+00:00"
+ "last_scan": "2026-12-07T20:15:38.907292+00:00",
+ "updated": "2026-12-07T20:15:38.907292+00:00"
 }

@@ -1,10 +1,7 @@
 # GSoC watcher
 
-Last run: 2026-12-07 20:01 UTC  
+Last run: 2026-12-07 20:15 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-07T19:45:39Z: **17** new, **2** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-12-07T20:01:11Z: **15** new, **1** passed the noise/interest filter, **0** genuinely free.
 
-## Free to claim
-
-- [zulip/zulip#40917](https://github.com/zulip/zulip/issues/40917) tools/provision --help invokes sudo on a fresh development checkout
