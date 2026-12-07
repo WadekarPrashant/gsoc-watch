@@ -483,6 +483,7 @@
   "RocketChat/Rocket.Chat#44204",
   "RocketChat/Rocket.Chat#44206",
   "RocketChat/Rocket.Chat#44230",
+  "RocketChat/Rocket.Chat#44238",
   "RocketChat/Rocket.Chat.Electron#3705",
   "RocketChat/Rocket.Chat.Electron#3716",
   "RocketChat/Rocket.Chat.Electron#3717",
@@ -1086,12 +1087,14 @@
   "OWASP/Nest#4564": "bug,enhancement,question",
   "OWASP/Xpsd#12": ""
  },
- "free": [],
+ "free": [
+  "RocketChat/Rocket.Chat#44238"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-07T22:30:55.024173+00:00",
- "updated": "2026-12-07T22:30:55.024173+00:00"
+ "last_scan": "2026-12-07T22:45:37.483948+00:00",
+ "updated": "2026-12-07T22:45:37.483948+00:00"
 }
