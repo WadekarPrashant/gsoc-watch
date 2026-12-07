@@ -1067,7 +1067,8 @@
   "OWASP/Nest#6035": "",
   "OWASP/Nest#5890": "enhancement",
   "OWASP/Nettacker#1977": "",
-  "OWASP/Nettacker#1978": ""
+  "OWASP/Nettacker#1978": "",
+  "OWASP/Nest#6036": "bug"
  },
  "free": [],
  "claimable_seen": [
@@ -1075,6 +1076,6 @@
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-07T18:15:45.598409+00:00",
- "updated": "2026-12-07T18:15:45.598409+00:00"
+ "last_scan": "2026-12-07T18:30:56.391285+00:00",
+ "updated": "2026-12-07T18:30:56.391285+00:00"
 }
