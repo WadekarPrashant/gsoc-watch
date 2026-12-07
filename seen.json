@@ -84,6 +84,7 @@
   "AOSSIE-Org/PictoPy#1827",
   "AOSSIE-Org/PictoPy#1829",
   "AOSSIE-Org/PictoPy#1833",
+  "AOSSIE-Org/PictoPy#1834",
   "AOSSIE-Org/PullRequestDashboard#72",
   "AOSSIE-Org/PullRequestDashboard#73",
   "AOSSIE-Org/PullRequestDashboard#78",
@@ -732,6 +733,7 @@
   "mautic/mautic#18496",
   "mautic/mautic#18506",
   "mautic/mautic#18515",
+  "mautic/mautic#18523",
   "meshery/meshery#24534",
   "meshery/meshery#24572",
   "meshery/meshery#24645",
@@ -1029,17 +1031,16 @@
   "OWASP/cve-lite-cli#1864": "bug,help wanted",
   "OWASP/CheatSheetSeries#3164": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
   "OWASP/CheatSheetSeries#3163": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
-  "OWASP/cve-lite-cli#2022": "bug,needs triage"
+  "OWASP/cve-lite-cli#2022": "bug,needs triage",
+  "OWASP/cve-lite-cli#2023": "bug,needs triage"
  },
- "free": [
-  "oppia/oppia-android#6611"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-07T11:31:04.350370+00:00",
- "updated": "2026-12-07T11:31:04.350370+00:00"
+ "last_scan": "2026-12-07T11:45:45.167780+00:00",
+ "updated": "2026-12-07T11:45:45.167780+00:00"
 }
