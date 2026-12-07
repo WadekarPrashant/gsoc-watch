@@ -750,6 +750,7 @@
   "mautic/mautic#18515",
   "mautic/mautic#18523",
   "mautic/mautic#18526",
+  "mautic/mautic#18544",
   "meshery/meshery#24534",
   "meshery/meshery#24572",
   "meshery/meshery#24645",
@@ -821,6 +822,7 @@
   "openfoodfacts/openfoodfacts-explorer#2339",
   "openfoodfacts/openfoodfacts-exports#162",
   "openfoodfacts/openfoodfacts-infrastructure#752",
+  "openfoodfacts/openfoodfacts-js#1051",
   "openfoodfacts/openfoodfacts-python#573",
   "openfoodfacts/openfoodfacts-python#575",
   "openfoodfacts/openfoodfacts-python#579",
@@ -923,6 +925,7 @@
   "oppia/oppia#28469",
   "oppia/oppia#28471",
   "oppia/oppia#28475",
+  "oppia/oppia#28480",
   "oppia/oppia-android#6585",
   "oppia/oppia-android#6590",
   "oppia/oppia-android#6591",
@@ -1089,13 +1092,13 @@
   "OWASP/Xpsd#12": ""
  },
  "free": [
-  "openfoodfacts/openfoodfacts-server#15789"
+  "oppia/oppia#28480"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-07T23:01:14.705318+00:00",
- "updated": "2026-12-07T23:01:14.705318+00:00"
+ "last_scan": "2026-12-07T23:15:39.256547+00:00",
+ "updated": "2026-12-07T23:15:39.256547+00:00"
 }
