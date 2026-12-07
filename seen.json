@@ -1009,7 +1009,8 @@
   "OWASP/AISVS#1255": "",
   "OWASP/OpenCRE#1269": "",
   "OWASP/Nest#6029": "enhancement",
-  "OWASP/cve-lite-cli#1924": "bug,in-house"
+  "OWASP/cve-lite-cli#1924": "bug,in-house",
+  "OWASP/Nest#6030": "bug"
  },
  "free": [],
  "claimable_seen": [
@@ -1018,6 +1019,6 @@
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-07T05:01:13.918860+00:00",
- "updated": "2026-12-07T05:01:13.918860+00:00"
+ "last_scan": "2026-12-07T05:15:36.407086+00:00",
+ "updated": "2026-12-07T05:15:36.407086+00:00"
 }
