@@ -849,6 +849,7 @@
   "openfoodfacts/openfoodfacts-server#15769",
   "openfoodfacts/openfoodfacts-server#15779",
   "openfoodfacts/openfoodfacts-server#15781",
+  "openfoodfacts/openfoodfacts-server#15789",
   "openfoodfacts/openfoodfacts-web#1129",
   "openfoodfacts/openfoodfacts-web#1131",
   "openfoodfacts/openfoodfacts-web#1134",
@@ -1088,13 +1089,13 @@
   "OWASP/Xpsd#12": ""
  },
  "free": [
-  "RocketChat/Rocket.Chat#44238"
+  "openfoodfacts/openfoodfacts-server#15789"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-07T22:45:37.483948+00:00",
- "updated": "2026-12-07T22:45:37.483948+00:00"
+ "last_scan": "2026-12-07T23:01:14.705318+00:00",
+ "updated": "2026-12-07T23:01:14.705318+00:00"
 }
