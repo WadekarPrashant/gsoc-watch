@@ -720,6 +720,7 @@
   "llvm/llvm-project#248395",
   "llvm/llvm-project#248987",
   "llvm/llvm-project#248993",
+  "matrix-org/conference-bot#275",
   "matrix-org/matrix-spec#2490",
   "matrix-org/matrix.org#3817",
   "mautic/mautic#18440",
@@ -1028,7 +1029,7 @@
   "OWASP/CheatSheetSeries#3163": "ACK_WAITING,HELP_WANTED,UPDATE_CS"
  },
  "free": [
-  "meshery/meshery.io#3410"
+  "matrix-org/conference-bot#275"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -1036,6 +1037,6 @@
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-07T10:15:37.696140+00:00",
- "updated": "2026-12-07T10:15:37.696140+00:00"
+ "last_scan": "2026-12-07T10:31:06.535213+00:00",
+ "updated": "2026-12-07T10:31:06.535213+00:00"
 }
