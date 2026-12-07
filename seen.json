@@ -1082,7 +1082,8 @@
   "OWASP/Agentic-Evidence#34": "research",
   "OWASP/Nest#5698": "enhancement",
   "OWASP/Nest#4566": "enhancement",
-  "OWASP/Nest#4564": "bug,enhancement,question"
+  "OWASP/Nest#4564": "bug,enhancement,question",
+  "OWASP/Xpsd#12": ""
  },
  "free": [],
  "claimable_seen": [
@@ -1090,6 +1091,6 @@
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-07T22:01:18.775231+00:00",
- "updated": "2026-12-07T22:01:18.775231+00:00"
+ "last_scan": "2026-12-07T22:15:37.924966+00:00",
+ "updated": "2026-12-07T22:15:37.924966+00:00"
 }
