@@ -819,6 +819,7 @@
   "openfoodfacts/openfoodfacts-server#15730",
   "openfoodfacts/openfoodfacts-server#15749",
   "openfoodfacts/openfoodfacts-server#15759",
+  "openfoodfacts/openfoodfacts-server#15769",
   "openfoodfacts/openfoodfacts-web#1129",
   "openfoodfacts/openfoodfacts-web#1131",
   "openfoodfacts/openfoodfacts-web#1134",
@@ -968,7 +969,7 @@
   "OWASP/Nettacker#1960": "",
   "OWASP/legacy2mcp#99": "adapter,enhancement,help wanted,legacy-tech",
   "OWASP/DecodeBox#71": "bug",
-  "OWASP/CheatSheetSeries#3153": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
+  "OWASP/CheatSheetSeries#3153": "ACK_OBTAINED,UPDATE_CS",
   "OWASP/cornucopia#3790": "",
   "OWASP/Nest#6011": "bug",
   "OWASP/www-project-webshield-library#89": "",
@@ -977,7 +978,7 @@
   "OWASP/ASVS#3290": "V1 (prev V5),Will be closed if no response/opposite arguments",
   "OWASP/Nest#6012": "",
   "OWASP/cve-lite-cli#1988": "enhancement,help wanted",
-  "OWASP/CheatSheetSeries#3155": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
+  "OWASP/CheatSheetSeries#3155": "ACK_OBTAINED,HELP_WANTED,UPDATE_CS",
   "OWASP/cve-lite-cli#1990": "bug,help wanted,parser",
   "OWASP/Nest#6014": "bug",
   "OWASP/cve-lite-cli#1992": "bug,in-house,parser",
@@ -998,7 +999,7 @@
   "OWASP/cve-lite-cli#2012": "enhancement,needs triage",
   "OWASP/cve-lite-cli#2011": "bug,needs triage,parser",
   "OWASP/cve-lite-cli#2010": "bug,needs triage,parser",
-  "OWASP/CheatSheetSeries#3160": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
+  "OWASP/CheatSheetSeries#3160": "ACK_OBTAINED,HELP_WANTED,UPDATE_CS",
   "OWASP/CheatSheetSeries#3161": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
   "OWASP/AISVS#1253": "",
   "OWASP/AISVS#1252": "",
@@ -1025,7 +1026,7 @@
   "OWASP/CheatSheetSeries#3163": "ACK_WAITING,HELP_WANTED,UPDATE_CS"
  },
  "free": [
-  "oppia/oppia#28469"
+  "openfoodfacts/openfoodfacts-server#15769"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -1033,6 +1034,6 @@
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-07T09:30:57.063155+00:00",
- "updated": "2026-12-07T09:30:57.063155+00:00"
+ "last_scan": "2026-12-07T09:45:36.730906+00:00",
+ "updated": "2026-12-07T09:45:36.730906+00:00"
 }
