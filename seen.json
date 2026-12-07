@@ -117,6 +117,7 @@
   "CCExtractor/ccsync#489",
   "CCExtractor/ccsync#491",
   "CCExtractor/sample-platform#1295",
+  "CCExtractor/taskwarrior-flutter#667",
   "ML4SCI/DeepLense-AI-Scientist#103",
   "ML4SCI/DeepLense-AI-Scientist#104",
   "ML4SCI/DeepLense-AI-Scientist#54",
@@ -1021,6 +1022,6 @@
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-07T05:45:34.883658+00:00",
- "updated": "2026-12-07T05:45:34.883658+00:00"
+ "last_scan": "2026-12-07T06:01:09.250263+00:00",
+ "updated": "2026-12-07T06:01:09.250263+00:00"
 }
