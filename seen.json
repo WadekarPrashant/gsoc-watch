@@ -762,6 +762,7 @@
   "meshery/meshery#25130",
   "meshery/meshery#25161",
   "meshery/meshery#25182",
+  "meshery/meshery#25225",
   "meshery/meshery.io#3317",
   "meshery/meshery.io#3321",
   "meshery/meshery.io#3322",
@@ -1089,6 +1090,6 @@
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-07T20:15:38.907292+00:00",
- "updated": "2026-12-07T20:15:38.907292+00:00"
+ "last_scan": "2026-12-07T20:30:57.110977+00:00",
+ "updated": "2026-12-07T20:30:57.110977+00:00"
 }
