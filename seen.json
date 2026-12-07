@@ -1002,7 +1002,8 @@
   "OWASP/Agentic-Evidence#33": "",
   "OWASP/Agentic-Evidence#45": "research",
   "OWASP/openshield#387": "enhancement,stale",
-  "OWASP/openshield#386": "enhancement,stale"
+  "OWASP/openshield#386": "enhancement,stale",
+  "OWASP/AISVS#1255": ""
  },
  "free": [],
  "claimable_seen": [
@@ -1011,6 +1012,6 @@
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-07T02:30:56.716598+00:00",
- "updated": "2026-12-07T02:30:56.716598+00:00"
+ "last_scan": "2026-12-07T02:45:37.436637+00:00",
+ "updated": "2026-12-07T02:45:37.436637+00:00"
 }
