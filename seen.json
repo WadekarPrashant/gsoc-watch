@@ -1017,7 +1017,9 @@
   "OWASP/Nest#6030": "bug",
   "OWASP/MCP-Security-Testing-Guide#71": "",
   "OWASP/Nettacker#1975": "",
-  "OWASP/cve-lite-cli#1864": "bug,help wanted"
+  "OWASP/cve-lite-cli#1864": "bug,help wanted",
+  "OWASP/CheatSheetSeries#3164": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
+  "OWASP/CheatSheetSeries#3163": "ACK_WAITING,HELP_WANTED,UPDATE_CS"
  },
  "free": [],
  "claimable_seen": [
@@ -1026,6 +1028,6 @@
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-07T07:15:43.342299+00:00",
- "updated": "2026-12-07T07:15:43.342299+00:00"
+ "last_scan": "2026-12-07T07:31:06.623170+00:00",
+ "updated": "2026-12-07T07:31:06.623170+00:00"
 }
