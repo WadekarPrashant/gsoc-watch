@@ -60,6 +60,7 @@
   "AOSSIE-Org/OpenVerifiableLLM#430",
   "AOSSIE-Org/OpenVerifiableLLM#432",
   "AOSSIE-Org/OpenVerifiableLLM#434",
+  "AOSSIE-Org/OpenVerifiableLLM#435",
   "AOSSIE-Org/OrgExplorer#481",
   "AOSSIE-Org/PictoPy#1786",
   "AOSSIE-Org/PictoPy#1787",
@@ -1058,14 +1059,17 @@
   "OWASP/Nest#5983": "bug",
   "OWASP/cve-lite-cli#2026": "bug,in-house",
   "OWASP/owasp-ctf-in-a-box#894": "enhancement,hardening,question,security,size:L",
-  "OWASP/Nest#5987": ""
+  "OWASP/Nest#5987": "",
+  "OWASP/legacy2mcp#61": "help wanted,legacy-tech"
  },
- "free": [],
+ "free": [
+  "AOSSIE-Org/OpenVerifiableLLM#435"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-07T17:15:40.012889+00:00",
- "updated": "2026-12-07T17:15:40.012889+00:00"
+ "last_scan": "2026-12-07T17:30:57.542561+00:00",
+ "updated": "2026-12-07T17:30:57.542561+00:00"
 }
