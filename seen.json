@@ -1071,14 +1071,12 @@
   "OWASP/Nettacker#1978": "",
   "OWASP/Nest#6036": "bug"
  },
- "free": [
-  "RocketChat/Rocket.Chat#44230"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-07T18:45:39.383993+00:00",
- "updated": "2026-12-07T18:45:39.383993+00:00"
+ "last_scan": "2026-12-07T19:01:21.458420+00:00",
+ "updated": "2026-12-07T19:01:21.458420+00:00"
 }
