@@ -760,6 +760,7 @@
   "meshery/meshery.io#3389",
   "meshery/meshery.io#3402",
   "meshery/meshery.io#3407",
+  "meshery/meshery.io#3410",
   "mozilla/ai-dev#7782",
   "mozilla/ai-dev#7820",
   "mozilla/ai-dev#7821",
@@ -989,7 +990,7 @@
   "OWASP/legacy2mcp#94": "adapter,enhancement,good first adapter,help wanted,legacy-tech",
   "OWASP/owasp-scs#45": "",
   "OWASP/Nest#6018": "",
-  "OWASP/CheatSheetSeries#3158": "",
+  "OWASP/CheatSheetSeries#3158": "ACK_OBTAINED,UPDATE_CS",
   "OWASP/SecurityShepherd#996": "Bug,WebApp",
   "OWASP/Nest#6020": "enhancement",
   "OWASP/legacy2mcp#66": "adapter,enhancement,help wanted,legacy-tech",
@@ -1027,7 +1028,7 @@
   "OWASP/CheatSheetSeries#3163": "ACK_WAITING,HELP_WANTED,UPDATE_CS"
  },
  "free": [
-  "oppia/oppia#28471"
+  "meshery/meshery.io#3410"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -1035,6 +1036,6 @@
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-07T10:01:11.858172+00:00",
- "updated": "2026-12-07T10:01:11.858172+00:00"
+ "last_scan": "2026-12-07T10:15:37.696140+00:00",
+ "updated": "2026-12-07T10:15:37.696140+00:00"
 }
