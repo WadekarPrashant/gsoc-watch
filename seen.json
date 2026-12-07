@@ -1085,7 +1085,11 @@
   "OWASP/Nest#4564": "bug,enhancement,question"
  },
  "free": [],
- "claimable_seen": [],
- "last_scan": "2026-12-07T21:01:13.785469+00:00",
- "updated": "2026-12-07T21:01:13.785469+00:00"
+ "claimable_seen": [
+  "OWASP/cve-lite-cli#1461",
+  "OWASP/cve-lite-cli#1462",
+  "OWASP/cve-lite-cli#1463"
+ ],
+ "last_scan": "2026-12-07T21:15:40.211107+00:00",
+ "updated": "2026-12-07T21:15:40.211107+00:00"
 }
