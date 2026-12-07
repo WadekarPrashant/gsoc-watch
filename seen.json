@@ -998,7 +998,8 @@
   "OWASP/AISVS#1254": "",
   "OWASP/openshield#432": "",
   "OWASP/owasp-scs#46": "",
-  "OWASP/Agentic-Evidence#33": ""
+  "OWASP/Agentic-Evidence#33": "",
+  "OWASP/Agentic-Evidence#45": "research"
  },
  "free": [],
  "claimable_seen": [
@@ -1007,6 +1008,6 @@
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-06T23:45:33.978118+00:00",
- "updated": "2026-12-06T23:45:33.978118+00:00"
+ "last_scan": "2026-12-06T23:59:59.372020+00:00",
+ "updated": "2026-12-06T23:59:59.372020+00:00"
 }
