@@ -903,6 +903,7 @@
   "stdlib-js/stdlib#17031",
   "stdlib-js/stdlib#17032",
   "stdlib-js/stdlib#17167",
+  "stdlib-js/stdlib#17222",
   "stjude-rust-labs/sprocket#1474",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
@@ -1008,6 +1009,6 @@
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-07T00:01:09.828771+00:00",
- "updated": "2026-12-07T00:01:09.828771+00:00"
+ "last_scan": "2026-12-07T00:15:36.104346+00:00",
+ "updated": "2026-12-07T00:15:36.104346+00:00"
 }
