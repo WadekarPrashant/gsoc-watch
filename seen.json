@@ -776,6 +776,7 @@
   "mozilla/ai-dev#7821",
   "ohcnetwork/care_fe#17554",
   "openfoodfacts/folksonomy_api#435",
+  "openfoodfacts/folksonomy_api#437",
   "openfoodfacts/nutripatrol#225",
   "openfoodfacts/open-prices#1633",
   "openfoodfacts/open-prices#1641",
@@ -1041,8 +1042,8 @@
   "OWASP/cve-lite-cli#1864": "bug,help wanted",
   "OWASP/CheatSheetSeries#3164": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
   "OWASP/CheatSheetSeries#3163": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
-  "OWASP/cve-lite-cli#2022": "bug,needs triage",
-  "OWASP/cve-lite-cli#2023": "bug,needs triage",
+  "OWASP/cve-lite-cli#2022": "bug",
+  "OWASP/cve-lite-cli#2023": "bug",
   "OWASP/CheatSheetSeries#3166": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
   "OWASP/Nettacker#1976": "",
   "OWASP/CheatSheetSeries#3167": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
@@ -1050,7 +1051,9 @@
   "OWASP/ASVS#3448": "4) proposal for review,V8 (prev V4)",
   "OWASP/owasp-ctf-in-a-box#891": "area:admin,area:web,bug,size:M,test",
   "OWASP/Top10#989": "",
-  "OWASP/Nest#5983": "bug"
+  "OWASP/Nest#5983": "bug",
+  "OWASP/cve-lite-cli#2026": "bug,in-house",
+  "OWASP/owasp-ctf-in-a-box#894": "enhancement,hardening,question,security,size:L"
  },
  "free": [],
  "claimable_seen": [
@@ -1059,6 +1062,6 @@
   "OWASP/cve-lite-cli#1463",
   "OWASP/cve-lite-cli#1590"
  ],
- "last_scan": "2026-12-07T15:15:42.098678+00:00",
- "updated": "2026-12-07T15:15:42.098678+00:00"
+ "last_scan": "2026-12-07T15:30:58.755824+00:00",
+ "updated": "2026-12-07T15:30:58.755824+00:00"
 }
