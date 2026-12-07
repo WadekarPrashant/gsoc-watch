@@ -1064,7 +1064,8 @@
   "OWASP/Nest#5987": "",
   "OWASP/legacy2mcp#61": "help wanted,legacy-tech",
   "OWASP/Nest#6035": "",
-  "OWASP/Nest#5890": "enhancement"
+  "OWASP/Nest#5890": "enhancement",
+  "OWASP/Nettacker#1977": ""
  },
  "free": [],
  "claimable_seen": [
@@ -1072,6 +1073,6 @@
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-07T17:45:40.992638+00:00",
- "updated": "2026-12-07T17:45:40.992638+00:00"
+ "last_scan": "2026-12-07T18:01:11.191932+00:00",
+ "updated": "2026-12-07T18:01:11.191932+00:00"
 }
