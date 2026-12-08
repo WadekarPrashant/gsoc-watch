@@ -976,6 +976,7 @@
   "zulip/zulip#40898",
   "zulip/zulip#40905",
   "zulip/zulip#40917",
+  "zulip/zulip-flutter#2533",
   "zulip/zulip-terminal#1694",
   "zulip/zulip-terminal#1698",
   "zulip/zulip-terminal#1699",
@@ -1099,13 +1100,15 @@
   "OWASP/Xpsd#12": "",
   "OWASP/owasp-ctf-in-a-box#901": "area:web,bug,hardening"
  },
- "free": [],
+ "free": [
+  "zulip/zulip-flutter#2533"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463",
   "OWASP/owasp-ctf-in-a-box#901"
  ],
- "last_scan": "2026-12-08T02:30:59.157618+00:00",
- "updated": "2026-12-08T02:30:59.157618+00:00"
+ "last_scan": "2026-12-08T02:45:35.976939+00:00",
+ "updated": "2026-12-08T02:45:35.976939+00:00"
 }
