@@ -1149,7 +1149,8 @@
   "OWASP/NodeGoat#158": "Good first issue,help wanted,js,priority: MEDIUM,task",
   "OWASP/Top10#990": "",
   "OWASP/Nest#6042": "",
-  "OWASP/Nest#6044": ""
+  "OWASP/Nest#6044": "",
+  "OWASP/Nest#6046": ""
  },
  "free": [],
  "claimable_seen": [
@@ -1158,6 +1159,6 @@
   "OWASP/cve-lite-cli#1463",
   "OWASP/owasp-ctf-in-a-box#901"
  ],
- "last_scan": "2026-12-08T10:31:01.812746+00:00",
- "updated": "2026-12-08T10:31:01.812746+00:00"
+ "last_scan": "2026-12-08T10:45:37.908002+00:00",
+ "updated": "2026-12-08T10:45:37.908002+00:00"
 }
