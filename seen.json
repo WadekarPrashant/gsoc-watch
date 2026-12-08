@@ -1145,17 +1145,12 @@
   "OWASP/Top10#990": "",
   "OWASP/Nest#6042": ""
  },
- "free": [
-  "kornia/kornia-slam#333",
-  "kornia/kornia-slam#334",
-  "kornia/kornia-slam#335"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
-  "OWASP/cve-lite-cli#1463",
-  "OWASP/owasp-ctf-in-a-box#901"
+  "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-08T08:45:38.578277+00:00",
- "updated": "2026-12-08T08:45:38.578277+00:00"
+ "last_scan": "2026-12-08T09:01:24.835064+00:00",
+ "updated": "2026-12-08T09:01:24.835064+00:00"
 }
