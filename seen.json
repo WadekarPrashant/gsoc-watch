@@ -1188,7 +1188,8 @@
   "OWASP/QRLJacking#244": "",
   "OWASP/cve-lite-cli#2047": "bug,ci,needs triage",
   "OWASP/cve-lite-cli#2046": "bug,ci,needs triage",
-  "OWASP/OpenCRE#1275": ""
+  "OWASP/OpenCRE#1275": "",
+  "OWASP/quantum-security-project#66": ""
  },
  "free": [],
  "claimable_seen": [
@@ -1196,6 +1197,6 @@
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-08T18:45:48.271336+00:00",
- "updated": "2026-12-08T18:45:48.271336+00:00"
+ "last_scan": "2026-12-08T19:01:14.963116+00:00",
+ "updated": "2026-12-08T19:01:14.963116+00:00"
 }
