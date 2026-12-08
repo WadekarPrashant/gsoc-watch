@@ -984,6 +984,7 @@
   "oppia/oppia#28475",
   "oppia/oppia#28480",
   "oppia/oppia#28481",
+  "oppia/oppia#28486",
   "oppia/oppia-android#6585",
   "oppia/oppia-android#6590",
   "oppia/oppia-android#6591",
@@ -1208,14 +1209,17 @@
   "OWASP/DecodeBox#87": "bug",
   "OWASP/SecurityShepherd#1022": "Platform,dependencies,java",
   "OWASP/SecurityShepherd#987": "Bug,Distribution",
-  "OWASP/SecurityShepherd#977": "Platform,dependencies"
+  "OWASP/SecurityShepherd#977": "Platform,dependencies",
+  "OWASP/cve-lite-cli#2055": "documentation,enhancement"
  },
- "free": [],
+ "free": [
+  "oppia/oppia#28486"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-08T23:15:39.056453+00:00",
- "updated": "2026-12-08T23:15:39.056453+00:00"
+ "last_scan": "2026-12-08T23:31:01.307872+00:00",
+ "updated": "2026-12-08T23:31:01.307872+00:00"
 }
