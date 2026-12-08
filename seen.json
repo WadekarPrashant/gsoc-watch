@@ -37,6 +37,7 @@
   "AOSSIE-Org/Gitcord-GithubDiscordBot#285",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#287",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#289",
+  "AOSSIE-Org/Gitcord-GithubDiscordBot#291",
   "AOSSIE-Org/IndexedDB-Import-Export#143",
   "AOSSIE-Org/IndexedDB-Import-Export#145",
   "AOSSIE-Org/MCP-Template#40",
@@ -1094,14 +1095,16 @@
   "OWASP/Nest#5698": "enhancement",
   "OWASP/Nest#4566": "enhancement",
   "OWASP/Nest#4564": "bug,enhancement,question",
-  "OWASP/Xpsd#12": ""
+  "OWASP/Xpsd#12": "",
+  "OWASP/owasp-ctf-in-a-box#901": "area:web,bug,hardening"
  },
  "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
-  "OWASP/cve-lite-cli#1463"
+  "OWASP/cve-lite-cli#1463",
+  "OWASP/owasp-ctf-in-a-box#901"
  ],
- "last_scan": "2026-12-08T00:15:39.504429+00:00",
- "updated": "2026-12-08T00:15:39.504429+00:00"
+ "last_scan": "2026-12-08T00:30:55.596290+00:00",
+ "updated": "2026-12-08T00:30:55.596290+00:00"
 }
