@@ -605,8 +605,13 @@ def main():
         for c in just_claimable:
             print(f"   >>> {c['repo']}#{c['num']} {c['title'][:60]}", flush=True)
     # Drop keys that are no longer claimable so they alert again if they return.
-    claim_seen = (claim_seen & still_claimable) | {
-        f"{c['repo']}#{c['num']}" for c in just_claimable}
+    # Only forget keys when the query actually answered. A rate-limited or
+    # failed search returns nothing, and intersecting with that wiped the
+    # memory, so the same issues were re-announced as "JUST BECAME CLAIMABLE"
+    # run after run (#1461, #1462 and #1463 arrived four times).
+    if still_claimable:
+        claim_seen &= still_claimable
+    claim_seen |= {f"{c['repo']}#{c['num']}" for c in just_claimable}
 
     json.dump({"seen": sorted(seen | evaluated)[-4000:],
                "owasp": owasp_state,
