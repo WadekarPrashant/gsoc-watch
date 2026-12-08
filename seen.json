@@ -738,6 +738,7 @@
   "learningequality/kolibri#16181",
   "learningequality/kolibri#16182",
   "learningequality/kolibri#16183",
+  "learningequality/kolibri#16184",
   "learningequality/kolibri-design-system#1441",
   "learningequality/kolibri-design-system#1442",
   "learningequality/kolibri-design-system#1443",
@@ -811,6 +812,7 @@
   "meshery/meshery.io#3413",
   "meshery/meshery.io#3415",
   "meshery/meshery.io#3418",
+  "meshery/meshery.io#3422",
   "mozilla/ai-dev#7782",
   "mozilla/ai-dev#7820",
   "mozilla/ai-dev#7821",
@@ -1149,8 +1151,9 @@
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
-  "OWASP/cve-lite-cli#1463"
+  "OWASP/cve-lite-cli#1463",
+  "OWASP/owasp-ctf-in-a-box#901"
  ],
- "last_scan": "2026-12-08T09:01:24.835064+00:00",
- "updated": "2026-12-08T09:01:24.835064+00:00"
+ "last_scan": "2026-12-08T09:15:39.525111+00:00",
+ "updated": "2026-12-08T09:15:39.525111+00:00"
 }
