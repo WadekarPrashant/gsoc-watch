@@ -32,6 +32,11 @@
   "AOSSIE-Org/Gitcord-GithubDiscordBot#275",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#276",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#279",
+  "AOSSIE-Org/Gitcord-GithubDiscordBot#281",
+  "AOSSIE-Org/Gitcord-GithubDiscordBot#283",
+  "AOSSIE-Org/Gitcord-GithubDiscordBot#285",
+  "AOSSIE-Org/Gitcord-GithubDiscordBot#287",
+  "AOSSIE-Org/Gitcord-GithubDiscordBot#289",
   "AOSSIE-Org/IndexedDB-Import-Export#143",
   "AOSSIE-Org/IndexedDB-Import-Export#145",
   "AOSSIE-Org/MCP-Template#40",
@@ -1097,6 +1102,6 @@
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-08T00:01:21.781948+00:00",
- "updated": "2026-12-08T00:01:21.781948+00:00"
+ "last_scan": "2026-12-08T00:15:39.504429+00:00",
+ "updated": "2026-12-08T00:15:39.504429+00:00"
 }
