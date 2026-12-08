@@ -1098,17 +1098,16 @@
   "OWASP/Nest#4566": "enhancement",
   "OWASP/Nest#4564": "bug,enhancement,question",
   "OWASP/Xpsd#12": "",
-  "OWASP/owasp-ctf-in-a-box#901": "area:web,bug,hardening"
+  "OWASP/owasp-ctf-in-a-box#901": "area:web,bug,hardening",
+  "OWASP/OpenCRE#1271": ""
  },
- "free": [
-  "zulip/zulip-flutter#2533"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463",
   "OWASP/owasp-ctf-in-a-box#901"
  ],
- "last_scan": "2026-12-08T02:45:35.976939+00:00",
- "updated": "2026-12-08T02:45:35.976939+00:00"
+ "last_scan": "2026-12-08T03:01:12.737417+00:00",
+ "updated": "2026-12-08T03:01:12.737417+00:00"
 }

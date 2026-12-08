@@ -1,10 +1,7 @@
 # GSoC watcher
 
-Last run: 2026-12-08 02:45 UTC  
+Last run: 2026-12-08 03:01 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-08T02:30:59Z: **12** new, **1** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-12-08T02:45:35Z: **10** new, **0** passed the noise/interest filter, **0** genuinely free.
 
-## Free to claim
-
-- [zulip/zulip-flutter#2533](https://github.com/zulip/zulip-flutter/issues/2533) [Improvement] Hide PhosHall Calls, Notifications and Guide from the Chat list
