@@ -917,6 +917,7 @@
   "openfoodfacts/smooth-app#8100",
   "openfoodfacts/smooth-app#8101",
   "openfoodfacts/smooth-app#8104",
+  "openfoodfacts/smooth-app#8123",
   "openfoodfacts/taxonomy-editor#800",
   "oppia/design-team#229",
   "oppia/oppia#28308",
@@ -1139,13 +1140,15 @@
   "OWASP/Top10#990": "",
   "OWASP/Nest#6042": ""
  },
- "free": [],
+ "free": [
+  "openfoodfacts/smooth-app#8123"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463",
   "OWASP/owasp-ctf-in-a-box#901"
  ],
- "last_scan": "2026-12-08T07:45:37.556050+00:00",
- "updated": "2026-12-08T07:45:37.556050+00:00"
+ "last_scan": "2026-12-08T08:01:12.721565+00:00",
+ "updated": "2026-12-08T08:01:12.721565+00:00"
 }
