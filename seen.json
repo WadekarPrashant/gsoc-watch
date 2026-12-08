@@ -1134,22 +1134,16 @@
   "OWASP/www-project-hactu8#113": "",
   "OWASP/www-project-hactu8#112": "",
   "OWASP/www-project-hactu8#111": "",
-  "OWASP/NodeGoat#158": "Good first issue,help wanted,js,priority: MEDIUM,task"
+  "OWASP/NodeGoat#158": "Good first issue,help wanted,js,priority: MEDIUM,task",
+  "OWASP/Top10#990": ""
  },
- "free": [
-  "ML4SCI/DeepLense-AI-Scientist#130",
-  "ML4SCI/DeepLense-AI-Scientist#131",
-  "ML4SCI/DeepLense-AI-Scientist#132",
-  "ML4SCI/DeepLense-AI-Scientist#133",
-  "ML4SCI/DeepLense-AI-Scientist#134",
-  "ML4SCI/DeepLense-AI-Scientist#135"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463",
   "OWASP/owasp-ctf-in-a-box#901"
  ],
- "last_scan": "2026-12-08T06:45:35.903154+00:00",
- "updated": "2026-12-08T06:45:35.903154+00:00"
+ "last_scan": "2026-12-08T07:01:19.809992+00:00",
+ "updated": "2026-12-08T07:01:19.809992+00:00"
 }
