@@ -125,6 +125,7 @@
   "AOSSIE-Org/ThruBox-Client#90",
   "CCExtractor/ccextractor#2520",
   "CCExtractor/ccextractor#2525",
+  "CCExtractor/ccextractor#2531",
   "CCExtractor/ccsync#482",
   "CCExtractor/ccsync#484",
   "CCExtractor/ccsync#488",
@@ -1151,7 +1152,7 @@
   "OWASP/Nest#6044": ""
  },
  "free": [
-  "oppia/oppia-android#6616"
+  "CCExtractor/ccextractor#2531"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -1159,6 +1160,6 @@
   "OWASP/cve-lite-cli#1463",
   "OWASP/owasp-ctf-in-a-box#901"
  ],
- "last_scan": "2026-12-08T10:01:12.953796+00:00",
- "updated": "2026-12-08T10:01:12.953796+00:00"
+ "last_scan": "2026-12-08T10:15:39.435308+00:00",
+ "updated": "2026-12-08T10:15:39.435308+00:00"
 }
