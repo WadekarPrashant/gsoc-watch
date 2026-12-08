@@ -1010,6 +1010,7 @@
   "zulip/zulip#40917",
   "zulip/zulip#40920",
   "zulip/zulip-flutter#2533",
+  "zulip/zulip-flutter#2534",
   "zulip/zulip-terminal#1694",
   "zulip/zulip-terminal#1698",
   "zulip/zulip-terminal#1699",
@@ -1165,13 +1166,15 @@
   "OWASP/NodeGoat#180": "enhancement",
   "OWASP/cve-lite-cli#2042": "documentation"
  },
- "free": [],
+ "free": [
+  "zulip/zulip-flutter#2534"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463",
   "OWASP/owasp-ctf-in-a-box#901"
  ],
- "last_scan": "2026-12-08T13:45:38.287997+00:00",
- "updated": "2026-12-08T13:45:38.287997+00:00"
+ "last_scan": "2026-12-08T14:01:12.305307+00:00",
+ "updated": "2026-12-08T14:01:12.305307+00:00"
 }

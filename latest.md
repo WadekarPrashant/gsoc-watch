@@ -1,7 +1,10 @@
 # GSoC watcher
 
-Last run: 2026-12-08 13:45 UTC  
+Last run: 2026-12-08 14:01 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-08T13:30:56Z: **13** new, **0** passed the noise/interest filter, **0** genuinely free.
+Scanned issues opened since 2026-12-08T13:45:38Z: **47** new, **1** passed the noise/interest filter, **1** genuinely free.
 
+## Free to claim
+
+- [zulip/zulip-flutter#2534](https://github.com/zulip/zulip-flutter/issues/2534) Open shared files (PDF, Office documents) inside the app with a built-in viewer
