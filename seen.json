@@ -1165,7 +1165,8 @@
   "OWASP/cve-lite-cli#2041": "documentation,enhancement",
   "OWASP/NodeGoat#180": "enhancement",
   "OWASP/cve-lite-cli#2042": "documentation",
-  "OWASP/wstg#1793": "revise"
+  "OWASP/wstg#1793": "revise",
+  "OWASP/CheatSheetSeries#3175": "ACK_WAITING,HELP_WANTED,NEW_CS"
  },
  "free": [],
  "claimable_seen": [
@@ -1174,6 +1175,6 @@
   "OWASP/cve-lite-cli#1463",
   "OWASP/owasp-ctf-in-a-box#901"
  ],
- "last_scan": "2026-12-08T14:15:44.792900+00:00",
- "updated": "2026-12-08T14:15:44.792900+00:00"
+ "last_scan": "2026-12-08T14:31:00.921920+00:00",
+ "updated": "2026-12-08T14:31:00.921920+00:00"
 }
