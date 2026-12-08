@@ -930,6 +930,7 @@
   "openfoodfacts/score-my-recipe#142",
   "openfoodfacts/score-my-recipe#143",
   "openfoodfacts/score-my-recipe#144",
+  "openfoodfacts/score-my-recipe#146",
   "openfoodfacts/search-a-licious#628",
   "openfoodfacts/search-a-licious#629",
   "openfoodfacts/search-a-licious#643",
@@ -1208,12 +1209,14 @@
   "OWASP/SecurityShepherd#987": "Bug,Distribution",
   "OWASP/SecurityShepherd#977": "Platform,dependencies"
  },
- "free": [],
+ "free": [
+  "openfoodfacts/score-my-recipe#146"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-08T22:45:41.895530+00:00",
- "updated": "2026-12-08T22:45:41.895530+00:00"
+ "last_scan": "2026-12-08T23:01:21.826864+00:00",
+ "updated": "2026-12-08T23:01:21.826864+00:00"
 }
