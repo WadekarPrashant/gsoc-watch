@@ -1156,15 +1156,13 @@
   "OWASP/Nettacker#1981": "",
   "OWASP/cve-lite-cli#2033": "bug,needs triage"
  },
- "free": [
-  "openfoodfacts/openfoodfacts-server#15797"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463",
   "OWASP/owasp-ctf-in-a-box#901"
  ],
- "last_scan": "2026-12-08T11:30:59.016381+00:00",
- "updated": "2026-12-08T11:30:59.016381+00:00"
+ "last_scan": "2026-12-08T11:45:41.368584+00:00",
+ "updated": "2026-12-08T11:45:41.368584+00:00"
 }
