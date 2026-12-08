@@ -1151,15 +1151,13 @@
   "OWASP/Nest#6042": "",
   "OWASP/Nest#6044": ""
  },
- "free": [
-  "CCExtractor/ccextractor#2531"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463",
   "OWASP/owasp-ctf-in-a-box#901"
  ],
- "last_scan": "2026-12-08T10:15:39.435308+00:00",
- "updated": "2026-12-08T10:15:39.435308+00:00"
+ "last_scan": "2026-12-08T10:31:01.812746+00:00",
+ "updated": "2026-12-08T10:31:01.812746+00:00"
 }
