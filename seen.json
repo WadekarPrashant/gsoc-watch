@@ -1178,8 +1178,8 @@
   "OWASP/Nettacker#1981": "",
   "OWASP/cve-lite-cli#2033": "bug,parser",
   "OWASP/cve-lite-cli#2036": "enhancement,needs triage",
-  "OWASP/cve-lite-cli#2035": "bug,needs triage,parser",
-  "OWASP/cve-lite-cli#2034": "bug,needs triage,parser",
+  "OWASP/cve-lite-cli#2035": "bug,parser",
+  "OWASP/cve-lite-cli#2034": "bug,parser",
   "OWASP/cve-lite-cli#2041": "documentation,enhancement",
   "OWASP/NodeGoat#180": "enhancement",
   "OWASP/cve-lite-cli#2042": "documentation",
@@ -1193,8 +1193,8 @@
   "OWASP/OpenCRE#1273": "",
   "OWASP/cornucopia#3809": "",
   "OWASP/QRLJacking#244": "",
-  "OWASP/cve-lite-cli#2047": "bug,ci,needs triage",
-  "OWASP/cve-lite-cli#2046": "bug,ci,needs triage",
+  "OWASP/cve-lite-cli#2047": "bug,ci",
+  "OWASP/cve-lite-cli#2046": "bug,ci",
   "OWASP/OpenCRE#1275": "",
   "OWASP/quantum-security-project#66": "",
   "OWASP/owasp-ctf-in-a-box#904": "",
@@ -1212,6 +1212,6 @@
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-08T21:45:38.367961+00:00",
- "updated": "2026-12-08T21:45:38.367961+00:00"
+ "last_scan": "2026-12-08T22:01:12.750737+00:00",
+ "updated": "2026-12-08T22:01:12.750737+00:00"
 }
