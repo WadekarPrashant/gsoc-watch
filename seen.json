@@ -138,6 +138,12 @@
   "ML4SCI/DeepLense-AI-Scientist#104",
   "ML4SCI/DeepLense-AI-Scientist#119",
   "ML4SCI/DeepLense-AI-Scientist#123",
+  "ML4SCI/DeepLense-AI-Scientist#130",
+  "ML4SCI/DeepLense-AI-Scientist#131",
+  "ML4SCI/DeepLense-AI-Scientist#132",
+  "ML4SCI/DeepLense-AI-Scientist#133",
+  "ML4SCI/DeepLense-AI-Scientist#134",
+  "ML4SCI/DeepLense-AI-Scientist#135",
   "ML4SCI/DeepLense-AI-Scientist#54",
   "ML4SCI/DeepLense-AI-Scientist#55",
   "ML4SCI/DeepLense-AI-Scientist#56",
@@ -1131,7 +1137,12 @@
   "OWASP/NodeGoat#158": "Good first issue,help wanted,js,priority: MEDIUM,task"
  },
  "free": [
-  "RocketChat/Rocket.Chat#44243"
+  "ML4SCI/DeepLense-AI-Scientist#130",
+  "ML4SCI/DeepLense-AI-Scientist#131",
+  "ML4SCI/DeepLense-AI-Scientist#132",
+  "ML4SCI/DeepLense-AI-Scientist#133",
+  "ML4SCI/DeepLense-AI-Scientist#134",
+  "ML4SCI/DeepLense-AI-Scientist#135"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -1139,6 +1150,6 @@
   "OWASP/cve-lite-cli#1463",
   "OWASP/owasp-ctf-in-a-box#901"
  ],
- "last_scan": "2026-12-08T06:30:56.099565+00:00",
- "updated": "2026-12-08T06:30:56.099565+00:00"
+ "last_scan": "2026-12-08T06:45:35.903154+00:00",
+ "updated": "2026-12-08T06:45:35.903154+00:00"
 }
