@@ -824,6 +824,7 @@
   "openfoodfacts/folksonomy_api#435",
   "openfoodfacts/folksonomy_api#437",
   "openfoodfacts/hunger-games#1789",
+  "openfoodfacts/hunger-games#1791",
   "openfoodfacts/nutripatrol#225",
   "openfoodfacts/open-prices#1633",
   "openfoodfacts/open-prices#1641",
@@ -1166,15 +1167,22 @@
   "OWASP/NodeGoat#180": "enhancement",
   "OWASP/cve-lite-cli#2042": "documentation",
   "OWASP/wstg#1793": "revise",
-  "OWASP/CheatSheetSeries#3175": "ACK_WAITING,HELP_WANTED,NEW_CS"
+  "OWASP/CheatSheetSeries#3175": "ACK_WAITING,HELP_WANTED,NEW_CS",
+  "OWASP/wstg#1798": "revise",
+  "OWASP/wstg#1797": "revise",
+  "OWASP/wstg#1796": "revise",
+  "OWASP/wstg#1795": "revise",
+  "OWASP/wstg#1794": "revise"
  },
- "free": [],
+ "free": [
+  "openfoodfacts/hunger-games#1791"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463",
   "OWASP/owasp-ctf-in-a-box#901"
  ],
- "last_scan": "2026-12-08T14:31:00.921920+00:00",
- "updated": "2026-12-08T14:31:00.921920+00:00"
+ "last_scan": "2026-12-08T14:45:39.605827+00:00",
+ "updated": "2026-12-08T14:45:39.605827+00:00"
 }
