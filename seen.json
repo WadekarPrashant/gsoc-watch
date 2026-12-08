@@ -803,6 +803,7 @@
   "ohcnetwork/care_fe#17554",
   "openfoodfacts/folksonomy_api#435",
   "openfoodfacts/folksonomy_api#437",
+  "openfoodfacts/hunger-games#1789",
   "openfoodfacts/nutripatrol#225",
   "openfoodfacts/open-prices#1633",
   "openfoodfacts/open-prices#1641",
@@ -1125,13 +1126,15 @@
   "OWASP/www-project-hactu8#111": "",
   "OWASP/NodeGoat#158": "Good first issue,help wanted,js,priority: MEDIUM,task"
  },
- "free": [],
+ "free": [
+  "openfoodfacts/hunger-games#1789"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463",
   "OWASP/owasp-ctf-in-a-box#901"
  ],
- "last_scan": "2026-12-08T04:45:38.130301+00:00",
- "updated": "2026-12-08T04:45:38.130301+00:00"
+ "last_scan": "2026-12-08T05:01:12.622172+00:00",
+ "updated": "2026-12-08T05:01:12.622172+00:00"
 }
