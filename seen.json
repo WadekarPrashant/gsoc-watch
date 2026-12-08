@@ -966,6 +966,7 @@
   "oppia/oppia-android#6597",
   "oppia/oppia-android#6605",
   "oppia/oppia-android#6611",
+  "oppia/oppia-android#6616",
   "orcasound/orcasite#1106",
   "orcasound/pods-ai#645",
   "orcasound/pods-ai#648",
@@ -1146,15 +1147,18 @@
   "OWASP/www-project-hactu8#111": "",
   "OWASP/NodeGoat#158": "Good first issue,help wanted,js,priority: MEDIUM,task",
   "OWASP/Top10#990": "",
-  "OWASP/Nest#6042": ""
+  "OWASP/Nest#6042": "",
+  "OWASP/Nest#6044": ""
  },
- "free": [],
+ "free": [
+  "oppia/oppia-android#6616"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463",
   "OWASP/owasp-ctf-in-a-box#901"
  ],
- "last_scan": "2026-12-08T09:45:42.489628+00:00",
- "updated": "2026-12-08T09:45:42.489628+00:00"
+ "last_scan": "2026-12-08T10:01:12.953796+00:00",
+ "updated": "2026-12-08T10:01:12.953796+00:00"
 }
