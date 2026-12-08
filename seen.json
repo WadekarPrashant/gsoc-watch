@@ -983,6 +983,7 @@
   "zulip/zulip#40898",
   "zulip/zulip#40905",
   "zulip/zulip#40917",
+  "zulip/zulip#40920",
   "zulip/zulip-flutter#2533",
   "zulip/zulip-terminal#1694",
   "zulip/zulip-terminal#1698",
@@ -1126,15 +1127,13 @@
   "OWASP/www-project-hactu8#111": "",
   "OWASP/NodeGoat#158": "Good first issue,help wanted,js,priority: MEDIUM,task"
  },
- "free": [
-  "openfoodfacts/hunger-games#1789"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463",
   "OWASP/owasp-ctf-in-a-box#901"
  ],
- "last_scan": "2026-12-08T05:01:12.622172+00:00",
- "updated": "2026-12-08T05:01:12.622172+00:00"
+ "last_scan": "2026-12-08T05:15:35.929695+00:00",
+ "updated": "2026-12-08T05:15:35.929695+00:00"
 }
