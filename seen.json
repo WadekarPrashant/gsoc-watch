@@ -766,6 +766,7 @@
   "learningequality/studio#6509",
   "learningequality/studio#6510",
   "learningequality/studio#6511",
+  "learningequality/studio#6512",
   "llvm/llvm-project#246658",
   "llvm/llvm-project#246669",
   "llvm/llvm-project#248365",
@@ -1198,7 +1199,12 @@
   "OWASP/quantum-security-project#66": "",
   "OWASP/owasp-ctf-in-a-box#904": "",
   "OWASP/SecurityShepherd#575": "Good First Issue,Help Wanted,Levels",
-  "OWASP/SecurityShepherd#414": "Enhancement,Good First Issue,Levels,WebApp"
+  "OWASP/SecurityShepherd#414": "Enhancement,Good First Issue,Levels,WebApp",
+  "OWASP/DecodeBox#88": "bug",
+  "OWASP/DecodeBox#87": "bug",
+  "OWASP/SecurityShepherd#1022": "Platform,dependencies,java",
+  "OWASP/SecurityShepherd#987": "Bug,Distribution",
+  "OWASP/SecurityShepherd#977": "Platform,dependencies"
  },
  "free": [],
  "claimable_seen": [
@@ -1206,6 +1212,6 @@
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-08T20:45:35.801929+00:00",
- "updated": "2026-12-08T20:45:35.801929+00:00"
+ "last_scan": "2026-12-08T21:01:13.662632+00:00",
+ "updated": "2026-12-08T21:01:13.662632+00:00"
 }
