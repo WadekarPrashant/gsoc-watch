@@ -602,6 +602,7 @@
   "chaoss/CollectOSS#593",
   "fossasia/WPFAevent#400",
   "fossasia/scrum_helper#999",
+  "git/git-scm.com#2269",
   "godotengine/godot#125868",
   "godotengine/godot#125872",
   "godotengine/godot#125875",
@@ -880,6 +881,7 @@
   "meshery/meshery.io#3418",
   "meshery/meshery.io#3422",
   "meshery/meshery.io#3438",
+  "meshery/meshery.io#3443",
   "mozilla/ai-dev#7782",
   "mozilla/ai-dev#7820",
   "mozilla/ai-dev#7821",
@@ -1313,12 +1315,14 @@
   "OWASP/Top10#992": "",
   "OWASP/cve-lite-cli#2063": "bug,needs triage,parser"
  },
- "free": [],
+ "free": [
+  "git/git-scm.com#2269"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-09T21:45:36.882678+00:00",
- "updated": "2026-12-09T21:45:36.882678+00:00"
+ "last_scan": "2026-12-09T22:01:11.059108+00:00",
+ "updated": "2026-12-09T22:01:11.059108+00:00"
 }
