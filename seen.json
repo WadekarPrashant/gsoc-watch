@@ -1096,6 +1096,8 @@
   "zulip/zulip#40920",
   "zulip/zulip#40933",
   "zulip/zulip#40936",
+  "zulip/zulip#40938",
+  "zulip/zulip#40939",
   "zulip/zulip-flutter#2533",
   "zulip/zulip-flutter#2534",
   "zulip/zulip-terminal#1694",
@@ -1307,12 +1309,15 @@
   "OWASP/Nettacker#1984": "",
   "OWASP/DecodeBox#89": ""
  },
- "free": [],
+ "free": [
+  "zulip/zulip#40938",
+  "zulip/zulip#40939"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-09T20:15:38.079889+00:00",
- "updated": "2026-12-09T20:15:38.079889+00:00"
+ "last_scan": "2026-12-09T20:31:05.317144+00:00",
+ "updated": "2026-12-09T20:31:05.317144+00:00"
 }
