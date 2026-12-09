@@ -100,6 +100,7 @@
   "AOSSIE-Org/PictoPy#1835",
   "AOSSIE-Org/PictoPy#1836",
   "AOSSIE-Org/PictoPy#1841",
+  "AOSSIE-Org/PictoPy#1843",
   "AOSSIE-Org/PullRequestDashboard#72",
   "AOSSIE-Org/PullRequestDashboard#73",
   "AOSSIE-Org/PullRequestDashboard#78",
@@ -1253,6 +1254,6 @@
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-09T09:15:39.652915+00:00",
- "updated": "2026-12-09T09:15:39.652915+00:00"
+ "last_scan": "2026-12-09T09:30:59.484656+00:00",
+ "updated": "2026-12-09T09:30:59.484656+00:00"
 }
