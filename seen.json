@@ -931,6 +931,7 @@
   "openfoodfacts/openfoodfacts-server#15799",
   "openfoodfacts/openfoodfacts-server#15807",
   "openfoodfacts/openfoodfacts-server#15808",
+  "openfoodfacts/openfoodfacts-server#15813",
   "openfoodfacts/openfoodfacts-web#1129",
   "openfoodfacts/openfoodfacts-web#1131",
   "openfoodfacts/openfoodfacts-web#1134",
@@ -1270,12 +1271,14 @@
   "OWASP/CheatSheetSeries#3182": "",
   "OWASP/Agentic-Threat-Auditor#14": ""
  },
- "free": [],
+ "free": [
+  "openfoodfacts/openfoodfacts-server#15813"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-09T12:45:38.700735+00:00",
- "updated": "2026-12-09T12:45:38.700735+00:00"
+ "last_scan": "2026-12-09T13:01:16.014501+00:00",
+ "updated": "2026-12-09T13:01:16.014501+00:00"
 }
