@@ -1294,7 +1294,8 @@
   "OWASP/CheatSheetSeries#3184": "",
   "OWASP/OpenCRE#1279": "",
   "OWASP/legacy2mcp#122": "adapter,enhancement,help wanted,legacy-tech,needs-design",
-  "OWASP/legacy2mcp#121": "adapter,enhancement,help wanted,legacy-tech,needs-design"
+  "OWASP/legacy2mcp#121": "adapter,enhancement,help wanted,legacy-tech,needs-design",
+  "OWASP/Nest#4632": "bug,enhancement,question"
  },
  "free": [],
  "claimable_seen": [
@@ -1302,6 +1303,6 @@
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-09T17:15:39.232322+00:00",
- "updated": "2026-12-09T17:15:39.232322+00:00"
+ "last_scan": "2026-12-09T17:30:58.734007+00:00",
+ "updated": "2026-12-09T17:30:58.734007+00:00"
 }
