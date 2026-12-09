@@ -585,6 +585,8 @@
   "apache/maven-surefire#3644",
   "apache/maven-war-plugin#694",
   "apache/polaris#6352",
+  "apache/shenyu#9005",
+  "apache/shenyu#9006",
   "apache/stormcrawler#2353",
   "chaoss/CollectOSS#592",
   "chaoss/CollectOSS#593",
@@ -1287,16 +1289,18 @@
   "OWASP/CheatSheetSeries#3182": "",
   "OWASP/Agentic-Threat-Auditor#14": "",
   "OWASP/wrongsecrets-binaries#59": "",
-  "OWASP/CheatSheetSeries#3184": ""
+  "OWASP/CheatSheetSeries#3184": "",
+  "OWASP/OpenCRE#1279": ""
  },
  "free": [
-  "openfoodfacts/openfoodfacts-server#15816"
+  "apache/shenyu#9005",
+  "apache/shenyu#9006"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-09T15:45:41.816866+00:00",
- "updated": "2026-12-09T15:45:41.816866+00:00"
+ "last_scan": "2026-12-09T16:01:16.132314+00:00",
+ "updated": "2026-12-09T16:01:16.132314+00:00"
 }
