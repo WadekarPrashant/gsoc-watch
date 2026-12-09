@@ -1265,16 +1265,16 @@
   "OWASP/Nest#6050": "bug",
   "OWASP/Nest#5980": "",
   "OWASP/OpenCRE#1278": "",
-  "OWASP/wrongsecrets#201": "help wanted"
+  "OWASP/wrongsecrets#201": "help wanted",
+  "OWASP/CheatSheetSeries#3182": "",
+  "OWASP/Agentic-Threat-Auditor#14": ""
  },
- "free": [
-  "openfoodfacts/openfoodfacts-server#15808"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-09T11:45:38.638672+00:00",
- "updated": "2026-12-09T11:45:38.638672+00:00"
+ "last_scan": "2026-12-09T12:01:16.587508+00:00",
+ "updated": "2026-12-09T12:01:16.587508+00:00"
 }
