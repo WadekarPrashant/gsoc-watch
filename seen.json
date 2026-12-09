@@ -1261,7 +1261,7 @@
   "OWASP/www-project-ai-security-and-privacy-guide#329": "",
   "OWASP/www-project-ai-security-and-privacy-guide#328": "",
   "OWASP/legacy2mcp#112": "adapter,enhancement,help wanted,legacy-tech",
-  "OWASP/cve-lite-cli#2058": "bug,needs triage",
+  "OWASP/cve-lite-cli#2058": "bug,in-house",
   "OWASP/Go-SCP#116": "",
   "OWASP/CheatSheetSeries#3178": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
   "OWASP/CheatSheetSeries#3179": "UPDATE_CS",
@@ -1281,14 +1281,12 @@
   "OWASP/Agentic-Threat-Auditor#14": "",
   "OWASP/wrongsecrets-binaries#59": ""
  },
- "free": [
-  "AOSSIE-Org/Resonate#927"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-09T14:01:13.277280+00:00",
- "updated": "2026-12-09T14:01:13.277280+00:00"
+ "last_scan": "2026-12-09T14:15:37.727714+00:00",
+ "updated": "2026-12-09T14:15:37.727714+00:00"
 }
