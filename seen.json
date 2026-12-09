@@ -112,6 +112,7 @@
   "AOSSIE-Org/PictoPy#1846",
   "AOSSIE-Org/PictoPy#1847",
   "AOSSIE-Org/PictoPy#1849",
+  "AOSSIE-Org/PictoPy#1850",
   "AOSSIE-Org/PullRequestDashboard#72",
   "AOSSIE-Org/PullRequestDashboard#73",
   "AOSSIE-Org/PullRequestDashboard#78",
@@ -1307,7 +1308,8 @@
   "OWASP/legacy2mcp#121": "adapter,enhancement,help wanted,legacy-tech,needs-design",
   "OWASP/Nest#4632": "bug,enhancement,question",
   "OWASP/Nettacker#1984": "",
-  "OWASP/DecodeBox#89": ""
+  "OWASP/DecodeBox#89": "",
+  "OWASP/Top10#992": ""
  },
  "free": [],
  "claimable_seen": [
@@ -1315,6 +1317,6 @@
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-09T20:45:39.460568+00:00",
- "updated": "2026-12-09T20:45:39.460568+00:00"
+ "last_scan": "2026-12-09T21:01:12.952196+00:00",
+ "updated": "2026-12-09T21:01:12.952196+00:00"
 }
