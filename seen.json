@@ -15,6 +15,7 @@
   "AOSSIE-Org/DebateAI#835",
   "AOSSIE-Org/DebateAI#839",
   "AOSSIE-Org/DebateAI#841",
+  "AOSSIE-Org/DebateAI#843",
   "AOSSIE-Org/Devr.AI#315",
   "AOSSIE-Org/Ell-ena#365",
   "AOSSIE-Org/Ell-ena#366",
@@ -1242,6 +1243,6 @@
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-09T07:01:13.450030+00:00",
- "updated": "2026-12-09T07:01:13.450030+00:00"
+ "last_scan": "2026-12-09T07:15:38.261417+00:00",
+ "updated": "2026-12-09T07:15:38.261417+00:00"
 }
