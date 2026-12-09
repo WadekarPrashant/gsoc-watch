@@ -1291,7 +1291,9 @@
   "OWASP/Agentic-Threat-Auditor#14": "",
   "OWASP/wrongsecrets-binaries#59": "",
   "OWASP/CheatSheetSeries#3184": "",
-  "OWASP/OpenCRE#1279": ""
+  "OWASP/OpenCRE#1279": "",
+  "OWASP/legacy2mcp#122": "adapter,enhancement,help wanted,legacy-tech,needs-design",
+  "OWASP/legacy2mcp#121": "adapter,enhancement,help wanted,legacy-tech,needs-design"
  },
  "free": [],
  "claimable_seen": [
@@ -1299,6 +1301,6 @@
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-09T16:45:41.610269+00:00",
- "updated": "2026-12-09T16:45:41.610269+00:00"
+ "last_scan": "2026-12-09T17:01:21.041581+00:00",
+ "updated": "2026-12-09T17:01:21.041581+00:00"
 }
