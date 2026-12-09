@@ -172,6 +172,9 @@
   "ML4SCI/DeepLense-AI-Scientist#133",
   "ML4SCI/DeepLense-AI-Scientist#134",
   "ML4SCI/DeepLense-AI-Scientist#135",
+  "ML4SCI/DeepLense-AI-Scientist#175",
+  "ML4SCI/DeepLense-AI-Scientist#176",
+  "ML4SCI/DeepLense-AI-Scientist#177",
   "ML4SCI/DeepLense-AI-Scientist#54",
   "ML4SCI/DeepLense-AI-Scientist#55",
   "ML4SCI/DeepLense-AI-Scientist#56",
@@ -1301,16 +1304,19 @@
   "OWASP/legacy2mcp#122": "adapter,enhancement,help wanted,legacy-tech,needs-design",
   "OWASP/legacy2mcp#121": "adapter,enhancement,help wanted,legacy-tech,needs-design",
   "OWASP/Nest#4632": "bug,enhancement,question",
-  "OWASP/Nettacker#1984": ""
+  "OWASP/Nettacker#1984": "",
+  "OWASP/DecodeBox#89": ""
  },
  "free": [
-  "RocketChat/Rocket.Chat#44283"
+  "ML4SCI/DeepLense-AI-Scientist#175",
+  "ML4SCI/DeepLense-AI-Scientist#176",
+  "ML4SCI/DeepLense-AI-Scientist#177"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-09T19:45:40.976459+00:00",
- "updated": "2026-12-09T19:45:40.976459+00:00"
+ "last_scan": "2026-12-09T20:01:13.367204+00:00",
+ "updated": "2026-12-09T20:01:13.367204+00:00"
 }
