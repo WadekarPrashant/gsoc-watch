@@ -774,6 +774,7 @@
   "learningequality/studio#6510",
   "learningequality/studio#6511",
   "learningequality/studio#6512",
+  "learningequality/studio#6516",
   "llvm/llvm-project#246658",
   "llvm/llvm-project#246669",
   "llvm/llvm-project#248365",
@@ -1230,6 +1231,6 @@
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-09T04:01:08.835011+00:00",
- "updated": "2026-12-09T04:01:08.835011+00:00"
+ "last_scan": "2026-12-09T04:15:36.609002+00:00",
+ "updated": "2026-12-09T04:15:36.609002+00:00"
 }
