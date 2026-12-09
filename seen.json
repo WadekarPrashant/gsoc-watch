@@ -139,6 +139,7 @@
   "CCExtractor/ccsync#493",
   "CCExtractor/ccsync#497",
   "CCExtractor/sample-platform#1295",
+  "CCExtractor/sample-platform#1310",
   "CCExtractor/taskwarrior-flutter#667",
   "CCExtractor/taskwarrior-flutter#668",
   "CCExtractor/ultimate_alarm_clock#965",
@@ -1230,14 +1231,12 @@
   "OWASP/cve-lite-cli#2058": "bug,needs triage",
   "OWASP/Go-SCP#116": ""
  },
- "free": [
-  "CCExtractor/ccsync#497"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-09T05:45:36.658566+00:00",
- "updated": "2026-12-09T05:45:36.658566+00:00"
+ "last_scan": "2026-12-09T06:01:10.767651+00:00",
+ "updated": "2026-12-09T06:01:10.767651+00:00"
 }
