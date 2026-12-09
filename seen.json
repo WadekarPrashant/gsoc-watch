@@ -861,6 +861,7 @@
   "openfoodfacts/open-prices-frontend#2639",
   "openfoodfacts/open-prices-frontend#2651",
   "openfoodfacts/open-prices-frontend#2662",
+  "openfoodfacts/open-prices-frontend#2663",
   "openfoodfacts/openfoodfacts-auth#480",
   "openfoodfacts/openfoodfacts-explorer#2282",
   "openfoodfacts/openfoodfacts-explorer#2286",
@@ -1229,13 +1230,13 @@
   "OWASP/Go-SCP#116": ""
  },
  "free": [
-  "AOSSIE-Org/DebateAI#841"
+  "openfoodfacts/open-prices-frontend#2663"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-09T05:15:40.072359+00:00",
- "updated": "2026-12-09T05:15:40.072359+00:00"
+ "last_scan": "2026-12-09T05:30:55.823886+00:00",
+ "updated": "2026-12-09T05:30:55.823886+00:00"
 }
