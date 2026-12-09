@@ -786,6 +786,7 @@
   "learningequality/studio#6512",
   "learningequality/studio#6516",
   "learningequality/studio#6520",
+  "learningequality/studio#6525",
   "llvm/llvm-project#246658",
   "llvm/llvm-project#246669",
   "llvm/llvm-project#248365",
@@ -952,6 +953,7 @@
   "openfoodfacts/score-my-recipe#143",
   "openfoodfacts/score-my-recipe#144",
   "openfoodfacts/score-my-recipe#146",
+  "openfoodfacts/score-my-recipe#147",
   "openfoodfacts/search-a-licious#628",
   "openfoodfacts/search-a-licious#629",
   "openfoodfacts/search-a-licious#643",
@@ -1251,12 +1253,14 @@
   "OWASP/openshield#436": "",
   "OWASP/openshield#435": "bug"
  },
- "free": [],
+ "free": [
+  "openfoodfacts/score-my-recipe#147"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-09T10:15:39.402518+00:00",
- "updated": "2026-12-09T10:15:39.402518+00:00"
+ "last_scan": "2026-12-09T10:31:03.794248+00:00",
+ "updated": "2026-12-09T10:31:03.794248+00:00"
 }
