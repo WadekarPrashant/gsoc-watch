@@ -818,6 +818,7 @@
   "meshery/meshery#25182",
   "meshery/meshery#25225",
   "meshery/meshery#25266",
+  "meshery/meshery#25280",
   "meshery/meshery.io#3317",
   "meshery/meshery.io#3321",
   "meshery/meshery.io#3322",
@@ -1044,6 +1045,7 @@
   "zulip/zulip#40905",
   "zulip/zulip#40917",
   "zulip/zulip#40920",
+  "zulip/zulip#40933",
   "zulip/zulip-flutter#2533",
   "zulip/zulip-flutter#2534",
   "zulip/zulip-terminal#1694",
@@ -1231,12 +1233,14 @@
   "OWASP/cve-lite-cli#2058": "bug,needs triage",
   "OWASP/Go-SCP#116": ""
  },
- "free": [],
+ "free": [
+  "zulip/zulip#40933"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-09T06:15:38.765711+00:00",
- "updated": "2026-12-09T06:15:38.765711+00:00"
+ "last_scan": "2026-12-09T06:30:58.492161+00:00",
+ "updated": "2026-12-09T06:30:58.492161+00:00"
 }
