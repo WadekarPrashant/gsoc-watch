@@ -859,6 +859,7 @@
   "openfoodfacts/open-prices-frontend#2638",
   "openfoodfacts/open-prices-frontend#2639",
   "openfoodfacts/open-prices-frontend#2651",
+  "openfoodfacts/open-prices-frontend#2662",
   "openfoodfacts/openfoodfacts-auth#480",
   "openfoodfacts/openfoodfacts-explorer#2282",
   "openfoodfacts/openfoodfacts-explorer#2286",
@@ -1226,12 +1227,14 @@
   "OWASP/cve-lite-cli#2058": "bug,needs triage",
   "OWASP/Go-SCP#116": ""
  },
- "free": [],
+ "free": [
+  "openfoodfacts/open-prices-frontend#2662"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-09T04:45:38.724061+00:00",
- "updated": "2026-12-09T04:45:38.724061+00:00"
+ "last_scan": "2026-12-09T05:01:13.150940+00:00",
+ "updated": "2026-12-09T05:01:13.150940+00:00"
 }
