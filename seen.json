@@ -1316,14 +1316,12 @@
   "OWASP/Top10#992": "",
   "OWASP/cve-lite-cli#2063": "bug,needs triage,parser"
  },
- "free": [
-  "RocketChat/Rocket.Chat#44291"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-09T22:15:37.286042+00:00",
- "updated": "2026-12-09T22:15:37.286042+00:00"
+ "last_scan": "2026-12-09T22:31:04.151840+00:00",
+ "updated": "2026-12-09T22:31:04.151840+00:00"
 }
