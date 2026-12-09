@@ -1271,14 +1271,12 @@
   "OWASP/CheatSheetSeries#3182": "",
   "OWASP/Agentic-Threat-Auditor#14": ""
  },
- "free": [
-  "openfoodfacts/openfoodfacts-server#15813"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-09T13:01:16.014501+00:00",
- "updated": "2026-12-09T13:01:16.014501+00:00"
+ "last_scan": "2026-12-09T13:15:40.076724+00:00",
+ "updated": "2026-12-09T13:15:40.076724+00:00"
 }
