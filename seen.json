@@ -103,6 +103,7 @@
   "AOSSIE-Org/PictoPy#1841",
   "AOSSIE-Org/PictoPy#1843",
   "AOSSIE-Org/PictoPy#1844",
+  "AOSSIE-Org/PictoPy#1845",
   "AOSSIE-Org/PullRequestDashboard#72",
   "AOSSIE-Org/PullRequestDashboard#73",
   "AOSSIE-Org/PullRequestDashboard#78",
@@ -927,6 +928,7 @@
   "openfoodfacts/openfoodfacts-server#15789",
   "openfoodfacts/openfoodfacts-server#15797",
   "openfoodfacts/openfoodfacts-server#15799",
+  "openfoodfacts/openfoodfacts-server#15807",
   "openfoodfacts/openfoodfacts-web#1129",
   "openfoodfacts/openfoodfacts-web#1131",
   "openfoodfacts/openfoodfacts-web#1134",
@@ -1260,16 +1262,19 @@
   "OWASP/www-project-agentic-skills-top-10#55": "",
   "OWASP/Nettacker#1982": "",
   "OWASP/Nest#6050": "bug",
-  "OWASP/Nest#5980": ""
+  "OWASP/Nest#5980": "",
+  "OWASP/OpenCRE#1278": "",
+  "OWASP/wrongsecrets#201": "help wanted"
  },
  "free": [
-  "AOSSIE-Org/OpenVerifiableLLM#438"
+  "AOSSIE-Org/PictoPy#1845",
+  "openfoodfacts/openfoodfacts-server#15807"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-09T11:15:40.446777+00:00",
- "updated": "2026-12-09T11:15:40.446777+00:00"
+ "last_scan": "2026-12-09T11:30:59.621469+00:00",
+ "updated": "2026-12-09T11:30:59.621469+00:00"
 }
