@@ -1321,14 +1321,12 @@
   "OWASP/www-project-ai-security-and-privacy-guide#244": "",
   "OWASP/Top-10-App#1": ""
  },
- "free": [
-  "RocketChat/Rocket.Chat.ReactNative#8010"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-10T03:15:38.473322+00:00",
- "updated": "2026-12-10T03:15:38.473322+00:00"
+ "last_scan": "2026-12-10T03:30:55.962181+00:00",
+ "updated": "2026-12-10T03:30:55.962181+00:00"
 }
