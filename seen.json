@@ -1364,7 +1364,8 @@
   "OWASP/Nettacker#1986": "",
   "OWASP/cve-lite-cli#1898": "bug,in-house",
   "OWASP/Agentic-Evidence#55": "",
-  "OWASP/DecodeBox#94": "bug"
+  "OWASP/DecodeBox#94": "bug",
+  "OWASP/cve-lite-cli#2068": "bug,in-house"
  },
  "free": [],
  "claimable_seen": [
@@ -1372,6 +1373,6 @@
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-10T15:31:16.919647+00:00",
- "updated": "2026-12-10T15:31:16.919647+00:00"
+ "last_scan": "2026-12-10T15:45:40.241189+00:00",
+ "updated": "2026-12-10T15:45:40.241189+00:00"
 }
