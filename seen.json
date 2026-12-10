@@ -1030,6 +1030,7 @@
   "openfoodfacts/smooth-app#8123",
   "openfoodfacts/smooth-app#8127",
   "openfoodfacts/taxonomy-editor#800",
+  "openstreetmap/iD#13369",
   "oppia/design-team#229",
   "oppia/oppia#28308",
   "oppia/oppia#28309",
@@ -1335,14 +1336,13 @@
   "OWASP/CheatSheetSeries#3192": ""
  },
  "free": [
-  "apache/camel-k#7024",
-  "openfoodfacts/openfoodfacts-server#15825"
+  "openstreetmap/iD#13369"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-10T08:15:38.470277+00:00",
- "updated": "2026-12-10T08:15:38.470277+00:00"
+ "last_scan": "2026-12-10T08:30:58.464242+00:00",
+ "updated": "2026-12-10T08:30:58.464242+00:00"
 }
