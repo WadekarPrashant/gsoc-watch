@@ -819,6 +819,7 @@
   "learningequality/kolibri#16242",
   "learningequality/kolibri#16243",
   "learningequality/kolibri#16251",
+  "learningequality/kolibri#16252",
   "learningequality/kolibri-design-system#1441",
   "learningequality/kolibri-design-system#1442",
   "learningequality/kolibri-design-system#1443",
@@ -927,6 +928,7 @@
   "openfoodfacts/open-prices#1641",
   "openfoodfacts/open-prices#1643",
   "openfoodfacts/open-prices#1696",
+  "openfoodfacts/open-prices#1698",
   "openfoodfacts/open-prices-frontend#2627",
   "openfoodfacts/open-prices-frontend#2629",
   "openfoodfacts/open-prices-frontend#2632",
@@ -1380,12 +1382,14 @@
   "OWASP/cve-lite-cli#2071": "bug,in-house",
   "OWASP/Nest#6067": "bug"
  },
- "free": [],
+ "free": [
+  "openfoodfacts/open-prices#1698"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-10T18:01:24.537731+00:00",
- "updated": "2026-12-10T18:01:24.537731+00:00"
+ "last_scan": "2026-12-10T18:15:46.402933+00:00",
+ "updated": "2026-12-10T18:15:46.402933+00:00"
 }
