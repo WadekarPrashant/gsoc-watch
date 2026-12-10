@@ -1315,7 +1315,8 @@
   "OWASP/Nettacker#1984": "",
   "OWASP/DecodeBox#89": "",
   "OWASP/Top10#992": "",
-  "OWASP/cve-lite-cli#2063": "bug,needs triage,parser"
+  "OWASP/cve-lite-cli#2063": "bug,needs triage,parser",
+  "OWASP/www-project-ai-security-and-privacy-guide#244": ""
  },
  "free": [],
  "claimable_seen": [
@@ -1323,6 +1324,6 @@
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-10T01:45:35.990928+00:00",
- "updated": "2026-12-10T01:45:35.990928+00:00"
+ "last_scan": "2026-12-10T02:01:10.121490+00:00",
+ "updated": "2026-12-10T02:01:10.121490+00:00"
 }
