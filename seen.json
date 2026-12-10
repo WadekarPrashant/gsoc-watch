@@ -1387,14 +1387,12 @@
   "OWASP/Nest#6067": "bug",
   "OWASP/mastg#4055": ""
  },
- "free": [
-  "openfoodfacts/openfoodfacts-dart#1332"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-10T19:45:40.091082+00:00",
- "updated": "2026-12-10T19:45:40.091082+00:00"
+ "last_scan": "2026-12-10T20:01:12.029721+00:00",
+ "updated": "2026-12-10T20:01:12.029721+00:00"
 }
