@@ -825,6 +825,7 @@
   "learningequality/kolibri#16256",
   "learningequality/kolibri#16257",
   "learningequality/kolibri#16258",
+  "learningequality/kolibri#16261",
   "learningequality/kolibri-design-system#1441",
   "learningequality/kolibri-design-system#1442",
   "learningequality/kolibri-design-system#1443",
@@ -1392,13 +1393,15 @@
   "OWASP/mastg#4055": "",
   "OWASP/owasp-ctf-in-a-box#906": "area:admin,area:web,enhancement,size:M"
  },
- "free": [],
+ "free": [
+  "learningequality/kolibri#16261"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463",
   "OWASP/owasp-ctf-in-a-box#906"
  ],
- "last_scan": "2026-12-10T21:30:59.140491+00:00",
- "updated": "2026-12-10T21:30:59.140491+00:00"
+ "last_scan": "2026-12-10T21:45:38.997713+00:00",
+ "updated": "2026-12-10T21:45:38.997713+00:00"
 }
