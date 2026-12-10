@@ -1345,16 +1345,15 @@
   "OWASP/CheatSheetSeries#3192": "",
   "OWASP/legacy2mcp#120": "adapter,enhancement,help wanted,legacy-tech,needs-design",
   "OWASP/Nest#6064": "bug",
-  "OWASP/Nest#6063": "bug"
+  "OWASP/Nest#6063": "bug",
+  "OWASP/cve-lite-cli#2065": "bug,needs triage"
  },
- "free": [
-  "zulip/zulip#40950"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-10T11:01:23.339040+00:00",
- "updated": "2026-12-10T11:01:23.339040+00:00"
+ "last_scan": "2026-12-10T11:15:39.726727+00:00",
+ "updated": "2026-12-10T11:15:39.726727+00:00"
 }
