@@ -1376,17 +1376,12 @@
   "OWASP/cve-lite-cli#2068": "bug,in-house",
   "OWASP/cve-lite-cli#2069": "bug,in-house"
  },
- "free": [
-  "ML4SCI/DeepLense-AI-Scientist#194",
-  "ML4SCI/DeepLense-AI-Scientist#195",
-  "ML4SCI/DeepLense-AI-Scientist#196",
-  "ML4SCI/DeepLense-AI-Scientist#197"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-10T17:15:47.144812+00:00",
- "updated": "2026-12-10T17:15:47.144812+00:00"
+ "last_scan": "2026-12-10T17:31:01.157226+00:00",
+ "updated": "2026-12-10T17:31:01.157226+00:00"
 }
