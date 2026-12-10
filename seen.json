@@ -795,6 +795,7 @@
   "learningequality/kolibri#16213",
   "learningequality/kolibri#16222",
   "learningequality/kolibri#16224",
+  "learningequality/kolibri#16239",
   "learningequality/kolibri-design-system#1441",
   "learningequality/kolibri-design-system#1442",
   "learningequality/kolibri-design-system#1443",
@@ -1001,6 +1002,7 @@
   "openfoodfacts/search-a-licious#628",
   "openfoodfacts/search-a-licious#629",
   "openfoodfacts/search-a-licious#643",
+  "openfoodfacts/search-a-licious#664",
   "openfoodfacts/smooth-app#8060",
   "openfoodfacts/smooth-app#8080",
   "openfoodfacts/smooth-app#8082",
@@ -1327,6 +1329,6 @@
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-10T04:01:11.112034+00:00",
- "updated": "2026-12-10T04:01:11.112034+00:00"
+ "last_scan": "2026-12-10T04:15:36.078024+00:00",
+ "updated": "2026-12-10T04:15:36.078024+00:00"
 }
