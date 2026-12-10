@@ -1350,14 +1350,12 @@
   "OWASP/cve-lite-cli#2065": "bug,needs triage",
   "OWASP/www-project-mcp-top-10#82": ""
  },
- "free": [
-  "apache/fineract-backoffice-ui#927"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-10T11:30:59.356026+00:00",
- "updated": "2026-12-10T11:30:59.356026+00:00"
+ "last_scan": "2026-12-10T11:45:38.580615+00:00",
+ "updated": "2026-12-10T11:45:38.580615+00:00"
 }
