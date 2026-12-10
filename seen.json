@@ -1389,14 +1389,16 @@
   "OWASP/Go-SCP#117": "",
   "OWASP/cve-lite-cli#2071": "bug,in-house",
   "OWASP/Nest#6067": "bug",
-  "OWASP/mastg#4055": ""
+  "OWASP/mastg#4055": "",
+  "OWASP/owasp-ctf-in-a-box#906": "area:admin,area:web,enhancement,size:M"
  },
  "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
-  "OWASP/cve-lite-cli#1463"
+  "OWASP/cve-lite-cli#1463",
+  "OWASP/owasp-ctf-in-a-box#906"
  ],
- "last_scan": "2026-12-10T21:01:15.366170+00:00",
- "updated": "2026-12-10T21:01:15.366170+00:00"
+ "last_scan": "2026-12-10T21:15:41.341970+00:00",
+ "updated": "2026-12-10T21:15:41.341970+00:00"
 }
