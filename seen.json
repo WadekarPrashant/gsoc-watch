@@ -160,6 +160,7 @@
   "CCExtractor/ccsync#497",
   "CCExtractor/sample-platform#1295",
   "CCExtractor/sample-platform#1310",
+  "CCExtractor/sample-platform#1312",
   "CCExtractor/taskwarrior-flutter#667",
   "CCExtractor/taskwarrior-flutter#668",
   "CCExtractor/ultimate_alarm_clock#965",
@@ -1322,6 +1323,6 @@
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-10T00:01:13.611708+00:00",
- "updated": "2026-12-10T00:01:13.611708+00:00"
+ "last_scan": "2026-12-10T00:15:37.615242+00:00",
+ "updated": "2026-12-10T00:15:37.615242+00:00"
 }
