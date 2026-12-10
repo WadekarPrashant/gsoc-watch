@@ -1376,7 +1376,9 @@
   "OWASP/DecodeBox#94": "bug",
   "OWASP/cve-lite-cli#2068": "bug,in-house",
   "OWASP/cve-lite-cli#2069": "bug,in-house",
-  "OWASP/Go-SCP#117": ""
+  "OWASP/Go-SCP#117": "",
+  "OWASP/cve-lite-cli#2071": "bug,in-house",
+  "OWASP/Nest#6067": "bug"
  },
  "free": [],
  "claimable_seen": [
@@ -1384,6 +1386,6 @@
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-10T17:45:39.695948+00:00",
- "updated": "2026-12-10T17:45:39.695948+00:00"
+ "last_scan": "2026-12-10T18:01:24.537731+00:00",
+ "updated": "2026-12-10T18:01:24.537731+00:00"
 }
