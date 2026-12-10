@@ -1330,14 +1330,12 @@
   "OWASP/Top-10-App#1": "",
   "OWASP/ASVS#3235": "1) Discussion ongoing,V1 (prev V5)"
  },
- "free": [
-  "apache/camel-k#7023"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-10T08:01:19.516534+00:00",
- "updated": "2026-12-10T08:01:19.516534+00:00"
+ "last_scan": "2026-12-10T08:07:49.702459+00:00",
+ "updated": "2026-12-10T08:07:49.702459+00:00"
 }
