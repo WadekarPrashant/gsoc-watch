@@ -1360,16 +1360,15 @@
   "OWASP/www-project-mcp-top-10#82": "",
   "OWASP/Nest#6065": "bug",
   "OWASP/Nettacker#1986": "",
-  "OWASP/cve-lite-cli#1898": "bug,in-house"
+  "OWASP/cve-lite-cli#1898": "bug,in-house",
+  "OWASP/Agentic-Evidence#55": ""
  },
- "free": [
-  "zulip/zulip#40952"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-10T13:45:39.011022+00:00",
- "updated": "2026-12-10T13:45:39.011022+00:00"
+ "last_scan": "2026-12-10T14:01:16.396310+00:00",
+ "updated": "2026-12-10T14:01:16.396310+00:00"
 }
