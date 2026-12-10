@@ -1348,7 +1348,8 @@
   "OWASP/Nest#6064": "bug",
   "OWASP/Nest#6063": "bug",
   "OWASP/cve-lite-cli#2065": "bug,needs triage",
-  "OWASP/www-project-mcp-top-10#82": ""
+  "OWASP/www-project-mcp-top-10#82": "",
+  "OWASP/Nest#6065": "bug"
  },
  "free": [],
  "claimable_seen": [
@@ -1356,6 +1357,6 @@
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-10T12:01:16.580055+00:00",
- "updated": "2026-12-10T12:01:16.580055+00:00"
+ "last_scan": "2026-12-10T12:15:39.291810+00:00",
+ "updated": "2026-12-10T12:15:39.291810+00:00"
 }
