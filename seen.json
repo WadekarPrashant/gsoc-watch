@@ -113,6 +113,7 @@
   "AOSSIE-Org/PictoPy#1847",
   "AOSSIE-Org/PictoPy#1849",
   "AOSSIE-Org/PictoPy#1850",
+  "AOSSIE-Org/PictoPy#1852",
   "AOSSIE-Org/PullRequestDashboard#72",
   "AOSSIE-Org/PullRequestDashboard#73",
   "AOSSIE-Org/PullRequestDashboard#78",
@@ -1325,7 +1326,8 @@
   "OWASP/Top10#992": "",
   "OWASP/cve-lite-cli#2063": "bug,needs triage,parser",
   "OWASP/www-project-ai-security-and-privacy-guide#244": "",
-  "OWASP/Top-10-App#1": ""
+  "OWASP/Top-10-App#1": "",
+  "OWASP/ASVS#3235": "1) Discussion ongoing,V1 (prev V5)"
  },
  "free": [],
  "claimable_seen": [
@@ -1333,6 +1335,6 @@
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-10T07:01:15.925633+00:00",
- "updated": "2026-12-10T07:01:15.925633+00:00"
+ "last_scan": "2026-12-10T07:15:46.351246+00:00",
+ "updated": "2026-12-10T07:15:46.351246+00:00"
 }
