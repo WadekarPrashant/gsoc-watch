@@ -1335,14 +1335,12 @@
   "OWASP/CheatSheetSeries#3193": "",
   "OWASP/CheatSheetSeries#3192": ""
  },
- "free": [
-  "openstreetmap/iD#13369"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-10T08:30:58.464242+00:00",
- "updated": "2026-12-10T08:30:58.464242+00:00"
+ "last_scan": "2026-12-10T08:45:37.560945+00:00",
+ "updated": "2026-12-10T08:45:37.560945+00:00"
 }
