@@ -17,6 +17,7 @@
   "AOSSIE-Org/DebateAI#841",
   "AOSSIE-Org/DebateAI#843",
   "AOSSIE-Org/DebateAI#844",
+  "AOSSIE-Org/DebateAI#846",
   "AOSSIE-Org/Devr.AI#315",
   "AOSSIE-Org/Ell-ena#365",
   "AOSSIE-Org/Ell-ena#366",
@@ -1380,7 +1381,8 @@
   "OWASP/cve-lite-cli#2069": "bug,in-house",
   "OWASP/Go-SCP#117": "",
   "OWASP/cve-lite-cli#2071": "bug,in-house",
-  "OWASP/Nest#6067": "bug"
+  "OWASP/Nest#6067": "bug",
+  "OWASP/mastg#4055": ""
  },
  "free": [],
  "claimable_seen": [
@@ -1388,6 +1390,6 @@
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-10T18:31:01.805139+00:00",
- "updated": "2026-12-10T18:31:01.805139+00:00"
+ "last_scan": "2026-12-10T18:45:38.186643+00:00",
+ "updated": "2026-12-10T18:45:38.186643+00:00"
 }
