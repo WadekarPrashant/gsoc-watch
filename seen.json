@@ -1463,14 +1463,12 @@
   "OWASP/legacy2mcp#119": "adapter,enhancement,help wanted,legacy-tech,needs-design",
   "OWASP/Agentic-Evidence#56": ""
  },
- "free": [
-  "AOSSIE-Org/Rein#598"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-11T15:01:16.969400+00:00",
- "updated": "2026-12-11T15:01:16.969400+00:00"
+ "last_scan": "2026-12-11T15:15:47.990938+00:00",
+ "updated": "2026-12-11T15:15:47.990938+00:00"
 }
