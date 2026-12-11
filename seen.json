@@ -1104,6 +1104,7 @@
   "openfoodfacts/smooth-app#8152",
   "openfoodfacts/smooth-app#8159",
   "openfoodfacts/smooth-app#8160",
+  "openfoodfacts/smooth-app#8169",
   "openfoodfacts/taxonomy-editor#800",
   "openstreetmap/iD#13369",
   "oppia/design-team#229",
@@ -1491,17 +1492,12 @@
   "OWASP/Nest#6076": "bug",
   "OWASP/Nest#6075": ""
  },
- "free": [
-  "sugarlabs/musicblocks-v4#1145",
-  "sugarlabs/musicblocks-v4#1146",
-  "sugarlabs/musicblocks-v4#1149",
-  "sugarlabs/musicblocks-v4#1150"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-11T19:45:37.873983+00:00",
- "updated": "2026-12-11T19:45:37.873983+00:00"
+ "last_scan": "2026-12-11T20:01:11.042128+00:00",
+ "updated": "2026-12-11T20:01:11.042128+00:00"
 }
