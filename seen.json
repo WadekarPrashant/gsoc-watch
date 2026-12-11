@@ -1424,7 +1424,28 @@
   "OWASP/Nest#5982": "",
   "OWASP/cve-lite-cli#1590": "bug,help wanted",
   "OWASP/Nettacker#1988": "",
-  "OWASP/Nettacker#1989": ""
+  "OWASP/Nettacker#1989": "",
+  "OWASP/OWASP-Hunting#208": "documentation",
+  "OWASP/OWASP-Hunting#207": "documentation",
+  "OWASP/OWASP-Hunting#206": "documentation",
+  "OWASP/OWASP-Hunting#205": "documentation",
+  "OWASP/OWASP-Hunting#204": "documentation",
+  "OWASP/OWASP-Hunting#203": "documentation",
+  "OWASP/OWASP-Hunting#202": "documentation",
+  "OWASP/OWASP-Hunting#201": "documentation",
+  "OWASP/OWASP-Hunting#200": "documentation",
+  "OWASP/OWASP-Hunting#199": "documentation",
+  "OWASP/OWASP-Hunting#198": "documentation",
+  "OWASP/OWASP-Hunting#197": "documentation",
+  "OWASP/OWASP-Hunting#196": "documentation",
+  "OWASP/OWASP-Hunting#195": "documentation",
+  "OWASP/OWASP-Hunting#194": "documentation",
+  "OWASP/OWASP-Hunting#193": "documentation",
+  "OWASP/OWASP-Hunting#192": "documentation",
+  "OWASP/OWASP-Hunting#191": "documentation",
+  "OWASP/OWASP-Hunting#190": "documentation",
+  "OWASP/OWASP-Hunting#189": "documentation",
+  "OWASP/OWASP-Hunting#188": "documentation"
  },
  "free": [],
  "claimable_seen": [
@@ -1432,6 +1453,6 @@
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-11T12:01:16.136719+00:00",
- "updated": "2026-12-11T12:01:16.136719+00:00"
+ "last_scan": "2026-12-11T12:15:39.740848+00:00",
+ "updated": "2026-12-11T12:15:39.740848+00:00"
 }
