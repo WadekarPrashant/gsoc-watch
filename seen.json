@@ -19,6 +19,9 @@
   "AOSSIE-Org/DebateAI#844",
   "AOSSIE-Org/DebateAI#846",
   "AOSSIE-Org/Devr.AI#315",
+  "AOSSIE-Org/Devr.AI#316",
+  "AOSSIE-Org/Devr.AI#317",
+  "AOSSIE-Org/Devr.AI#318",
   "AOSSIE-Org/Ell-ena#365",
   "AOSSIE-Org/Ell-ena#366",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#248",
@@ -1448,7 +1451,10 @@
   "OWASP/OWASP-Hunting#189": "documentation",
   "OWASP/OWASP-Hunting#188": "documentation",
   "OWASP/Nest#6071": "",
-  "OWASP/legacy2mcp#228": ""
+  "OWASP/legacy2mcp#228": "",
+  "OWASP/Nest#6072": "",
+  "OWASP/Agentic-Threat-Auditor#16": "",
+  "OWASP/Agentic-Threat-Auditor#15": ""
  },
  "free": [],
  "claimable_seen": [
@@ -1456,6 +1462,6 @@
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-11T12:30:58.100349+00:00",
- "updated": "2026-12-11T12:30:58.100349+00:00"
+ "last_scan": "2026-12-11T12:45:41.375260+00:00",
+ "updated": "2026-12-11T12:45:41.375260+00:00"
 }
