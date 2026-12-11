@@ -160,6 +160,7 @@
   "AOSSIE-Org/SkillBot#76",
   "AOSSIE-Org/SocialShareButton#274",
   "AOSSIE-Org/ThruBox-Client#90",
+  "AOSSIE-Org/ThruBox-Server#88",
   "CCExtractor/ccextractor#2520",
   "CCExtractor/ccextractor#2525",
   "CCExtractor/ccextractor#2531",
@@ -994,6 +995,7 @@
   "openfoodfacts/openfoodfacts-python#585",
   "openfoodfacts/openfoodfacts-python#588",
   "openfoodfacts/openfoodfacts-python#592",
+  "openfoodfacts/openfoodfacts-python#594",
   "openfoodfacts/openfoodfacts-query#438",
   "openfoodfacts/openfoodfacts-server#15595",
   "openfoodfacts/openfoodfacts-server#15624",
@@ -1418,12 +1420,14 @@
   "OWASP/Nest#5982": "",
   "OWASP/cve-lite-cli#1590": "bug,help wanted"
  },
- "free": [],
+ "free": [
+  "openfoodfacts/openfoodfacts-python#594"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-11T09:30:58.185052+00:00",
- "updated": "2026-12-11T09:30:58.185052+00:00"
+ "last_scan": "2026-12-11T09:45:38.380773+00:00",
+ "updated": "2026-12-11T09:45:38.380773+00:00"
 }
