@@ -1082,6 +1082,7 @@
   "openfoodfacts/smooth-app#8144",
   "openfoodfacts/smooth-app#8147",
   "openfoodfacts/smooth-app#8150",
+  "openfoodfacts/smooth-app#8152",
   "openfoodfacts/taxonomy-editor#800",
   "openstreetmap/iD#13369",
   "oppia/design-team#229",
@@ -1423,6 +1424,6 @@
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-11T09:15:45.681426+00:00",
- "updated": "2026-12-11T09:15:45.681426+00:00"
+ "last_scan": "2026-12-11T09:30:58.185052+00:00",
+ "updated": "2026-12-11T09:30:58.185052+00:00"
 }
