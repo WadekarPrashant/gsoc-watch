@@ -1470,7 +1470,8 @@
   "OWASP/DecodeBox#99": "bug",
   "OWASP/cve-lite-cli#2076": "bug",
   "OWASP/cve-lite-cli#2075": "bug",
-  "OWASP/cve-lite-cli#2077": "bug,parser"
+  "OWASP/cve-lite-cli#2077": "bug,parser",
+  "OWASP/threat-dragon#1830": "Interop Automation & AI,enhancement,theat engine"
  },
  "free": [],
  "claimable_seen": [
@@ -1478,6 +1479,6 @@
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-11T17:30:57.556767+00:00",
- "updated": "2026-12-11T17:30:57.556767+00:00"
+ "last_scan": "2026-12-11T17:45:38.453039+00:00",
+ "updated": "2026-12-11T17:45:38.453039+00:00"
 }
