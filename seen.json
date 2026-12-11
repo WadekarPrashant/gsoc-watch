@@ -1423,7 +1423,8 @@
   "OWASP/Nettacker#1987": "",
   "OWASP/Nest#5982": "",
   "OWASP/cve-lite-cli#1590": "bug,help wanted",
-  "OWASP/Nettacker#1988": ""
+  "OWASP/Nettacker#1988": "",
+  "OWASP/Nettacker#1989": ""
  },
  "free": [],
  "claimable_seen": [
@@ -1431,6 +1432,6 @@
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-11T11:31:00.134542+00:00",
- "updated": "2026-12-11T11:31:00.134542+00:00"
+ "last_scan": "2026-12-11T11:45:37.405732+00:00",
+ "updated": "2026-12-11T11:45:37.405732+00:00"
 }
