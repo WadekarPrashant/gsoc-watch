@@ -1398,14 +1398,12 @@
   "OWASP/Nettacker#1902": "",
   "OWASP/Nettacker#1901": ""
  },
- "free": [
-  "openfoodfacts/open-prices#1705"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-11T01:01:11.097113+00:00",
- "updated": "2026-12-11T01:01:11.097113+00:00"
+ "last_scan": "2026-12-11T01:15:38.522727+00:00",
+ "updated": "2026-12-11T01:15:38.522727+00:00"
 }
