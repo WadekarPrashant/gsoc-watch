@@ -1396,7 +1396,8 @@
   "OWASP/mastg#4055": "",
   "OWASP/owasp-ctf-in-a-box#906": "area:admin,area:web,enhancement,size:M",
   "OWASP/Nettacker#1902": "",
-  "OWASP/Nettacker#1901": ""
+  "OWASP/Nettacker#1901": "",
+  "OWASP/www-project-non-human-identities-top-10#48": ""
  },
  "free": [],
  "claimable_seen": [
@@ -1404,6 +1405,6 @@
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-11T01:45:38.725335+00:00",
- "updated": "2026-12-11T01:45:38.725335+00:00"
+ "last_scan": "2026-12-11T01:52:49.614185+00:00",
+ "updated": "2026-12-11T01:52:49.614185+00:00"
 }
