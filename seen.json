@@ -1465,7 +1465,9 @@
   "OWASP/legacy2mcp#123": "adapter,enhancement,help wanted,legacy-tech,needs-design",
   "OWASP/legacy2mcp#119": "adapter,enhancement,help wanted,legacy-tech,needs-design",
   "OWASP/Agentic-Evidence#56": "",
-  "OWASP/DecodeBox#99": "bug"
+  "OWASP/DecodeBox#99": "bug",
+  "OWASP/cve-lite-cli#2076": "bug",
+  "OWASP/cve-lite-cli#2075": "bug"
  },
  "free": [],
  "claimable_seen": [
@@ -1473,6 +1475,6 @@
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-11T16:15:39.450268+00:00",
- "updated": "2026-12-11T16:15:39.450268+00:00"
+ "last_scan": "2026-12-11T16:31:06.950880+00:00",
+ "updated": "2026-12-11T16:31:06.950880+00:00"
 }
