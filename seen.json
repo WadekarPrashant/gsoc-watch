@@ -1424,14 +1424,12 @@
   "OWASP/Nest#5982": "",
   "OWASP/cve-lite-cli#1590": "bug,help wanted"
  },
- "free": [
-  "RocketChat/Rocket.Chat#44337"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-11T11:01:14.728171+00:00",
- "updated": "2026-12-11T11:01:14.728171+00:00"
+ "last_scan": "2026-12-11T11:15:42.889323+00:00",
+ "updated": "2026-12-11T11:15:42.889323+00:00"
 }
