@@ -1456,7 +1456,9 @@
   "OWASP/Nest#6072": "",
   "OWASP/Agentic-Threat-Auditor#16": "",
   "OWASP/Agentic-Threat-Auditor#15": "",
-  "OWASP/AISVS#1256": ""
+  "OWASP/AISVS#1256": "",
+  "OWASP/legacy2mcp#123": "adapter,enhancement,help wanted,legacy-tech,needs-design",
+  "OWASP/legacy2mcp#119": "adapter,enhancement,help wanted,legacy-tech,needs-design"
  },
  "free": [],
  "claimable_seen": [
@@ -1464,6 +1466,6 @@
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-11T14:01:13.174871+00:00",
- "updated": "2026-12-11T14:01:13.174871+00:00"
+ "last_scan": "2026-12-11T14:15:44.363866+00:00",
+ "updated": "2026-12-11T14:15:44.363866+00:00"
 }
