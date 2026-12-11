@@ -947,6 +947,7 @@
   "mozilla/ai-dev#7782",
   "mozilla/ai-dev#7820",
   "mozilla/ai-dev#7821",
+  "mozilla/ai-dev#7924",
   "ohcnetwork/care_fe#17554",
   "openfoodfacts/folksonomy_api#435",
   "openfoodfacts/folksonomy_api#437",
@@ -995,6 +996,7 @@
   "openfoodfacts/openfoodfacts-explorer#2352",
   "openfoodfacts/openfoodfacts-explorer#2359",
   "openfoodfacts/openfoodfacts-explorer#2360",
+  "openfoodfacts/openfoodfacts-explorer#2363",
   "openfoodfacts/openfoodfacts-exports#162",
   "openfoodfacts/openfoodfacts-infrastructure#752",
   "openfoodfacts/openfoodfacts-js#1051",
@@ -1469,12 +1471,14 @@
   "OWASP/cve-lite-cli#2076": "bug",
   "OWASP/cve-lite-cli#2075": "bug"
  },
- "free": [],
+ "free": [
+  "mozilla/ai-dev#7924"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-11T16:31:06.950880+00:00",
- "updated": "2026-12-11T16:31:06.950880+00:00"
+ "last_scan": "2026-12-11T16:45:41.092649+00:00",
+ "updated": "2026-12-11T16:45:41.092649+00:00"
 }
