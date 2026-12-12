@@ -1244,6 +1244,7 @@
   "zulip/zulip#40977",
   "zulip/zulip#40984",
   "zulip/zulip#40985",
+  "zulip/zulip#40988",
   "zulip/zulip-flutter#2533",
   "zulip/zulip-flutter#2534",
   "zulip/zulip-terminal#1694",
@@ -1611,7 +1612,8 @@
   "OWASP/Nest#6094": "",
   "OWASP/ASVS#3478": "",
   "OWASP/Nest#6095": "bug",
-  "OWASP/OpenCRE#1286": ""
+  "OWASP/OpenCRE#1286": "",
+  "OWASP/owasp-istg#16": "enhancement"
  },
  "free": [],
  "claimable_seen": [
@@ -1619,6 +1621,6 @@
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-12T15:30:57.106262+00:00",
- "updated": "2026-12-12T15:30:57.106262+00:00"
+ "last_scan": "2026-12-12T15:45:44.994492+00:00",
+ "updated": "2026-12-12T15:45:44.994492+00:00"
 }
