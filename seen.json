@@ -171,6 +171,7 @@
   "AOSSIE-Org/Rein#609",
   "AOSSIE-Org/Rein#612",
   "AOSSIE-Org/Rein#618",
+  "AOSSIE-Org/Rein#620",
   "AOSSIE-Org/Resonate#924",
   "AOSSIE-Org/Resonate#927",
   "AOSSIE-Org/Resonate-Backend#195",
@@ -599,6 +600,7 @@
   "RocketChat/Rocket.Chat#44339",
   "RocketChat/Rocket.Chat#44369",
   "RocketChat/Rocket.Chat#44379",
+  "RocketChat/Rocket.Chat#44380",
   "RocketChat/Rocket.Chat.Electron#3705",
   "RocketChat/Rocket.Chat.Electron#3716",
   "RocketChat/Rocket.Chat.Electron#3717",
@@ -1629,12 +1631,14 @@
   "OWASP/Nest#6097": "",
   "OWASP/owasp.github.io#416": ""
  },
- "free": [],
+ "free": [
+  "RocketChat/Rocket.Chat#44380"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-12T20:15:36.549804+00:00",
- "updated": "2026-12-12T20:15:36.549804+00:00"
+ "last_scan": "2026-12-12T20:30:58.342642+00:00",
+ "updated": "2026-12-12T20:30:58.342642+00:00"
 }
