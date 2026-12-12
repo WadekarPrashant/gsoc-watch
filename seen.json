@@ -131,6 +131,7 @@
   "AOSSIE-Org/PictoPy#1852",
   "AOSSIE-Org/PictoPy#1857",
   "AOSSIE-Org/PictoPy#1859",
+  "AOSSIE-Org/PictoPy#1862",
   "AOSSIE-Org/PullRequestDashboard#72",
   "AOSSIE-Org/PullRequestDashboard#73",
   "AOSSIE-Org/PullRequestDashboard#78",
@@ -1248,6 +1249,7 @@
   "zulip/zulip#40984",
   "zulip/zulip#40985",
   "zulip/zulip#40988",
+  "zulip/zulip#40991",
   "zulip/zulip-flutter#2533",
   "zulip/zulip-flutter#2534",
   "zulip/zulip-terminal#1694",
@@ -1623,12 +1625,14 @@
   "OWASP/Nest#6097": "",
   "OWASP/owasp.github.io#416": ""
  },
- "free": [],
+ "free": [
+  "zulip/zulip#40991"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-12T19:15:37.481300+00:00",
- "updated": "2026-12-12T19:15:37.481300+00:00"
+ "last_scan": "2026-12-12T19:30:55.034175+00:00",
+ "updated": "2026-12-12T19:30:55.034175+00:00"
 }
