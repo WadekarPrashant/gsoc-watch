@@ -1,10 +1,7 @@
 # GSoC watcher
 
-Last run: 2026-12-12 19:30 UTC  
+Last run: 2026-12-12 19:45 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-12T19:15:37Z: **17** new, **2** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-12-12T19:30:55Z: **5** new, **1** passed the noise/interest filter, **0** genuinely free.
 
-## Free to claim
-
-- [zulip/zulip#40991](https://github.com/zulip/zulip/issues/40991) GitHub integration: Making the repository name optional in discussion topics
