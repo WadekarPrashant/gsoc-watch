@@ -1618,15 +1618,12 @@
   "OWASP/owasp-istg#16": "enhancement",
   "OWASP/Nettacker#1895": ""
  },
- "free": [
-  "AOSSIE-Org/MCP-Template#42",
-  "AOSSIE-Org/SkillBot#81"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-12T17:15:37.466458+00:00",
- "updated": "2026-12-12T17:15:37.466458+00:00"
+ "last_scan": "2026-12-12T17:30:55.921140+00:00",
+ "updated": "2026-12-12T17:30:55.921140+00:00"
 }
