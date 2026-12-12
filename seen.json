@@ -1632,14 +1632,12 @@
   "OWASP/Nest#6097": "",
   "OWASP/owasp.github.io#416": ""
  },
- "free": [
-  "RocketChat/Rocket.Chat.ReactNative#8024"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-12T20:45:44.494779+00:00",
- "updated": "2026-12-12T20:45:44.494779+00:00"
+ "last_scan": "2026-12-12T21:01:08.012892+00:00",
+ "updated": "2026-12-12T21:01:08.012892+00:00"
 }

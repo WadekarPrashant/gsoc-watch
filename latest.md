@@ -1,10 +1,7 @@
 # GSoC watcher
 
-Last run: 2026-12-12 20:45 UTC  
+Last run: 2026-12-12 21:01 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-12T20:30:58Z: **5** new, **1** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-12-12T20:45:44Z: **9** new, **0** passed the noise/interest filter, **0** genuinely free.
 
-## Free to claim
-
-- [RocketChat/Rocket.Chat.ReactNative#8024](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/8024) bug: Encrypted switch is disabled on private rooms and enabled on public channels in RoomInfoEditView
