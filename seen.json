@@ -133,6 +133,7 @@
   "AOSSIE-Org/PictoPy#1859",
   "AOSSIE-Org/PictoPy#1862",
   "AOSSIE-Org/PictoPy#1863",
+  "AOSSIE-Org/PictoPy#1864",
   "AOSSIE-Org/PullRequestDashboard#72",
   "AOSSIE-Org/PullRequestDashboard#73",
   "AOSSIE-Org/PullRequestDashboard#78",
@@ -1628,15 +1629,12 @@
   "OWASP/Nest#6097": "",
   "OWASP/owasp.github.io#416": ""
  },
- "free": [
-  "AOSSIE-Org/Rein#618",
-  "openfoodfacts/openfoodfacts-python#598"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-12T20:01:07.352631+00:00",
- "updated": "2026-12-12T20:01:07.352631+00:00"
+ "last_scan": "2026-12-12T20:15:36.549804+00:00",
+ "updated": "2026-12-12T20:15:36.549804+00:00"
 }
