@@ -1600,14 +1600,12 @@
   "OWASP/Nest#6090": "bug",
   "OWASP/AISVS#1257": ""
  },
- "free": [
-  "AOSSIE-Org/PictoPy#1859"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-12T11:45:43.400798+00:00",
- "updated": "2026-12-12T11:45:43.400798+00:00"
+ "last_scan": "2026-12-12T12:01:18.316793+00:00",
+ "updated": "2026-12-12T12:01:18.316793+00:00"
 }
