@@ -1602,7 +1602,7 @@
   "OWASP/Nettacker#1992": "",
   "OWASP/cve-lite-cli#2095": "bug,needs triage",
   "OWASP/Nest#3502": "bug,enhancement",
-  "OWASP/ASVS#3477": "",
+  "OWASP/ASVS#3477": "1) Discussion ongoing,V15 (prev V10)",
   "OWASP/Agentic-Evidence#35": "",
   "OWASP/CheatSheetSeries#3203": "",
   "OWASP/DecodeBox#103": "",
@@ -1613,14 +1613,12 @@
   "OWASP/Nest#6095": "bug",
   "OWASP/OpenCRE#1286": ""
  },
- "free": [
-  "ML4SCI/DeepLense-AI-Scientist#249"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-12T14:45:36.657021+00:00",
- "updated": "2026-12-12T14:45:36.657021+00:00"
+ "last_scan": "2026-12-12T15:01:09.321088+00:00",
+ "updated": "2026-12-12T15:01:09.321088+00:00"
 }
