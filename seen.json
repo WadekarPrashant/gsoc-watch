@@ -1581,16 +1581,17 @@
   "OWASP/OWASP-Hunting#210": "",
   "OWASP/DecodeBox#101": "enhancement",
   "OWASP/DecodeBox#102": "bug",
-  "OWASP/legacy2mcp#91": "adapter,enhancement,good first adapter,help wanted,legacy-tech"
+  "OWASP/legacy2mcp#91": "adapter,enhancement,good first adapter,help wanted,legacy-tech",
+  "OWASP/Nettacker#1992": "",
+  "OWASP/cve-lite-cli#2095": "bug,needs triage",
+  "OWASP/Nest#3502": "bug,enhancement"
  },
- "free": [
-  "RocketChat/Rocket.Chat#44369"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-12T08:01:09.810508+00:00",
- "updated": "2026-12-12T08:01:09.810508+00:00"
+ "last_scan": "2026-12-12T08:15:46.437739+00:00",
+ "updated": "2026-12-12T08:15:46.437739+00:00"
 }
